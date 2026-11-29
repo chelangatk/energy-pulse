@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T02:47:31.124927+00:00",
-  "count": 607,
+  "generated_at": "2026-11-29T19:56:51.939179+00:00",
+  "count": 610,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T02:47:27.990028+00:00"
+      "published": "2026-11-29T19:56:49.747091+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T02:47:27.990017+00:00"
+      "published": "2026-11-29T19:56:49.747077+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T02:47:27.990003+00:00"
+      "published": "2026-11-29T19:56:49.747060+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T02:47:27.989976+00:00"
+      "published": "2026-11-29T19:56:49.747028+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-11-29T02:47:25.760752+00:00"
+      "published": "2026-11-29T19:56:48.367646+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,117 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-11-29T02:46:51.614031+00:00"
+      "published": "2026-11-29T19:56:47.011631+00:00"
+    },
+    {
+      "id": "22b31aecf3cfa3b8",
+      "title": "PJM Stakeholders, Board Debate Resource Adequacy Priorities",
+      "link": "https://www.rtoinsider.com/152365-pjm-stakeholders-board-debate-resource-adequacy-priorities/",
+      "summary": "The PJM Board of Managers and Members Committee batted around ideas on how PJM should address the resource adequacy challenges posed by data center load growth and slow resource development.\nThe post PJM Stakeholders, Board Debate Resource Adequacy Priorities appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T18:12:48+00:00"
+    },
+    {
+      "id": "355bc371bccb883a",
+      "title": "CloudPe launches cloud region in Noida, India",
+      "link": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
+      "summary": "Hosted in Yotta's data center",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-11-29T18:00:33+00:00"
+    },
+    {
+      "id": "76740970100c57c1",
+      "title": "Transmission Inaction is a Choice, and Incumbents are Cashing In",
+      "link": "https://www.rtoinsider.com/152248-transmission-inaction-is-a-choice-and-incumbents-are-cashing-in/",
+      "summary": "The vacuum left by regional inaction on transmission lines is being filled with incumbent utility-based local transmission projects that face no competition at all.\nThe post Transmission Inaction is a Choice, and Incumbents are Cashing In appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T17:43:21+00:00"
+    },
+    {
+      "id": "596042db8ffa71a0",
+      "title": "Stakeholders Resist MISO Plan for Fewer In-person Meetings",
+      "link": "https://www.rtoinsider.com/152251-stakeholders-resist-miso-plan-fewer-in-person-meetings/",
+      "summary": "MISO wants to halve its in-person stakeholder meetings beginning in 2027, reasoning that attendance has dropped off in recent years.\nThe post Stakeholders Resist MISO Plan for Fewer In-person Meetings appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T17:40:59+00:00"
+    },
+    {
+      "id": "e9e69d97df496611",
+      "title": "Ariz. Utility IRPs Raise Questions About Coal Plants, Market Choice",
+      "link": "https://www.rtoinsider.com/152328-arizona-utility-irp-raise-questions-coal-plants-market-choices/",
+      "summary": "Arizona utilities\u2019 plans to meet surging load growth with diverse resource packages are sparking questions about natural gas reliance, coal plant extensions and day-ahead market choices.\nThe post Ariz. Utility IRPs Raise Questions About Coal Plants, Market Choice appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T17:39:33+00:00"
+    },
+    {
+      "id": "56ad0d5aa0fbf652",
+      "title": "Black Hills Energy Colorado Utility Signs Up for SPP\u2019s Western Expansion",
+      "link": "https://www.rtoinsider.com/152331-black-hills-colorado-utility-signs-up-spp-western-expansion/",
+      "summary": "Black Hills Energy has signed an agreement with SPP for its Colorado electric utility to join the grid operator\u2019s Western RTO Expansion.\nThe post Black Hills Energy Colorado Utility Signs Up for SPP\u2019s Western Expansion appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T17:37:26+00:00"
+    },
+    {
+      "id": "e36ff5376cf991bb",
+      "title": "ROWE Extends Deadline for Issuing Shortlist of HQ Locations",
+      "link": "https://www.rtoinsider.com/152323-rowe-extends-deadline-issuing-shortlist-hq-locations/",
+      "summary": "The Regional Organization for Western Energy has extended the deadline for issuing its shortlist for where to place its headquarters to ensure the organization\u2019s yet-to-be hired executives have a chance to provide their input.\nThe post ROWE Extends Deadline for Issuing Shortlist of HQ Locations appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T16:45:08+00:00"
+    },
+    {
+      "id": "6c895c4d8098bffb",
+      "title": "Tax Equity and the New Nuclear Build-Out",
+      "link": "https://www.powermag.com/tax-equity-and-the-new-nuclear-build-out/",
+      "summary": "The next generation of U.S. nuclear plants will not be financed the way the last one was. Small modular reactors (SMRs) are being developed by growth-stage companies and utilities facing unprecedented load.\nThe post Tax Equity and the New Nuclear Build-Out appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T15:12:04+00:00"
+    },
+    {
+      "id": "ba9a370ba27dc2d4",
+      "title": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?",
+      "link": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/",
+      "summary": "The principle that data centers should pay for the grid upgrades their projects cause is increasingly settled. But cost causation answers only who writes the first check. I\nThe post Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit? appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T15:09:37+00:00"
+    },
+    {
+      "id": "6299019e8f797f8d",
+      "title": "Telco Play launches standalone 5G network in Poland",
+      "link": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
+      "summary": "The network is now operational in the Polish cities of Warsaw, Bia\u0142ystok, and \u0141\u00f3d\u017a",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-11-29T12:00:43+00:00"
+    },
+    {
+      "id": "86207023b07d82b6",
+      "title": "AI data center developer Lian plans $500m IPO in London, UK",
+      "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
+      "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-11-29T06:00:42+00:00"
     },
     {
       "id": "934b2a011bd7a8c1",
@@ -5991,86 +6101,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-08T23:12:23+00:00"
-    },
-    {
-      "id": "2be5ba17dc425cce",
-      "title": "2-year Clock Starts Ticking on Democrats\u2019 Energy Affordability Mandate",
-      "link": "https://www.rtoinsider.com/150953-2-year-clock-starts-ticking-democrats-energy-affordability-mandate/",
-      "summary": "Election day\u2019s triumphant party faces key decisions on its power and data center agendas as it prepares to confront a veto-ready President Donald Trump.\nThe post 2-year Clock Starts Ticking on Democrats\u2019 Energy Affordability Mandate appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-08T19:02:26+00:00"
-    },
-    {
-      "id": "c490f2cd895db512",
-      "title": "Senators Release Updates to Permitting Legislation as Vote Looms",
-      "link": "https://www.rtoinsider.com/150943-senators-release-updates-permitting-legislation-vote-looms/",
-      "summary": "The four main cosponsors of the Bipartisan American Affordability and Jobs Act released an expected substitute amendment over the weekend, ahead of a cloture vote scheduled for Nov. 9.\nThe post Senators Release Updates to Permitting Legislation as Vote Looms appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-08T18:55:42+00:00"
-    },
-    {
-      "id": "24e274d083bce36f",
-      "title": "With Batch Zero Paused, ERCOT Refines Planning Process",
-      "link": "https://www.rtoinsider.com/150247-with-batch-zero-paused-ercot-refines-planning-process/",
-      "summary": "With Batch Zero essentially in a holding pattern, ERCOT and its stakeholders are plugging away at developing a comprehensive transmission planning process that eventually will take over for Batch studies.\nThe post With Batch Zero Paused, ERCOT Refines Planning Process appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-08T16:26:37+00:00"
-    },
-    {
-      "id": "9e1376f2173f46c4",
-      "title": "Revolution Wind, Vineyard Wind Reach Grid Milestones",
-      "link": "https://www.rtoinsider.com/150925-revolution-wind-vineyard-wind-reach-grid-milestones/",
-      "summary": "The facilities are the culmination of more than two decades of battling, planning and working to erect utility-scale power generation off the coast of a region with a pressing need for more electrons on its grid.\nThe post Revolution Wind, Vineyard Wind Reach Grid Milestones appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-08T16:24:12+00:00"
-    },
-    {
-      "id": "5289d87580a77d71",
-      "title": "BPA Urges CAISO to Prioritize its EDAM Requirements",
-      "link": "https://www.rtoinsider.com/150929-bpa-urges-caiso-prioritize-edam-requirements/",
-      "summary": "The Bonneville Power Administration is asking CAISO to prioritize initiatives that address the agency\u2019s conditions for joining the ISO\u2019s Extended Day-Ahead Market \u2014 and to consider how to align California\u2019s resource adequacy program with one serving the broader West.\nThe post BPA Urges CAISO to Prioritize its EDAM Requirements appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-08T16:22:10+00:00"
-    },
-    {
-      "id": "aec6bf7a29fe42e8",
-      "title": "Meeting ROE Refund Deadline Will Be \u2018Challenging,\u2019 Eversource Says",
-      "link": "https://www.rtoinsider.com/150935-meeting-roe-refund-deadline-challenging-eversource-says/",
-      "summary": "Facing questions about its looming return on equity refund obligations at its third quarter earnings call, Eversource told investors that it will be challenging to meet FERC\u2019s May 2027 refund deadline.\nThe post Meeting ROE Refund Deadline Will Be \u2018Challenging,\u2019 Eversource Says appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-08T16:19:46+00:00"
-    },
-    {
-      "id": "388d5b776542e754",
-      "title": "Sponsored: Why contamination control is now critical",
-      "link": "https://www.datacenterdynamics.com/en/opinions/why-contamination-control-is-now-critical/",
-      "summary": "Contamination control in a live data hall is critical maintenance and should be treated as such",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-08T16:00:00+00:00"
-    },
-    {
-      "id": "30653863585232fb",
-      "title": "What data centers need to consider when storing produced water",
-      "link": "https://www.datacenterdynamics.com/en/opinions/what-data-centers-need-to-consider-when-storing-produced-water/",
-      "summary": "A possible alternative to portable supplies",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-08T11:00:48+00:00"
     }
   ]
 }
