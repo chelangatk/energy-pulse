@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T19:56:51.939179+00:00",
-  "count": 610,
+  "generated_at": "2026-11-30T03:07:25.158975+00:00",
+  "count": 611,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T19:56:49.747091+00:00"
+      "published": "2026-11-30T03:07:22.914987+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T19:56:49.747077+00:00"
+      "published": "2026-11-30T03:07:22.914980+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T19:56:49.747060+00:00"
+      "published": "2026-11-30T03:07:22.914971+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-11-29T19:56:49.747028+00:00"
+      "published": "2026-11-30T03:07:22.914943+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-11-29T19:56:48.367646+00:00"
+      "published": "2026-11-30T03:07:21.407890+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,27 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-11-29T19:56:47.011631+00:00"
+      "published": "2026-11-30T03:07:20.517567+00:00"
+    },
+    {
+      "id": "1e0f5652bc41d5fc",
+      "title": "PJM MRC/MC Briefs: Nov. 18, 2026",
+      "link": "https://www.rtoinsider.com/152364-pjm-mrc-mc-briefs-111826/",
+      "summary": "The PJM Markets and Reliability Committee endorsed a proposal to allow storage to operate as a transmission asset.\nThe post PJM MRC/MC Briefs: Nov. 18, 2026 appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T21:15:47+00:00"
+    },
+    {
+      "id": "e97f2b2af10ed627",
+      "title": "PJM Unveils 2027 Annual Work Plan for Members Committee",
+      "link": "https://www.rtoinsider.com/152362-pjm-unveils-2027-annual-work-plan-for-members-committee/",
+      "summary": "PJM's Members Committee was presented with a draft of its Annual Plan for 2027, outlining the major initiatives the committee expects to address over the year.\nThe post PJM Unveils 2027 Annual Work Plan for Members Committee appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-11-29T20:04:55+00:00"
     },
     {
       "id": "22b31aecf3cfa3b8",
@@ -6091,16 +6111,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-09T08:30:00+00:00"
-    },
-    {
-      "id": "5698b3604deba804",
-      "title": "Nvidia CEO Jensen Huang admits affair with alleged Chinese spy, board to investigate",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-ceo-jensen-huang-admits-affair-with-alleged-chinese-spy-board-to-investigate/",
-      "summary": "Huang previously denied any relationship with Megaspeed exec",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-08T23:12:23+00:00"
     }
   ]
 }
