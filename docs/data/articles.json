@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T01:06:28.526358+00:00",
-  "count": 597,
+  "generated_at": "2026-12-01T10:22:24.288043+00:00",
+  "count": 603,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-01T01:06:26.588098+00:00"
+      "published": "2026-12-01T10:22:20.578522+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-01T01:06:26.588088+00:00"
+      "published": "2026-12-01T10:22:20.578511+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-01T01:06:26.588077+00:00"
+      "published": "2026-12-01T10:22:20.578498+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-01T01:06:26.588050+00:00"
+      "published": "2026-12-01T10:22:20.578471+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-01T01:06:25.688913+00:00"
+      "published": "2026-12-01T10:22:18.910502+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,87 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-01T01:06:24.960807+00:00"
+      "published": "2026-12-01T10:22:18.208262+00:00"
+    },
+    {
+      "id": "f1620cfb90b98346",
+      "title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid",
+      "link": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/",
+      "summary": "Will provide \"almost a gigawatt of additional power,\" claims Elon Musk",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-01T09:48:41+00:00"
+    },
+    {
+      "id": "565e46626ae26107",
+      "title": "Sponsored: Data centers turn to sustainability to unlock faster delivery",
+      "link": "https://www.datacenterdynamics.com/en/product-news/data-centers-turn-to-sustainability-to-unlock-faster-delivery/",
+      "summary": "Almost half of data center respondents have increased sustainability investment in response to uncertainty, new research from Currie & Brown reveals",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-01T09:00:00+00:00"
+    },
+    {
+      "id": "e07b987d2c710395",
+      "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
+      "link": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+      "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, trucks, and heavy equipment.\u00a0 Illinois lacks sprawling intermodal seaports like those in Texas, Louisiana, California, and New York, but\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-01T08:30:00+00:00"
+    },
+    {
+      "id": "fae4c10fab70f00e",
+      "title": "Big-building decarbonization laws are producing results",
+      "link": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+      "summary": "In recent years,\u00a0 more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. Now, the first enforcement periods for a handful of these\u00a0 building performance standards are kicking in \u2014 and the data is revealing some\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-01T08:30:00+00:00"
+    },
+    {
+      "id": "c87e703bcc44ab58",
+      "title": "Sponsored: The business case for batteries",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-business-case-for-batteries/",
+      "summary": "Treat electricity as a strategic decision, not a utility bill, says AFRY\u2019s Carlos P\u00e9rez Linkenheil",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-01T08:00:00+00:00"
+    },
+    {
+      "id": "d98c89f6fa1ba701",
+      "title": "Fervo\u2019s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone",
+      "link": "https://www.powermag.com/fervos-cape-station-starts-commercial-operations-marking-major-enhanced-geothermal-milestone/",
+      "summary": "Fervo Energy\u2019s Cape Station project in Utah began commercial operations on Sept. 30, 2026, marking a significant milestone for enhanced geothermal systems (EGS)\u2014a technology whose development dates to the\nThe post Fervo\u2019s Cape Station Starts Commercial Operations, Marking Major Enhanced Geothermal Milestone appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-01T05:11:52+00:00"
+    },
+    {
+      "id": "9504f8a9e543ae9b",
+      "title": "BAAJA Bill up for Vote on House Floor",
+      "link": "https://www.rtoinsider.com/152437-baaja-bill-up-for-a-vote-on-house-floor/",
+      "summary": "The House Rules Committee advanced the Bipartisan American Affordability and Jobs Act, meaning all the package needs is a floor vote and the president's signature to become law.\nThe post BAAJA Bill up for Vote on House Floor appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-01T02:23:45+00:00"
+    },
+    {
+      "id": "333b09bbdadff221",
+      "title": "N.J. Sees Solar Potential in Rooftop, Agriculture Projects",
+      "link": "https://www.rtoinsider.com/152123-nj-sees-solar-potential-rooftop-agriculture-projects/",
+      "summary": "New Jersey\u2019s 5.8 GW of installed solar capacity is just a small portion of the state\u2019s potential capacity, and the sector will need to overcome considerable challenges to maximize its solar generation.\nThe post N.J. Sees Solar Potential in Rooftop, Agriculture Projects appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-01T01:06:34+00:00"
     },
     {
       "id": "8f523326283a070a",
@@ -5951,26 +6031,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-10T11:09:21+00:00"
-    },
-    {
-      "id": "a01c9d3ce9002a12",
-      "title": "The US offshore wind manufacturing boom that wasn\u2019t",
-      "link": "https://www.canarymedia.com/articles/offshore-wind/us-offshore-wind-manufacturing",
-      "summary": "Akinlana Abdalla worked for years inside a sprawling Milwaukee factory repairing generators for onshore wind turbines.\u00a0 Ingeteam , a Spanish manufacturer, opened the plant in 2011 to serve America\u2019s clean energy industries, fixing and producing equipment from its industrial site between the Milwaukee Brewers baseball\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-10T08:30:00+00:00"
-    },
-    {
-      "id": "64fae6ee822e484e",
-      "title": "Chicago program helps people transition from prison to solar jobs",
-      "link": "https://www.canarymedia.com/articles/clean-energy-jobs/chicago-program-transition-prison-solar-jobs",
-      "summary": "Inside a brick building on Chicago\u2019s West Side \u2014 once part of a sprawling Sears Roebuck campus \u2014 is an adult transitional center, or halfway house, that\u2019s home to 250 men completing sentences for criminal convictions and preparing to reenter society.\u00a0 Just down the hallway from their living quarters, a high-ceilinged\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-10T08:30:00+00:00"
     }
   ]
 }
