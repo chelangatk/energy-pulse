@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:19:09.011865+00:00",
-  "count": 631,
+  "generated_at": "2026-12-04T10:54:28.797536+00:00",
+  "count": 635,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-03T21:19:03.865287+00:00"
+      "published": "2026-12-04T10:54:26.279243+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-03T21:19:03.865275+00:00"
+      "published": "2026-12-04T10:54:26.279229+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-03T21:19:03.865258+00:00"
+      "published": "2026-12-04T10:54:26.279212+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-03T21:19:03.865212+00:00"
+      "published": "2026-12-04T10:54:26.279184+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-03T21:19:01.590852+00:00"
+      "published": "2026-12-04T10:54:24.505339+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,217 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-03T21:19:00.412653+00:00"
+      "published": "2026-12-04T10:54:22.782553+00:00"
+    },
+    {
+      "id": "3e4050b164f6e89e",
+      "title": "Spain's Supreme Court accepts SpainDC's appeals against nation's new 'Data Center Decree'",
+      "link": "https://www.datacenterdynamics.com/en/news/the-supreme-court-grants-appeals-against-the-data-center-decree/",
+      "summary": "Interim government now has a deadline to file its arguments before the court rules on measures",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-04T10:40:14+00:00"
+    },
+    {
+      "id": "33f041bb3cc83233",
+      "title": "Sweden's grid operator pauses large load connection decisions as data center demand surges",
+      "link": "https://www.datacenterdynamics.com/en/news/swedens-grid-operator-pauses-large-load-connection-decisions-as-data-center-demand-surges/",
+      "summary": "Expected to last through to June 30 2027",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-04T10:38:03+00:00"
+    },
+    {
+      "id": "53134ccd95270fea",
+      "title": "Sponsored: Huawei Digital Power advances grid-forming validation with Fraunhofer IWES and launches a BESS value quantification tool developed in collaboration with VDE",
+      "link": "https://www.datacenterdynamics.com/en/product-news/huawei-digital-power-advances-grid-forming-validation-with-fraunhofer-iwes-and-launches-a-bess-value-quantification-tool-developed-in-collaboration-with-vde/",
+      "summary": "Combining VDE FNN-based grid-forming testing with transparent techno-economic analysis with VDE to support grid stability and battery storage bankability",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-04T10:00:00+00:00"
+    },
+    {
+      "id": "ab68b21dd4c02ede",
+      "title": "Sponsored: AI agents are talking: Here\u2019s how to listen in the right way",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/ai-agents-are-talking-heres-how-to-listen-in-the-right-way/",
+      "summary": "How AI is transforming network traffic and why greater network observability is needed as businesses scale up",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-04T09:00:00+00:00"
+    },
+    {
+      "id": "3b744a04624bd3f4",
+      "title": "The US is bad at building big power lines. That might change.",
+      "link": "https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja",
+      "summary": "See more from  Canary Media\u2019s \u200b\u201cChart of the Week\u201d column  .  The U.S. has a transmission problem: It\u2019s not building high-voltage power lines fast enough to keep up with soaring electricity demand and make the grid cleaner.\u00a0 For the past decade, construction of high-capacity transmission lines has been sluggish, even\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T08:30:00+00:00"
+    },
+    {
+      "id": "2b5d0eac2e281343",
+      "title": "BPA Launches Self-build Pilot Program to Speed Up Grid Expansion",
+      "link": "https://www.rtoinsider.com/152575-bpa-launches-self-build-pilot-program-speed-up-grid-expansion/",
+      "summary": "In a bid to quickly expand transmission availability, the Bonneville Power Administration announced a self-build option with five pilot projects to start as the agency prepares to open the program more broadly later in 2027.\nThe post BPA Launches Self-build Pilot Program to Speed Up Grid Expansion appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T01:54:10+00:00"
+    },
+    {
+      "id": "8ecae9ca5547b7c7",
+      "title": "AESO Retains Ramping Reserve Cost Rules for Alberta Loads",
+      "link": "https://www.rtoinsider.com/152648-aeso-retains-ramping-reserve-cost-rules-alberta-loads/",
+      "summary": "AESO rejected requests to change its proposed test that determines which loads pay for 30-minute ramping reserves.\nThe post AESO Retains Ramping Reserve Cost Rules for Alberta Loads appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T01:50:36+00:00"
+    },
+    {
+      "id": "59794428c1958c7e",
+      "title": "NEPOOL Participants Support Accreditation, Seasonal Capacity Changes",
+      "link": "https://www.rtoinsider.com/152678-nepool-participants-support-accreditation-seasonal-capacity-changes/",
+      "summary": "The NEPOOL Participants Committee voted to support a sweeping set of capacity market changes which would overhaul the RTO\u2019s capacity accreditation process and divide annual capacity commitment periods into summer and winter seasons.\nThe post NEPOOL Participants Support Accreditation, Seasonal Capacity Changes appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T01:02:11+00:00"
+    },
+    {
+      "id": "faa76ddd244176e1",
+      "title": "With BAAJA Now Law, FERC\u2019s Implementation Begins",
+      "link": "https://www.rtoinsider.com/152687-baaja-is-new-law-ferc-implementation-work-just-starting/",
+      "summary": "BAAJA, which was signed into law by President Donald Trump, includes major changes to transmission planning and siting that will give FERC plenty of work to do, including on open high-profile cases.\nThe post With BAAJA Now Law, FERC\u2019s Implementation Begins appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T01:00:29+00:00"
+    },
+    {
+      "id": "3ffa6a6ed7d277df",
+      "title": "CAISO Announces Reorg to Prepare for ROWE Transition",
+      "link": "https://www.rtoinsider.com/152680-caiso-announces-reorganization-to-prepare-for-rowe-transition/",
+      "summary": "CAISO said it will move quickly to establish a new division focused on serving its Western energy markets as it prepares to hand over market governance to the Regional Organization for Western Energy.\nThe post CAISO Announces Reorg to Prepare for ROWE Transition appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T00:57:57+00:00"
+    },
+    {
+      "id": "a32b096a51232ce2",
+      "title": "BPA Delays Draft Day-ahead Market Decision",
+      "link": "https://www.rtoinsider.com/152684-bpa-delays-draft-day-ahead-market-decision/",
+      "summary": "The Bonneville Power Administration is postponing its draft day-ahead market decision until early 2027, the federal power agency disclosed on its website without making an accompanying announcement.\nThe post BPA Delays Draft Day-ahead Market Decision appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-04T00:35:18+00:00"
+    },
+    {
+      "id": "d7e6944f61f5ea28",
+      "title": "MISO Board Delays IMM Design Change Decision Under 3rd-party Review",
+      "link": "https://www.rtoinsider.com/152710-miso-board-delays-imm-design-change-decision/",
+      "summary": "Following criticisms that directors were opaque about their consideration to create an in-house market monitor that could divide core duties with MISO\u2019s Independent Market Monitor, MISO\u2019s Board of Directors decided to postpone a decision by a few months.\nThe post MISO Board Delays IMM Design Change Decision Under 3rd-party Review appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T23:31:03+00:00"
+    },
+    {
+      "id": "a5a38757bfae56c0",
+      "title": "Consumer Advocates Appeal for Formal Org Status, MISO Monetary Support",
+      "link": "https://www.rtoinsider.com/152697-consumer-advocates-appeal-formal-org-status-miso-monetary-support/",
+      "summary": "MISO\u2019s consumer advocates\u00a0proposed the creation of an independent organization funded by MISO to advocate for the 43 million residential customers within the footprint.\nThe post Consumer Advocates Appeal for Formal Org Status, MISO Monetary Support appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T23:28:57+00:00"
+    },
+    {
+      "id": "2a79a7614ff28850",
+      "title": "BAAJA Gives FERC 90 Days to Reprice Data Center Transmission; RTOs will Feel it First",
+      "link": "https://www.rtoinsider.com/152682-baaja-gives-ferc-90-days-reprice-data-center-transmission/",
+      "summary": "Congress made the Section 206 finding itself, so the fight moves to method: how FERC defines incremental cost, how a mandatory retail floor sits over wholesale markets, and how fast RTOs can open behind-the-meter aggregation.\nThe post BAAJA Gives FERC 90 Days to Reprice Data Center Transmission; RTOs will Feel it First appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T23:19:56+00:00"
+    },
+    {
+      "id": "0dc394a31957d3ce",
+      "title": "SPP Sees High Probability of Meeting Winter Demand",
+      "link": "https://www.rtoinsider.com/152620-spp-ready-for-winter-demand/",
+      "summary": "SPP says it has a high probability of meeting this year's winter demand, its first while operating an RTO across the Eastern and Western Interconnections, with a 97.5% likelihood of serving historical peak load.\nThe post SPP Sees High Probability of Meeting Winter Demand appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T23:15:37+00:00"
+    },
+    {
+      "id": "0624630d3921629e",
+      "title": "DOE Advances Utah, Tennessee, and Oklahoma to Host-Agreement Talks for Nuclear Lifecycle Innovation Campuses",
+      "link": "https://www.powermag.com/doe-advances-utah-tennessee-and-oklahoma-to-host-agreement-talks-for-nuclear-lifecycle-innovation-campuses/",
+      "summary": "The Department of Energy (DOE) has selected Utah, Tennessee, and Oklahoma to begin drafting host agreements for its Nuclear Lifecycle Innovation Campuses (NLICs), advancing an initiative to develop integrated nuclear industrial complexes through federal\u2013state partnerships. The DOE\u2019s Office of Nuclear Energy announced the selections in a Dec. 1 post on X, saying negotiations \u201ccontinue to [\u2026]\nThe po",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T22:12:33+00:00"
+    },
+    {
+      "id": "b97c0fa4b9ac3495",
+      "title": "ERock Will Supply Generators for 486-MW Texas Data Center Campus",
+      "link": "https://www.powermag.com/erock-will-supply-generators-for-486-mw-texas-data-center-campus/",
+      "summary": "A Houston, Texas-based group said it has an agreement to support delivery and installation of its generators to provide power for a data center campus in that state. ERock, which provides utility-grade onsite power solutions, on December 3 announced a deal with a joint venture of Vistra, Diamondback, and Helix Digital Infrastructure to support the [\u2026]\nThe post ERock Will Supply Generators for 486-",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T22:06:56+00:00"
+    },
+    {
+      "id": "8d73e3c02fd0fa79",
+      "title": "New permitting reform law could boost geothermal power plants",
+      "link": "https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects",
+      "summary": "Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can extract earth\u2019s heat in more parts of the country. But developers still face major hurdles when it comes to building next-generation projects that supply carbon-free power around the clock. One of those\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T22:00:00+00:00"
+    },
+    {
+      "id": "7d90decbe4b33452",
+      "title": "How America\u2019s solar industry is reacting as big new tariffs set in",
+      "link": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+      "summary": "Friday kicks off a new era for the U.S. solar market. Trade protections known as\u00a0 Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials \u2014 plus an additional 15% tariff in most cases.\u00a0 The U.S. has raised the price of solar imports going back to the\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T22:00:00+00:00"
+    },
+    {
+      "id": "e39fe7d364a57bd8",
+      "title": "Machine Learning Curves: Grid Interconnections Embrace AI to Solve AI",
+      "link": "https://www.powermag.com/machine-learning-curves-grid-interconnections-embrace-ai-to-solve-ai/",
+      "summary": "Maybe artificial intelligence (AI) is a double-edged sword technologically, creating a scary energy problem and yet delivering the solution at the same time. Grid operators are working to find out if that can be the storybook ending to their challenges. The Electric Reliability Council of Texas (ERCOT), which oversees and manages most of the second-most-populated [\u2026]\nThe post Machine Learning Curv",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T21:47:05+00:00"
+    },
+    {
+      "id": "cb94e6e061dfe915",
+      "title": "X-energy and Centrica Secure First UK Advanced Nuclear Pipeline Endorsement for 960-MW Hartlepool Project",
+      "link": "https://www.powermag.com/x-energy-and-centrica-secure-first-uk-advanced-nuclear-pipeline-endorsement-for-960-mw-hartlepool-project/",
+      "summary": "The UK government on Dec. 3 granted its first in-principle endorsement under its Advanced Nuclear Pipeline to a proposed 960-MW advanced nuclear power plant in Hartlepool, opening talks with X-energy and Centrica over a financing framework that could underpin commercial deployment of the Xe-100 high-temperature gas-cooled reactor (HTGR) in Britain. The project is the first [\u2026]\nThe post X-energy an",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-03T21:33:53+00:00"
     },
     {
       "id": "4e86af7582265dea",
@@ -6141,176 +6351,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-13T11:16:32+00:00"
-    },
-    {
-      "id": "391ca40106961c51",
-      "title": "Turning cooling into compute",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/turning-cooling-into-compute/",
-      "summary": "How AI optimization of data hall cooling and the chiller plant frees power for compute in power-constrained data centers",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-13T10:29:06+00:00"
-    },
-    {
-      "id": "332f5c8af03beb1b",
-      "title": "Carrier Connect\u2019s Purecolo appoints Mark Kerr as CEO",
-      "link": "https://www.datacenterdynamics.com/en/news/carrier-connects-purecolo-appoints-mark-kerr-as-ceo/",
-      "summary": "Joins from Qu Data Centres",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-13T10:22:53+00:00"
-    },
-    {
-      "id": "b5014a64d22adb61",
-      "title": "STTGDC launches 22MW data center in Noida, India",
-      "link": "https://www.datacenterdynamics.com/en/news/sttgdc-launches-22mw-data-center-in-noida-india/",
-      "summary": "Neocloud Neysa to lease capacity in the facility",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-13T10:16:44+00:00"
-    },
-    {
-      "id": "7ba5f8754a2d69fd",
-      "title": "Insite DC files for four-building data center campus outside Melbourne, Australia",
-      "link": "https://www.datacenterdynamics.com/en/news/insite-dc-files-for-four-building-data-center-campus-outside-melbourne-australia/",
-      "summary": "Company looks to build in Tarneit",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-13T10:05:00+00:00"
-    },
-    {
-      "id": "76519d21e10b2c82",
-      "title": "Nscale brings online two data centers and 25,000 GPUs in 2.5 months",
-      "link": "https://www.datacenterdynamics.com/en/news/nscale-brings-online-two-data-centers-and-25000-gpus-in-25-months/",
-      "summary": "Latest prospectus also provides more details about agreements with Anthropic.",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-13T10:05:00+00:00"
-    },
-    {
-      "id": "11d4ae3f16b560d0",
-      "title": "Hydropower generation in the Southwest fell to record lows this summer",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-      "summary": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to t",
-      "source": "EIA Today in Energy",
-      "category": "ISO/RTO",
-      "region": "National",
-      "published": "2026-11-13T09:00:00+00:00"
-    },
-    {
-      "id": "a5cf766eabacdb34",
-      "title": "Solar PAC got revenge on clean energy\u2019s enemies in Congress",
-      "link": "https://www.canarymedia.com/articles/politics/solar-pac-revenge-in-congress",
-      "summary": "Before this election cycle, it was hard to identify any politician who feared the solar industry. The Invest in Tomorrow Coalition PAC set out to change that, and now has a roster of wins to back up its threats. The super PAC, funded and led by solar entrepreneurs and investors, emerged during the midterm primaries\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T08:30:00+00:00"
-    },
-    {
-      "id": "6d89421027098577",
-      "title": "The Iran war will cause global fossil fuel emissions to fall",
-      "link": "https://www.canarymedia.com/articles/emissions-reduction/turns-out-the-worlds-fossil-fuel-emissions-will-actually-drop-this-year",
-      "summary": "See more from  Canary Media\u2019s \u200b\u201cChart of the Week\u201d column  .  Global fossil fuel emissions are expected to dip this year for the first time since 2020.\u00a0 This time it was not plague but war driving the decline. The Iran war has caused brutal increases in oil and natural gas prices, leading many countries to cut their\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T08:30:00+00:00"
-    },
-    {
-      "id": "38d0e324e4e033ac",
-      "title": "N.Y. Launches Procurement Seeking Another Gigawatt of Storage",
-      "link": "https://www.rtoinsider.com/151345-ny-launches-second-battery-energy-storage-solicitation/",
-      "summary": "The Nov. 12 announcement by the New York State Energy Research and Development Authority comes two months after NYSERDA announced eight contracts totaling 950 MW from its first bulk storage solicitation.\nThe post N.Y. Launches Procurement Seeking Another Gigawatt of Storage appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T02:01:38+00:00"
-    },
-    {
-      "id": "e98856c60cf88bc5",
-      "title": "IESO Expects More Battery Make-whole Payments Under Revised Plan",
-      "link": "https://www.rtoinsider.com/151126-ieso-expects-more-battery-make-whole-payments-under-revised-proposal/",
-      "summary": "IESO expects its revised day-ahead settlement proposal for batteries to result in more make-whole payments than the previous design.\nThe post IESO Expects More Battery Make-whole Payments Under Revised Plan appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T01:20:54+00:00"
-    },
-    {
-      "id": "46c56029fdb0960d",
-      "title": "CISA, Peers Issue Quantum Security Guidance",
-      "link": "https://www.rtoinsider.com/151333-cisa-peers-issue-quantum-security-guidance/",
-      "summary": "U.S. and Australian cybersecurity agencies have published guidelines for evaluating vendors' preparedness for the transition to post-quantum cryptography.\nThe post CISA, Peers Issue Quantum Security Guidance appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T01:19:18+00:00"
-    },
-    {
-      "id": "65dcd3b3704c308a",
-      "title": "PJM OC Briefs: Nov. 5, 2026",
-      "link": "https://www.rtoinsider.com/151349-pjm-operating-committee-briefs-110526/",
-      "summary": "PJM\u2019s Operating Committee endorsed by acclamation revisions to the RTO\u2019s resource outage reporting guidelines, which were drafted through the document\u2019s periodic review.\nThe post PJM OC Briefs: Nov. 5, 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T00:41:39+00:00"
-    },
-    {
-      "id": "f9d8d8aed0821633",
-      "title": "BPA CEO Wants Deal on Residential Exchange Program to Avoid Litigation",
-      "link": "https://www.rtoinsider.com/151340-bpa-kavulla-wants-deal-residential-exchange-program/",
-      "summary": "Bonneville Power Administration CEO Travis Kavulla urged investor-owned utilities and public power to reach a deal on how the Northwest region should move forward with the Residential Exchange Program, saying a settlement would be better than \u201carduous and uncertain litigation.\u201d\nThe post BPA CEO Wants Deal on Residential Exchange Program to Avoid Litigation appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T00:39:17+00:00"
-    },
-    {
-      "id": "05877e15f5666eb0",
-      "title": "Trump Admin. Prepping More Federal Land for Data Centers",
-      "link": "https://www.rtoinsider.com/151327-trump-admin-prepping-more-federal-land-for-data-centers/",
-      "summary": "The Trump administration appears to be gearing up to advance data centers on federal lands despite the recent midterm elections results that saw Big Tech industry supporters voted out of office.\nThe post Trump Admin. Prepping More Federal Land for Data Centers appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T00:25:58+00:00"
-    },
-    {
-      "id": "b87dcb2ea450aac8",
-      "title": "Mass. and Nova Scotia Issue Offshore Wind Request for Information",
-      "link": "https://www.rtoinsider.com/151328-mass-nova-scotia-issue-offshore-wind-request-for-information/",
-      "summary": "Massachusetts and Nova Scotia are jointly seeking input on the potential development of offshore wind in Nova Scotia for delivery to New England.\nThe post Mass. and Nova Scotia Issue Offshore Wind Request for Information appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-12T23:39:31+00:00"
-    },
-    {
-      "id": "de4a7abece179a87",
-      "title": "PJM Winter 2026/27 Study Finds No Reliability Issues",
-      "link": "https://www.rtoinsider.com/151347-pjm-winter-2026-27-study-foresees-no-reliability-issues/",
-      "summary": "PJM is poised to maintain adequate reserve margins and face no reliability issues during the 2026/27 winter, although load management deployments may be needed during some scenarios, according to a study by the RTO\u2019s Operations Assessment Task Force.\nThe post PJM Winter 2026/27 Study Finds No Reliability Issues appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-12T23:30:47+00:00"
-    },
-    {
-      "id": "ebfed3e64fddbdf0",
-      "title": "Ohio GOP circulates bill that would stymie coal plant closures",
-      "link": "https://www.canarymedia.com/articles/fossil-fuels/ohio-gop-bill-stymie-coal-plant-closures",
-      "summary": "Republican lawmakers in Ohio are circulating a plan to keep coal plants open, even if an owner has a contractual obligation to close a facility. And they hope to pass it fast, before the new Democratic governor-elect, Amy Acton, takes office. A\u00a0 draft bill obtained by Canary Media would block coal-fired power plants\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-12T22:00:00+00:00"
     }
   ]
 }
