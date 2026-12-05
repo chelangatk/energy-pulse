@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T03:19:42.017095+00:00",
-  "count": 637,
+  "generated_at": "2026-12-05T19:53:31.471423+00:00",
+  "count": 635,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-05T03:19:39.532813+00:00"
+      "published": "2026-12-05T19:53:28.913430+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-05T03:19:39.532803+00:00"
+      "published": "2026-12-05T19:53:28.913422+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-05T03:19:39.532791+00:00"
+      "published": "2026-12-05T19:53:28.913411+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-05T03:19:39.532765+00:00"
+      "published": "2026-12-05T19:53:28.913384+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-05T03:19:37.721200+00:00"
+      "published": "2026-12-05T19:53:27.199206+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,57 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-05T03:19:36.859379+00:00"
+      "published": "2026-12-05T19:53:25.988327+00:00"
+    },
+    {
+      "id": "2a7fa89d1d111578",
+      "title": "Cellnex deploys Two TETRA Networks to strengthen emergency communications in Andalusia, Spain",
+      "link": "https://www.datacenterdynamics.com/en/news/cellnex-deploys-two-tetra-networks-to-strengthen-emergency-communications-in-andalusia-spain/",
+      "summary": "The contracts cover the modernization of the infrastructure of the M\u00e1laga Provincial Fire Department and the Mairena del Aljarafe Local Police Department in Seville",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-05T16:00:34+00:00"
+    },
+    {
+      "id": "3a6dd9f838950953",
+      "title": "Sponsored: Thermal triage: Not every watt needs intensive care",
+      "link": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
+      "summary": "AI data centers produce varied heat grades. Using one facility water loop and setpoint wastes compressor energy and power, like admitting every ER patient to the ICU wastes critical care",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-05T16:00:00+00:00"
+    },
+    {
+      "id": "6807d8046177cd7c",
+      "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
+      "link": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
+      "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-05T15:00:49+00:00"
+    },
+    {
+      "id": "e18ee6268c5ba2ac",
+      "title": "Sponsored: The progression of power",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
+      "summary": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-05T08:00:00+00:00"
+    },
+    {
+      "id": "fd07bb4e3e0ad1b1",
+      "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
+      "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
+      "summary": "Funding will be used to expand inference platform and compute footprint",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-05T06:00:38+00:00"
     },
     {
       "id": "58109eef478e3990",
@@ -6301,76 +6351,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-15T11:00:47+00:00"
-    },
-    {
-      "id": "67475a1b91eca872",
-      "title": "Developer Westend Real Assets buys two data centers in Hamburg",
-      "link": "https://www.datacenterdynamics.com/en/news/developer-westend-real-assets-buys-two-data-centers-in-hamburg/",
-      "summary": "The facilities were acquired from private equity firm Deutsche Beteiligungs",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T14:00:47+00:00"
-    },
-    {
-      "id": "0a49a9d7c0732fbc",
-      "title": "AirTrunk signs MoU for 1.8GW of data center capacity in Andhra Pradesh, India",
-      "link": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-mou-for-18gw-of-data-center-capacity-in-andhra-pradesh-india/",
-      "summary": "Company targets two projects outside Vizag",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T11:00:55+00:00"
-    },
-    {
-      "id": "421b111c8e5c24b0",
-      "title": "European Union offers to build data center for Moldova",
-      "link": "https://www.datacenterdynamics.com/en/news/european-union-offers-to-build-data-center-for-moldova/",
-      "summary": "The facility would help to protect the personal data of Moldovan citizens from cyberattacks",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T10:00:44+00:00"
-    },
-    {
-      "id": "049bc1796faaff11",
-      "title": "US flights resume after \"telecommunications outage\" causes nationwide ground stop, new tech rollout blamed",
-      "link": "https://www.datacenterdynamics.com/en/news/us-flights-resume-after-telecommunications-outage-causes-nationwide-ground-stop/",
-      "summary": "Routers \"overloaded with data\"",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T09:07:00+00:00"
-    },
-    {
-      "id": "c75486b32b29ea48",
-      "title": "Sponsored: When the pressure heats up, what really cools servers down?",
-      "link": "https://www.datacenterdynamics.com/en/marketwatch/when-the-pressure-heats-up-what-really-cools-servers-down/",
-      "summary": "Demand is leading to cooling constraints across the data center. Joint ventures and more sustainable chillers could provide the long-term answer",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T08:00:00+00:00"
-    },
-    {
-      "id": "62786bf78e358fa3",
-      "title": "Humain raises $667m for AI buildout in Saudi Arabia",
-      "link": "https://www.datacenterdynamics.com/en/news/humain-raises-667m-for-ai-buildout-in-saudi-arabia/",
-      "summary": "Funding secured alongside the National Infrastructure Fund",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T07:00:48+00:00"
-    },
-    {
-      "id": "f1b016525d02ccf4",
-      "title": "NTT Docomo to pilot data center heat-reuse for on-shore shrimp farm in Japan",
-      "link": "https://www.datacenterdynamics.com/en/news/ntt-docomo-to-pilot-data-center-heat-reuse-for-on-shore-shrimp-farm-in-japan/",
-      "summary": "Part of Tokyo city initiative to find uses for data center heat",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-14T05:00:42+00:00"
     }
   ]
 }
