@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:19:42.960127+00:00",
-  "count": 638,
+  "generated_at": "2026-12-05T03:19:42.017095+00:00",
+  "count": 637,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-04T20:19:39.944863+00:00"
+      "published": "2026-12-05T03:19:39.532813+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-04T20:19:39.944855+00:00"
+      "published": "2026-12-05T03:19:39.532803+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-04T20:19:39.944846+00:00"
+      "published": "2026-12-05T03:19:39.532791+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-04T20:19:39.944826+00:00"
+      "published": "2026-12-05T03:19:39.532765+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-04T20:19:37.620341+00:00"
+      "published": "2026-12-05T03:19:37.721200+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-04T20:19:36.657686+00:00"
+      "published": "2026-12-05T03:19:36.859379+00:00"
     },
     {
       "id": "58109eef478e3990",
@@ -6371,16 +6371,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-14T05:00:42+00:00"
-    },
-    {
-      "id": "2e9312d1c7c8b817",
-      "title": "Appalachian Power Investing Nearly $25 Billion For Gas and Coal Power Plants",
-      "link": "https://www.powermag.com/appalachian-power-investing-nearly-25-billion-for-gas-and-coal-power-plants/",
-      "summary": "West Virginia Gov. Patrick Morrisey said major state electric utility Appalachian Power will invest $17 billion to build new natural gas-fired power plants in the state. The Republican governor on November 12 also announced that the generator is making a separate $7.5-billion commitment to upgrade existing coal-fired power plants in the state. \u201cWest Virginia has [\u2026]\nThe post Appalachian Power Inve",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-13T21:05:31+00:00"
     }
   ]
 }
