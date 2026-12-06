@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T02:57:14.151477+00:00",
-  "count": 635,
+  "generated_at": "2026-12-06T19:52:52.477190+00:00",
+  "count": 632,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T02:57:11.775186+00:00"
+      "published": "2026-12-06T19:52:49.998991+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T02:57:11.775172+00:00"
+      "published": "2026-12-06T19:52:49.998977+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T02:57:11.775154+00:00"
+      "published": "2026-12-06T19:52:49.998960+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T02:57:11.775120+00:00"
+      "published": "2026-12-06T19:52:49.998930+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-06T02:57:10.329820+00:00"
+      "published": "2026-12-06T19:52:48.426763+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,57 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-06T02:57:09.046448+00:00"
+      "published": "2026-12-06T19:52:47.517291+00:00"
+    },
+    {
+      "id": "d186f6b44f4fc5f7",
+      "title": "MISO Long-range Tx Plans Now Total Almost $40B; 6 Projects Delayed",
+      "link": "https://www.rtoinsider.com/152808-miso-long-range-tx-plans-now-40b-6-projects-delayed/",
+      "summary": "MISO\u2019s two long-range transmission portfolios for the Midwest region now are expected to total nearly $40 billion, while the RTO reports that six projects from the first package are delayed by between a year to nearly three years.\nThe post MISO Long-range Tx Plans Now Total Almost $40B; 6 Projects Delayed appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-06T19:20:24+00:00"
+    },
+    {
+      "id": "1d862c6236efbc3d",
+      "title": "MISO Hopeful About Smaller, 125-GW Queue",
+      "link": "https://www.rtoinsider.com/152811-miso-hopeful-about-smaller-125-gw-queue/",
+      "summary": "MISO members commended the RTO for knocking down the size of its generator interconnection queue to a more manageable 125 GW from a 300-GW high.\nThe post MISO Hopeful About Smaller, 125-GW Queue appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-06T18:52:08+00:00"
+    },
+    {
+      "id": "7653c367b3a0e97d",
+      "title": "BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx",
+      "link": "https://www.rtoinsider.com/152703-baaja-fixed-permitting-clock-not-rto-entry-barrier-to-hvdc-tx/",
+      "summary": "BAAJA did not fix the underlying regulatory problems that prevent long-distance, controllable transmission from getting built in the United States, say opinion writers Jeff D. Makholm and Laura T.W. Oliver.\nThe post BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-06T16:16:42+00:00"
+    },
+    {
+      "id": "2f2e41a99fdb47d3",
+      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities\u2019 Challenges Today",
+      "link": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
+      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-06T11:10:41+00:00"
+    },
+    {
+      "id": "f5543fc90ce779e8",
+      "title": "Why every CFO in the data center industry is suddenly worried about energy",
+      "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
+      "summary": "An immense energy challenge",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-06T11:00:36+00:00"
     },
     {
       "id": "2a7fa89d1d111578",
@@ -6271,86 +6321,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-15T19:54:11+00:00"
-    },
-    {
-      "id": "a8ad592ad050c535",
-      "title": "$14.7B MTEP 26 Clears MISO Board Committee Vote",
-      "link": "https://www.rtoinsider.com/151431-mtep-26-clears-board-committee-vote/",
-      "summary": "More than half of the $14.7 billion costs spread across 532 projects in MISO\u2019s 2026 Transmission Expansion Plan are derived from large load entries on the system, prompting stakeholders to appeal for consumer protections.\nThe post $14.7B MTEP 26 Clears MISO Board Committee Vote appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T19:23:45+00:00"
-    },
-    {
-      "id": "34f5b30577dbba36",
-      "title": "BPA Misses Revenue Goals, Grows Workforce",
-      "link": "https://www.rtoinsider.com/151384-bpa-misses-revenue-target-grows-workforce/",
-      "summary": "The Bonneville Power Administration\u2019s net revenues ended $49 million below target by the end of fiscal year 2026 following court-ordered spill and a difficult water year, the agency\u2019s acting chief financial officer said.\nThe post BPA Misses Revenue Goals, Grows Workforce appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T19:21:09+00:00"
-    },
-    {
-      "id": "b129d6bae52f0c55",
-      "title": "MISO Vows Improvements After Rash of Market Pricing Errors, Delays",
-      "link": "https://www.rtoinsider.com/151483-miso-vows-improvements-after-market-pricing-errors-delays/",
-      "summary": "After its market has racked up a string of pricing errors in 2026, MISO announced it\u2019s embarking on a market quality initiative.\nThe post MISO Vows Improvements After Rash of Market Pricing Errors, Delays appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T18:44:54+00:00"
-    },
-    {
-      "id": "1e705e11514958a7",
-      "title": "MISO Rebuffs IMM\u2019s Advice to Restrict Market Reprices",
-      "link": "https://www.rtoinsider.com/151486-miso-rebuffs-imms-advice-restrict-market-reprices/",
-      "summary": "MISO announced it would not pursue changes to limit instances of market repricing as its Monitor suggested, instead committing to minimizing pricing errors in the first place.\nThe post MISO Rebuffs IMM\u2019s Advice to Restrict Market Reprices appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T18:26:57+00:00"
-    },
-    {
-      "id": "3f9c0f255af6c732",
-      "title": "DOE Directs Campbell Coal Plant to Stay Open Despite Court Ruling",
-      "link": "https://www.rtoinsider.com/151499-doe-directs-campbell-coal-plant-to-stay-open-despite-court-ruling/",
-      "summary": "Secretary of Energy Chris Wright directed the Campbell coal plant to stay open another 90 days, with DOE announcing the action as its appeal of a D.C. Circuit ruling is pending.\nThe post DOE Directs Campbell Coal Plant to Stay Open Despite Court Ruling appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T17:14:10+00:00"
-    },
-    {
-      "id": "efe9020dfcfc6832",
-      "title": "Southwest Hydro Output Falls to Record Lows, Further Decline Expected",
-      "link": "https://www.rtoinsider.com/151480-southwest-hydro-output-falls-record-lows/",
-      "summary": "Southwest hydroelectric output sank to record lows in summer 2026 and is expected to fall again inn 2027 in the face of prolonged drought, according to the Energy Information Administration.\nThe post Southwest Hydro Output Falls to Record Lows, Further Decline Expected appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T16:55:18+00:00"
-    },
-    {
-      "id": "2afb6c1f207fa28c",
-      "title": "SPP Hires Arielle Schwartz as Fed Policy Lead",
-      "link": "https://www.rtoinsider.com/151454-spp-hires-arielle-schwartz-fed-policy-lead/",
-      "summary": "SPP has strengthened its relationship with FERC by naming Arielle Schwartz as director of federal regulatory policy. She just happens to be the sister of FERC Chair Laura Swett.\nThe post SPP Hires Arielle Schwartz as Fed Policy Lead appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T16:48:32+00:00"
-    },
-    {
-      "id": "133784554235d582",
-      "title": "Airsys invests in digital boiler startup ThermAI",
-      "link": "https://www.datacenterdynamics.com/en/news/airsys-invests-in-digital-boiler-startup-thermai/",
-      "summary": "Cooling company providing spray-cooling technology to UK startup",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-15T11:00:47+00:00"
     }
   ]
 }
