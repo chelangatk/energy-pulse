@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T19:52:52.477190+00:00",
-  "count": 632,
+  "generated_at": "2026-12-07T02:58:54.444458+00:00",
+  "count": 627,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T19:52:49.998991+00:00"
+      "published": "2026-12-07T02:58:51.245532+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T19:52:49.998977+00:00"
+      "published": "2026-12-07T02:58:51.245525+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T19:52:49.998960+00:00"
+      "published": "2026-12-07T02:58:51.245515+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-06T19:52:49.998930+00:00"
+      "published": "2026-12-07T02:58:51.245486+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-06T19:52:48.426763+00:00"
+      "published": "2026-12-07T02:58:49.486247+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-06T19:52:47.517291+00:00"
+      "published": "2026-12-07T02:58:48.371435+00:00"
     },
     {
       "id": "d186f6b44f4fc5f7",
@@ -86,7 +86,7 @@
       "id": "7653c367b3a0e97d",
       "title": "BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx",
       "link": "https://www.rtoinsider.com/152703-baaja-fixed-permitting-clock-not-rto-entry-barrier-to-hvdc-tx/",
-      "summary": "BAAJA did not fix the underlying regulatory problems that prevent long-distance, controllable transmission from getting built in the United States, say opinion writers Jeff D. Makholm and Laura T.W. Oliver.\nThe post BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx appeared first on RTO Insider.",
+      "summary": "BAAJA did not fix the underlying regulatory problems that prevent long-distance, controllable transmission from getting built in the United States, say opinion writers Jeff D. Makholm and Laura T.W. Olive.\nThe post BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx appeared first on RTO Insider.",
       "source": "RTO Insider",
       "category": "Trade Press",
       "region": "National",
@@ -6271,56 +6271,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-16T08:30:00+00:00"
-    },
-    {
-      "id": "c749d3e7de7d4e97",
-      "title": "Debate Continues on Markets+ Voting Sectors at Go-live",
-      "link": "https://www.rtoinsider.com/151500-debate-continues-markets-voting-sectors-at-go-live/",
-      "summary": "The stakeholder leadership of SPP's Markets+ has agreed with a task force that it needs additional time to continue its negotiations over governance sector placement and voting representation that have become bogged down in recent months.\nThe post Debate Continues on Markets+ Voting Sectors at Go-live appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T21:06:55+00:00"
-    },
-    {
-      "id": "d92a63c57a367347",
-      "title": "Report: Utilities Need to Partner with Automakers to Manage EV Charging",
-      "link": "https://www.rtoinsider.com/151470-report-utilities-need-partner-automakers-manage-ev-charging/",
-      "summary": "As more consumers adopt electric vehicles, the electricity industry needs to work with automakers to coordinate charging so it does not overwhelm the power system, the Smart Electric Power Alliance says in a recent report.\nThe post Report: Utilities Need to Partner with Automakers to Manage EV Charging appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T21:05:03+00:00"
-    },
-    {
-      "id": "371f6b6f353a6a40",
-      "title": "PJM MRC/MC Preview: Nov. 18, 2026",
-      "link": "https://www.rtoinsider.com/151449-pjm-mrc-mc-preview-111826/",
-      "summary": "The PJM Markets and Reliability Committee will consider endorsing manual revisions, among other items on the agenda.\nThe post PJM MRC/MC Preview: Nov. 18, 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T21:02:17+00:00"
-    },
-    {
-      "id": "01ddc22a3d32dcc6",
-      "title": "BAAJA vs. Local Opposition to AI, Transmission and Clean Energy",
-      "link": "https://www.rtoinsider.com/151451-baaja-vs-local-opposition-ai-transmission-clean-energy/",
-      "summary": "Data centers have tapped into \u2500 and become emblematic of \u2500 deep-seated social fears and anxieties, and opposition to them is driving policy at the local, state, federal and international levels, writes Livewire columnist K Kaufmann.\nThe post BAAJA vs. Local Opposition to AI, Transmission and Clean Energy appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T20:26:08+00:00"
-    },
-    {
-      "id": "596515c72a5870d5",
-      "title": "NEPOOL PC Supports Most of ISO-NE\u2019s Proposed Large Load Changes",
-      "link": "https://www.rtoinsider.com/151473-nepool-pc-supports-most-of-iso-nes-proposed-large-load-changes/",
-      "summary": "The NEPOOL Participants Committee voted to approve most of ISO-NE\u2019s proposed treatment of large loads but did not support the New England transmission owners\u2019 proposed cost recovery approach.\nThe post NEPOOL PC Supports Most of ISO-NE\u2019s Proposed Large Load Changes appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-15T19:54:11+00:00"
     }
   ]
 }
