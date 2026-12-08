@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T01:17:35.378312+00:00",
-  "count": 625,
+  "generated_at": "2026-12-08T07:24:09.797358+00:00",
+  "count": 624,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T01:17:32.647329+00:00"
+      "published": "2026-12-08T07:24:06.900986+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T01:17:32.647318+00:00"
+      "published": "2026-12-08T07:24:06.900973+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T01:17:32.647304+00:00"
+      "published": "2026-12-08T07:24:06.900957+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T01:17:32.647275+00:00"
+      "published": "2026-12-08T07:24:06.900924+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-08T01:17:30.643229+00:00"
+      "published": "2026-12-08T07:24:04.921863+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,37 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-08T01:17:29.431613+00:00"
+      "published": "2026-12-08T07:24:03.975553+00:00"
+    },
+    {
+      "id": "04821d1fc190dfdf",
+      "title": "U.S. Solar Capacity Surpasses 300 GWdc in Q3",
+      "link": "https://www.rtoinsider.com/152868-seia-reports-us-solar-capacity-surpassed-300-gw/",
+      "summary": "The 10.4 GWdc of solar panels brought online in the third quarter of 2026 accounted for nearly half of all new U.S. power generation and lifted the solar fleet\u2019s capacity above 300 GWdc.\nThe post U.S. Solar Capacity Surpasses 300 GWdc in Q3 appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-08T05:01:06+00:00"
+    },
+    {
+      "id": "68a15e8b7ffc7fcf",
+      "title": "ISO-NE Large Load Proposal Receives Mixed Feedback Before FERC",
+      "link": "https://www.rtoinsider.com/152873-iso-ne-large-load-proposal-receives-mixed-feedback-ferc/",
+      "summary": "ISO-NE's proposed large load changes received mixed feedback in comments submitted to FERC, including strong pushback from generators and data center developers.\nThe post ISO-NE Large Load Proposal Receives Mixed Feedback Before FERC appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-08T01:23:44+00:00"
+    },
+    {
+      "id": "ad17ce029f2e1c6b",
+      "title": "NERC Addresses Data Centers\u2019 ROP Questions",
+      "link": "https://www.rtoinsider.com/152858-nerc-large-load-comment-responses/",
+      "summary": "NERC pushed back on concerns about the scope of proposed changes to its Rules of Procedure raised by data center operators.\nThe post NERC Addresses Data Centers\u2019 ROP Questions appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-08T01:21:40+00:00"
     },
     {
       "id": "aaee33bece1d734f",
@@ -226,7 +256,7 @@
       "id": "6cef5908437645a6",
       "title": "Texas has a plan to commercialize advanced nuclear",
       "link": "https://www.utilitydive.com/news/texas-agency-strategic-plan-commercializing-advanced-nuclear/876569/",
-      "summary": "The Texas Advanced Nuclear Energy Office received applications requesting a total of $1.66 billion for advanced nuclear development, it said \u2014 far beyond its initial $350 million grant funding.",
+      "summary": "The Texas Advanced Nuclear Energy Office has $350M in grant funding for advanced nuclear developers, and received 78 applications requesting a total of $1.66 billion, it said.",
       "source": "Utility Dive",
       "category": "Trade Press",
       "region": "National",
@@ -6211,46 +6241,6 @@
       "category": "ISO/RTO",
       "region": "National",
       "published": "2026-11-17T09:00:00+00:00"
-    },
-    {
-      "id": "c2c399f9e92f367b",
-      "title": "U.S. Exceeds 200 GWh of Installed Energy Storage Capacity",
-      "link": "https://www.powermag.com/u-s-exceeds-200-gwh-of-installed-energy-storage-capacity/",
-      "summary": "A report from the Solar Energy Industries Association (SEIA) and Benchmark Mineral Intelligence says installed energy storage capacity across the U.S. has topped 200 GWh. The news comes as the two groups, in their \u201cU.S. Energy Storage Market Outlook Q4 2026\u201d released November 17, said 14.3 GWh of new capacity was installed in the third [\u2026]\nThe post U.S. Exceeds 200 GWh of Installed Energy Storage ",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-17T05:02:29+00:00"
-    },
-    {
-      "id": "f87289029433dc9a",
-      "title": "U.S. Surpasses 200 GWh of Storage; 74 GWh Gain Projected for 2026",
-      "link": "https://www.rtoinsider.com/151594-seia-3q-battery-storage-deployment-report/",
-      "summary": "The latest industry snapshot of energy storage deployment shows the United States surpassing 200 GWh of installed capacity in the third quarter of 2026.\nThe post U.S. Surpasses 200 GWh of Storage; 74 GWh Gain Projected for 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-17T05:01:28+00:00"
-    },
-    {
-      "id": "60a0cdf6730a7cf9",
-      "title": "N.J. Launches VPP, Storage Programs",
-      "link": "https://www.rtoinsider.com/151444-new-jersey-program-virtual-power-plant-initiative-vpp/",
-      "summary": "New Jersey has launched a virtual power plant initiative and a related 250-MW storage development incentive program that officials hope will help shave up to 20% from the state\u2019s demand peaks.\nThe post N.J. Launches VPP, Storage Programs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-17T02:01:14+00:00"
-    },
-    {
-      "id": "298a64db4b942f25",
-      "title": "Oregon PUC OKs Pacific Power\u2019s Plan to Shield Customers from Data Center Costs",
-      "link": "https://www.rtoinsider.com/151590-oregon-puc-oks-pacific-powers-plan-shield-customers-data-center-costs/",
-      "summary": "The Oregon Public Utility Commission approved tariff revisions that would require new data centers in Pacific Power\u2019s service area to pay the full costs of serving their facilities under a direct contracting and direct assignment approach.\nThe post Oregon PUC OKs Pacific Power\u2019s Plan to Shield Customers from Data Center Costs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-17T01:24:03+00:00"
     }
   ]
 }
