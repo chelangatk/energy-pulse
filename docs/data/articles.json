@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T23:07:33.564356+00:00",
-  "count": 619,
+  "generated_at": "2026-12-09T06:23:28.177683+00:00",
+  "count": 615,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T23:07:31.253692+00:00"
+      "published": "2026-12-09T06:23:26.086085+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T23:07:31.253677+00:00"
+      "published": "2026-12-09T06:23:26.086072+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T23:07:31.253659+00:00"
+      "published": "2026-12-09T06:23:26.086057+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-08T23:07:31.253628+00:00"
+      "published": "2026-12-09T06:23:26.086023+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-08T23:07:29.817310+00:00"
+      "published": "2026-12-09T06:23:24.623159+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,57 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-08T23:07:28.487647+00:00"
+      "published": "2026-12-09T06:23:23.390239+00:00"
+    },
+    {
+      "id": "d8b06b2b5ec23ee9",
+      "title": "Ontario Market Monitor Questions 8-hour Minimum in LT2 Procurement",
+      "link": "https://www.rtoinsider.com/152962-ontario-market-monitor-questions-8-hour-min-lt2-procurement/",
+      "summary": "Ontario\u2019s Market Surveillance Panel said it found insufficient justification for IESO\u2019s 2024 decision to require eight hours of continuous output in the first capacity window of its Long-Term 2 procurement.\nThe post Ontario Market Monitor Questions 8-hour Minimum in LT2 Procurement appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-09T01:31:25+00:00"
+    },
+    {
+      "id": "3f1d2955ec549d6b",
+      "title": "NERC RSTC Members Approve Reorganizations",
+      "link": "https://www.rtoinsider.com/152960-nerc-rstc-members-approve-reorganizations/",
+      "summary": "The NERC Reliability and Security Technical Committee approved updates to its charter and subgroup organization at its final meeting of 2026.\nThe post NERC RSTC Members Approve Reorganizations appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-09T01:11:36+00:00"
+    },
+    {
+      "id": "504eb068e316bc6d",
+      "title": "U.S. Cities can Do More to Reduce Their Carbon Footprint",
+      "link": "https://www.rtoinsider.com/152973-us-cities-can-do-more-reduce-carbon-footprint/",
+      "summary": "A new ACEEE report ranks 75 U.S. cities\u2019 clean energy profiles, finding mixed results on policy enactment and implementation and identifying opportunities for further progress.\nThe post U.S. Cities can Do More to Reduce Their Carbon Footprint appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-09T00:15:37+00:00"
+    },
+    {
+      "id": "3e7678c8e11c5141",
+      "title": "BAAJA Transmission Drama Heads to FERC for Act 2",
+      "link": "https://www.rtoinsider.com/152976-baaja-transmission-drama-heads-to-ferc-act-2/",
+      "summary": "The Bipartisan American Affordability and Jobs Act is the most important electric utility regulatory reform in nearly a half-century, says power industry veteran Travis Kavulla, CEO of the Bonneville Power Administration.\nThe post BAAJA Transmission Drama Heads to FERC for Act 2 appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-08T23:45:00+00:00"
+    },
+    {
+      "id": "7d077f2d52e9a0cc",
+      "title": "ISO-NE Amends Proposed Reduction to Energy Offer Floor",
+      "link": "https://www.rtoinsider.com/152971-iso-ne-amends-offer-floor-proposal/",
+      "summary": "ISO-NE is proposing to lower its energy offer floor from -$150/MWh to -$300/MWh, backing off an earlier proposal to reduce the floor to -$1,000/MWh in response to stakeholder feedback.\nThe post ISO-NE Amends Proposed Reduction to Energy Offer Floor appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-08T23:39:57+00:00"
     },
     {
       "id": "0aa48798fadcd498",
@@ -6101,96 +6151,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-18T08:30:00+00:00"
-    },
-    {
-      "id": "9d461f644b1a76e0",
-      "title": "AEU Finds Major Benefits from Tripling \u2018Grid Edge Resources\u2019",
-      "link": "https://www.rtoinsider.com/151702-aeu-finds-major-benefits-tripling-grid-edge-resources/",
-      "summary": "A study from Advanced Energy United finds wholesale markets would benefit to the tune of billions of dollars by tripling their use of distributed resources.\nThe post AEU Finds Major Benefits from Tripling \u2018Grid Edge Resources\u2019 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T05:01:44+00:00"
-    },
-    {
-      "id": "6d441f00b7df88ad",
-      "title": "The POWER Podcast",
-      "link": "https://www.powermag.com/the-power-podcast/",
-      "summary": "The POWER Podcast is available through Apple Podcasts, Spotify, YouTube, YouTube Music, Amazon Music, iHeart, TuneIn, SoundCloud, and some other podcast apps. Follow the links below to subscribe via your favorite platform: Apple Podcasts Spotify YouTube YouTube Music Amazon Music iHeart TuneIn SoundCloud The POWER Podcast Archive: Spiky AI Loads Are Forcing a Rethink of [\u2026]\nThe post The POWER Podc",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T05:00:00+00:00"
-    },
-    {
-      "id": "169a5d307edd64c0",
-      "title": "NERC Rule Changes Headed to Board for Approval",
-      "link": "https://www.rtoinsider.com/151698-nerc-rule-changes-headed-to-board-for-approval/",
-      "summary": "At its meeting in December, NERC\u2019s Board of Trustees will consider a set of revisions to the ERO\u2019s Rules of Procedure that form part of the organization\u2019s effort to reshape its standards development process and committee structure.\nThe post NERC Rule Changes Headed to Board for Approval appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T01:12:38+00:00"
-    },
-    {
-      "id": "324199cc21679a57",
-      "title": "FERC Grants Delay of Ambient-adjusted Ratings for Major ISO-NE TOs",
-      "link": "https://www.rtoinsider.com/151690-ferc-grants-delay-ambient-adjusted-ratings-iso-ne-tos/",
-      "summary": "On the eve of the implementation deadline for ambient-adjusted ratings in ISO-NE, FERC agreed to a two-year delay to the deadline for the region\u2019s major investor-owned transmission companies.\nThe post FERC Grants Delay of Ambient-adjusted Ratings for Major ISO-NE TOs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T01:10:49+00:00"
-    },
-    {
-      "id": "8620e519771b1373",
-      "title": "IESO will Not Offer Early Payments for Toronto Third Line",
-      "link": "https://www.rtoinsider.com/151585-ieso-will-not-offer-early-payments-toronto-third-line/",
-      "summary": "IESO said it will not offer payments for the Toronto Third Line before the project enters service. The winning transmitter can apply to the Ontario Energy Board to recover costs before the project\u2019s planned 2037 in-service date.\nThe post IESO will Not Offer Early Payments for Toronto Third Line appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T00:45:35+00:00"
-    },
-    {
-      "id": "b68310a909723d4c",
-      "title": "DOE Providing $2.8B Loan for Wyoming Intertie",
-      "link": "https://www.rtoinsider.com/151710-doe-grants-conditional-loan-wyoming-intertie-project/",
-      "summary": "The U.S. Department of Energy will provide a $2.8 billion conditional loan to Grid United for a 106-mile Wyoming transmission line that will connect SPP\u2019s Eastern Interconnection footprint with the Western Interconnection.\nThe post DOE Providing $2.8B Loan for Wyoming Intertie appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T00:14:25+00:00"
-    },
-    {
-      "id": "d8e1bbfc5164a1c1",
-      "title": "MISO Submits Wide-ranging Response to FERC\u2019s Large Load Show-cause Order",
-      "link": "https://www.rtoinsider.com/151705-miso-submits-wide-ranging-filing-ferc-large-load-show-cause-order/",
-      "summary": "MISO has put the finishing touches on an all-encompassing response to FERC\u2019s show-cause order on large load interconnections.\nThe post MISO Submits Wide-ranging Response to FERC\u2019s Large Load Show-cause Order appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-18T00:12:58+00:00"
-    },
-    {
-      "id": "3c7e07e01a0c88ac",
-      "title": "ROWE Board Approves $8.75M Loan for Start-up Operations",
-      "link": "https://www.rtoinsider.com/151700-rowe-board-approves-loan-start-up-operations/",
-      "summary": "The Regional Organization for Western Energy Board of Directors approved an $8.75 million loan agreement with Wells Fargo that will fund the new entity\u2019s operations in the year before it assumes governance of CAISO\u2019s electricity markets in early 2028.\nThe post ROWE Board Approves $8.75M Loan for Start-up Operations appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-17T23:41:58+00:00"
-    },
-    {
-      "id": "79ec038d8cb362a6",
-      "title": "Nvidia doubles quarterly earnings, raises forecast, \u201cdoes not intend to reinstate Jensen as CEO\u201d",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-doubles-quarterly-earnings-raises-forecast-does-not-intend-to-reinstate-jensen-as-ceo/",
-      "summary": "Huge earnings, but CEO drama casts a long shadow",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-17T23:26:03+00:00"
     }
   ]
 }
