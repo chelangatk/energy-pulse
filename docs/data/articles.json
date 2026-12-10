@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:25:45.276645+00:00",
+  "generated_at": "2026-12-10T10:08:29.086077+00:00",
   "count": 627,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-10T02:25:42.619311+00:00"
+      "published": "2026-12-10T10:08:26.280476+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-10T02:25:42.619299+00:00"
+      "published": "2026-12-10T10:08:26.280464+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-10T02:25:42.619285+00:00"
+      "published": "2026-12-10T10:08:26.280450+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-10T02:25:42.619253+00:00"
+      "published": "2026-12-10T10:08:26.280418+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-10T02:25:40.617015+00:00"
+      "published": "2026-12-10T10:08:24.321581+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,37 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-10T02:25:39.446284+00:00"
+      "published": "2026-12-10T10:08:23.412080+00:00"
+    },
+    {
+      "id": "55df0a2c9eebbfac",
+      "title": "East Coast states are searching for the way forward on offshore wind",
+      "link": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
+      "summary": "At the tail end of 2016, America\u2019s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future for the East Coast power grid.\u00a0 That vision has become more complicated in the 10 years since Block Island\u2019s arrival.\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-10T08:30:00+00:00"
+    },
+    {
+      "id": "c7c1b0ea1adcc307",
+      "title": "Connectivity: The hidden ingredient in energy storage success",
+      "link": "https://www.canarymedia.com/articles/sponsored/connectivity-the-hidden-ingredient-in-energy-storage-success",
+      "summary": "Andy Bowman heard plenty of skepticism when he founded Jupiter Power as a stand-alone utility-scale grid storage developer in 2017. At the time, he said, the conventional wisdom was that storage made sense only when co-located with solar. That way, it could access a 30 percent federal tax credit.\u00a0 People wondered why\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-10T08:30:00+00:00"
+    },
+    {
+      "id": "49691cb60b1b983c",
+      "title": "Sponsored: Fiber can\u2019t be an afterthought for AI data centers",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/fiber-cant-be-an-afterthought-for-ai-data-centers/",
+      "summary": "AFL's Keith Sullivan explains why cabling has become one of the hardest parts of an AI build to get right",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-10T08:00:00+00:00"
     },
     {
       "id": "9bc5a52e66a08a5e",
@@ -181,6 +211,16 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-09T19:30:00+00:00"
+    },
+    {
+      "id": "98596ab18850794b",
+      "title": "Guide to APAC data center expansion",
+      "link": "https://www.datacenterdynamics.com/en/whitepapers/guide-to-apac-data-center-expansion/",
+      "summary": "Strategic insights for scaling high-density capacity across established and emerging APAC markets",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-09T19:08:00+00:00"
     },
     {
       "id": "2f2e41a99fdb47d3",
@@ -6231,46 +6271,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-19T10:55:14+00:00"
-    },
-    {
-      "id": "ca92fb6031c92696",
-      "title": "Oil flows through Middle East chokepoints increased in the third quarter",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=",
-      "summary": "Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26), according to our recently published Global Energy Security Data.",
-      "source": "EIA Today in Energy",
-      "category": "ISO/RTO",
-      "region": "National",
-      "published": "2026-11-19T09:00:00+00:00"
-    },
-    {
-      "id": "4e66415a936ed876",
-      "title": "Wisconsin\u2019s new Dem trifecta could be a boon for clean energy",
-      "link": "https://www.canarymedia.com/articles/politics/wisconsin-dem-trifecta-clean-energy",
-      "summary": "The Democratic sweep in this year\u2019s midterm elections has opened up new opportunities for advancing the clean energy transition in states across the country. That\u2019s particularly true in Wisconsin, where Democrats will have a trifecta for the first time in 16 years, and which has lagged behind its Midwestern neighbors\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-19T08:30:00+00:00"
-    },
-    {
-      "id": "ed617470a754cf15",
-      "title": "Massachusetts pilot program offers free batteries and extra cash",
-      "link": "https://www.canarymedia.com/articles/batteries/massachusetts-pilot-program-free-batteries",
-      "summary": "A Massachusetts utility has announced plans to use home batteries to help 125 low-income families save money and keep the lights on during power outages \u2014 all at no cost to them. If successful, the pilot program could serve as a model for similar initiatives throughout the state, as utilities pursue a mandate to\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-19T08:30:00+00:00"
-    },
-    {
-      "id": "a2b6865c524020f1",
-      "title": "How solar and storage are powering a new era of American manufacturing",
-      "link": "https://www.canarymedia.com/articles/sponsored/how-solar-and-storage-are-powering-a-new-era-of-american-manufacturing",
-      "summary": "In the early 2020s, U. S. Steel launched a nationwide search to find the best location for a new factory. The company had recently completed its acquisition of the Big River Steel mill in Osceola, Arkansas. The goal of the expansion: Replicate the success of Big River Steel, which supplies the automotive,\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-19T08:30:00+00:00"
     }
   ]
 }
