@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T05:19:28.564104+00:00",
-  "count": 621,
+  "generated_at": "2026-12-11T11:22:30.018767+00:00",
+  "count": 628,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-11T05:19:26.075899+00:00"
+      "published": "2026-12-11T11:22:26.653493+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-11T05:19:26.075888+00:00"
+      "published": "2026-12-11T11:22:26.653479+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-11T05:19:26.075874+00:00"
+      "published": "2026-12-11T11:22:26.653462+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-11T05:19:26.075845+00:00"
+      "published": "2026-12-11T11:22:26.653436+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-11T05:19:24.164067+00:00"
+      "published": "2026-12-11T11:22:24.924998+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,97 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-11T05:19:23.372782+00:00"
+      "published": "2026-12-11T11:22:24.195889+00:00"
+    },
+    {
+      "id": "9a7153303e8f533f",
+      "title": "Two more buildings topped out at Project Jupiter campus in New Mexico",
+      "link": "https://www.datacenterdynamics.com/en/news/two-more-buildings-topped-out-at-project-jupiter-campus-in-new-mexico/",
+      "summary": "First building topped out October",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T11:19:59+00:00"
+    },
+    {
+      "id": "2ffd8893be23cd99",
+      "title": "Emtel and Mauritius Telecom partner on subsea cable project",
+      "link": "https://www.datacenterdynamics.com/en/news/emtel-and-mauritius-telecom-partner-on-subsea-cable-project/",
+      "summary": "Cable to link to Google\u2019s America-India Connect Initiative",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T09:44:16+00:00"
+    },
+    {
+      "id": "ebefd9cc63931d00",
+      "title": "Zayo breaks ground on Nevada Middle Mile project",
+      "link": "https://www.datacenterdynamics.com/en/news/zayo-breaks-ground-on-nevada-middle-mile-project/",
+      "summary": "The company has been tasked to build, operate, maintain, and commercialize the network",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T09:00:42+00:00"
+    },
+    {
+      "id": "c0b6b4bb0b619168",
+      "title": "CDC plans 480MW data center campus outside Melbourne, Australia",
+      "link": "https://www.datacenterdynamics.com/en/news/cdc-plans-480mw-data-center-campus-outside-melbourne-australia/",
+      "summary": "Takes over HyperDC's project near Geelong",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T08:59:14+00:00"
+    },
+    {
+      "id": "51d65b8f0ca9196d",
+      "title": "Telecom Egypt launches new domestic subsea cable and cable landing station",
+      "link": "https://www.datacenterdynamics.com/en/news/telecom-egypt-launches-new-domestic-subsea-cable-and-cable-landing-station/",
+      "summary": "Sharm El Sheikh landing station opens, hosting Sharm El Sheikh-Ras Ghareb cable",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T08:57:39+00:00"
+    },
+    {
+      "id": "9ef9b6d8f5ca6bf9",
+      "title": "AT&T touts AST SpaceMobile VoLTE calls hand-off success",
+      "link": "https://www.datacenterdynamics.com/en/news/att-touts-ast-spacemobile-volte-calls-hand-off-success/",
+      "summary": "As carrier says this paves the way for the satellite to extend terrestrial coverage",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T08:56:46+00:00"
+    },
+    {
+      "id": "f873f90eface03dd",
+      "title": "Digital Realty starts work on 27MW data center in Jakarta, Indonesia",
+      "link": "https://www.datacenterdynamics.com/en/news/digital-realty-starts-work-on-27mw-data-center-in-jakarta-indonesia/",
+      "summary": "Company adding new building to existing campus",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-11T08:40:00+00:00"
+    },
+    {
+      "id": "45859f19dedc6301",
+      "title": "Virtual power plants may finally take off under new permitting law",
+      "link": "https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law",
+      "summary": "Most of the excitement \u2014 and anger \u2014\u00a0over the\u00a0 new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines.\u00a0 But tucked into the\u00a0Bipartisan American Affordability and Jobs Act is a largely overlooked section\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-11T08:30:00+00:00"
+    },
+    {
+      "id": "d10a0f9112096396",
+      "title": "EVs are winning in Europe, thanks to high gas prices",
+      "link": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+      "summary": "See more from  Canary Media\u2019s \u200b\u201cChart of the Week\u201d column  .  Electric cars are catching on around the world \u2014 and the tech just hit a major milestone in Europe.\u00a0 Battery-electric cars outsold purely gasoline-fueled cars in the European Union between November 2025 and October 2026, according to\u00a0 data from think tank\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-11T08:30:00+00:00"
     },
     {
       "id": "04914ba7fc1c6192",
@@ -240,7 +330,7 @@
       "source": "Data Center Dynamics",
       "category": "Data Centers & Load Growth",
       "region": "National",
-      "published": "2026-12-10T16:46:52+00:00"
+      "published": "2026-12-10T16:46:00+00:00"
     },
     {
       "id": "56ef8a3e35e466ae",
@@ -6191,26 +6281,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-20T12:42:36+00:00"
-    },
-    {
-      "id": "ee0ccbc07972825d",
-      "title": "It\u2019s official: 2026 is the year of lost solar in North Carolina",
-      "link": "https://www.canarymedia.com/articles/solar/2026-year-of-lost-solar-north-carolina",
-      "summary": "This spring, when North Carolina\u2019s top utility regulator abruptly canceled bidding for new Duke Energy large solar contracts for 2026,\u00a0 critics filed an array of legal motions in protest , calling the unilateral order from the chair of the Utilities Commission \u201carbitrary and capricious\u201d \u2014 and likely illegal. But as\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-20T08:30:00+00:00"
-    },
-    {
-      "id": "826901eca5f0fab7",
-      "title": "It\u2019s another banner year for batteries in the US",
-      "link": "https://www.canarymedia.com/articles/batteries/another-banner-year-us-energy-storage-installations",
-      "summary": "See more from  Canary Media\u2019s \u200b\u201cChart of the Week\u201d column  .  Batteries are booming in America. Over the first nine months of this year, the U.S. installed 20% more battery storage capacity than it did in the same period last year, according to a\u00a0 new report by the Solar Energy Industries Association and Benchmark\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-20T08:30:00+00:00"
     }
   ]
 }
