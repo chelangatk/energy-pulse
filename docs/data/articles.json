@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T05:08:34.537637+00:00",
-  "count": 625,
+  "generated_at": "2026-12-12T11:41:55.021671+00:00",
+  "count": 624,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T05:08:31.117784+00:00"
+      "published": "2026-12-12T11:41:52.334372+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T05:08:31.117777+00:00"
+      "published": "2026-12-12T11:41:52.334365+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T05:08:31.117768+00:00"
+      "published": "2026-12-12T11:41:52.334356+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T05:08:31.117752+00:00"
+      "published": "2026-12-12T11:41:52.334339+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-12T05:08:29.500528+00:00"
+      "published": "2026-12-12T11:41:50.697073+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-12T05:08:28.948796+00:00"
+      "published": "2026-12-12T11:41:49.926209+00:00"
     },
     {
       "id": "aaedd293fd7c976c",
@@ -6241,16 +6241,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-21T16:00:00+00:00"
-    },
-    {
-      "id": "9829b7c16b18b844",
-      "title": "Securing the turbine is only half the battle: the emissions monitoring path to data center power",
-      "link": "https://www.datacenterdynamics.com/en/opinions/securing-the-turbine-is-only-half-the-battle-the-emissions-monitoring-path-to-data-center-power/",
-      "summary": "Demonstrating compliance is what turns it into power",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-21T11:00:28+00:00"
     }
   ]
 }
