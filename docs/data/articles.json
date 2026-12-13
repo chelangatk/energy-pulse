@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:41:55.021671+00:00",
+  "generated_at": "2026-12-13T03:57:04.678748+00:00",
   "count": 624,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T11:41:52.334372+00:00"
+      "published": "2026-12-13T03:57:01.830655+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T11:41:52.334365+00:00"
+      "published": "2026-12-13T03:57:01.830646+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T11:41:52.334356+00:00"
+      "published": "2026-12-13T03:57:01.830635+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-12T11:41:52.334339+00:00"
+      "published": "2026-12-13T03:57:01.830610+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-12T11:41:50.697073+00:00"
+      "published": "2026-12-13T03:57:00.399036+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,17 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-12T11:41:49.926209+00:00"
+      "published": "2026-12-13T03:56:54.847595+00:00"
+    },
+    {
+      "id": "bd0faa0a6ce833c4",
+      "title": "Sponsored: The cooling question is settled: Five predictions for AI data centers in 2027",
+      "link": "https://www.datacenterdynamics.com/en/opinions/the-cooling-question-is-settled-five-predictions-for-ai-data-centers-in-2027/",
+      "summary": "Looking ahead to 2027, Gordon Johnson, senior CFD manager at Subzero Engineering, expects to see five shifts that will shape how next-generation AI facilities are designed, built, and operated",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-12T16:00:00+00:00"
     },
     {
       "id": "aaedd293fd7c976c",
@@ -6231,16 +6241,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-22T11:00:43+00:00"
-    },
-    {
-      "id": "f6ebadfd21a273d1",
-      "title": "Sponsored: The hidden efficiency gap in data center containment",
-      "link": "https://www.datacenterdynamics.com/en/opinions/the-hidden-efficiency-gap-in-data-center-containment/",
-      "summary": "How a small seam above the hot aisle or missing roof over the cold aisle has been covertly inflating cooling costs, and how to close it without breaking fire code",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-21T16:00:00+00:00"
     }
   ]
 }
