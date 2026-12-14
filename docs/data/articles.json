@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:25:19.459218+00:00",
-  "count": 624,
+  "generated_at": "2026-12-14T03:17:06.757966+00:00",
+  "count": 623,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-13T09:25:17.620339+00:00"
+      "published": "2026-12-14T03:17:04.060874+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-13T09:25:17.620325+00:00"
+      "published": "2026-12-14T03:17:04.060860+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-13T09:25:17.620308+00:00"
+      "published": "2026-12-14T03:17:04.060841+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-13T09:25:17.620281+00:00"
+      "published": "2026-12-14T03:17:04.060808+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-13T09:25:16.253702+00:00"
+      "published": "2026-12-14T03:17:02.598392+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,67 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-13T09:25:15.389598+00:00"
+      "published": "2026-12-14T03:17:01.500687+00:00"
+    },
+    {
+      "id": "d47c32bd6c09ebee",
+      "title": "ERCOT Batch Zero Reports Give \u2018Clearer\u2019 Picture",
+      "link": "https://www.rtoinsider.com/153249-ercot-releases-batch-zero-verification-audit/",
+      "summary": "Data centers have told ERCOT they will need more than 180 GW of power by 2032, according to results of the Batch Zero verification audit and a report on the facilities' effects to communities.\nThe post ERCOT Batch Zero Reports Give \u2018Clearer\u2019 Picture appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-13T20:52:03+00:00"
+    },
+    {
+      "id": "4d4742dbd2c0acde",
+      "title": "NYISO Delays Demand Curve Reset Project Vote",
+      "link": "https://www.rtoinsider.com/153162-nyiso-delays-demand-curve-reform-project-tariff-vote/",
+      "summary": "NYISO agreed to delay a vote on its proposed tariff revisions altering the process for resetting the capacity market demand curve after stakeholders requested more time to evaluate them.\nThe post NYISO Delays Demand Curve Reset Project Vote appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-13T19:50:36+00:00"
+    },
+    {
+      "id": "4d5bb9a4e5e91a38",
+      "title": "Consumer Advocates Go to Court over RBP Proposal",
+      "link": "https://www.rtoinsider.com/153258-consumer-advocates-go-to-court-over-rbp-proposal/",
+      "summary": "The Maryland Office of People's Counsel, along with ratepayer advocates for D.C. and New Jersey, is challenging FERC's Reliability Backstop Procurement order in a suit filed with the D.C. Circuit.\nThe post Consumer Advocates Go to Court over RBP Proposal appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-13T18:36:22+00:00"
+    },
+    {
+      "id": "29ce669b79ba3465",
+      "title": "Complaint Alleges Lack of Independence and Regional Planning in Southeast",
+      "link": "https://www.rtoinsider.com/153267-complaint-alleges-lack-independence-regional-planning-southeast/",
+      "summary": "The complaint asks FERC to make the Southeast's main regional planning region engage in a more independent and robust planning process, compared to what it calls a box-checking process that has emerged with Order 1000 compliance.\nThe post Complaint Alleges Lack of Independence and Regional Planning in Southeast appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-13T18:14:34+00:00"
+    },
+    {
+      "id": "7399175dca891793",
+      "title": "NYPA Boosts Renewable Pipeline to 7.8 GW but Warns of Attrition",
+      "link": "https://www.rtoinsider.com/153256-nypa-boosts-renewable-pipeline-but-faces-attrition/",
+      "summary": "The latest iteration of NYPA's Renewables Strategic Plan illustrates the state-owned power-producer\u2019s continued progress and continuing setbacks.\nThe post NYPA Boosts Renewable Pipeline to 7.8 GW but Warns of Attrition appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-13T18:12:12+00:00"
+    },
+    {
+      "id": "ae22998722444af1",
+      "title": "Stakeholders Worry MISO Restudy Cap will Hike Cost Allocation on Network Upgrades",
+      "link": "https://www.rtoinsider.com/153269-stakeholders-worry-miso-restudy-cap-will-hike-cost-allocation-on-network-upgrades/",
+      "summary": "Some MISO stakeholders remain skeptical the RTO will be able to reduce late-stage restudies in its generation interconnection queue without setting off feuds over reworked cost allocation assignments.\nThe post Stakeholders Worry MISO Restudy Cap will Hike Cost Allocation on Network Upgrades appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-13T16:45:24+00:00"
     },
     {
       "id": "bd0faa0a6ce833c4",
@@ -6171,76 +6231,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-23T08:30:00+00:00"
-    },
-    {
-      "id": "7171d48450580d55",
-      "title": "Draft Rules Require Grid Tests for Large Ontario Data Centers",
-      "link": "https://www.rtoinsider.com/151868-draft-rules-require-grid-tests-for-large-ontario-data-centers/",
-      "summary": "Ontario data centers and other computational loads over 10 MW would have to demonstrate they meet grid reliability standards before entering regular service, pursuant to draft amendments that IESO presented at an engagement.\nThe post Draft Rules Require Grid Tests for Large Ontario Data Centers appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-22T20:33:57+00:00"
-    },
-    {
-      "id": "a338a225aff1ff26",
-      "title": "MISO Detects Ample Potential Needs in Early Long-range Planning",
-      "link": "https://www.rtoinsider.com/151992-miso-detects-ample-potential-needs-in-early-long-range-system-planning/",
-      "summary": "MISO unveiled hundreds of potential reliability and economic issues it foresees on its system over the next two decades if it doesn\u2019t plan more long-range transmission.\nThe post MISO Detects Ample Potential Needs in Early Long-range Planning appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-22T20:32:06+00:00"
-    },
-    {
-      "id": "6b47b9d4e03f5be3",
-      "title": "N.Y. Lays out Master Plan, Rallies Partners Toward 5-GW Nuclear Goal",
-      "link": "https://www.rtoinsider.com/152016-new-york-nuclear-summit/",
-      "summary": "New York\u2019s third nuclear summit laid out the progress Gov. Kathy Hochul\u2019s administration has made since she launched a drive to get 5 GW of nuclear capacity built in the state.\nThe post N.Y. Lays out Master Plan, Rallies Partners Toward 5-GW Nuclear Goal appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-22T20:30:55+00:00"
-    },
-    {
-      "id": "92e415ed8a74bf92",
-      "title": "N.Y. Continues but Diversifies its Offshore Wind Investments",
-      "link": "https://www.rtoinsider.com/152019-ny-continues-but-diversifies-its-offshore-wind-energy/",
-      "summary": "New York has awarded $228 million in grants to build port infrastructure that can support offshore wind power infrastructure but also pivot to other activities.\nThe post N.Y. Continues but Diversifies its Offshore Wind Investments appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-22T20:25:39+00:00"
-    },
-    {
-      "id": "4bf059ffff5c4d5f",
-      "title": "ERCOT\u2019s Vegas to Receive Hefty Pay Package After Delay",
-      "link": "https://www.rtoinsider.com/ercots-vegas-to-receive-hefty-pay-package-after-delay/",
-      "summary": "ERCOT has filed Pablo Vegas' compensation package with the PUC. It is unchanged from September, when it was pulled after political pressure over what could amount to nearly $30 million over the next seven years.\nThe post ERCOT\u2019s Vegas to Receive Hefty Pay Package After Delay appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-22T20:23:33+00:00"
-    },
-    {
-      "id": "c2d2b26cf48e1c6c",
-      "title": "Why the next phase of the data center buildout runs on light",
-      "link": "https://www.datacenterdynamics.com/en/opinions/why-the-next-phase-of-the-data-center-buildout-runs-on-light/",
-      "summary": "Copper is running out of reach",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-22T15:00:32+00:00"
-    },
-    {
-      "id": "c4c7c47a41fd4215",
-      "title": "Britain is hosting the AI boom, not owning it",
-      "link": "https://www.datacenterdynamics.com/en/opinions/britain-is-hosting-the-ai-boom-not-owning-it/",
-      "summary": "Is there a flaw in the logic",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-22T11:00:43+00:00"
     }
   ]
 }
