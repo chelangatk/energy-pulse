@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T03:17:06.757966+00:00",
-  "count": 623,
+  "generated_at": "2026-12-14T09:49:30.408121+00:00",
+  "count": 626,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-14T03:17:04.060874+00:00"
+      "published": "2026-12-14T09:49:27.989888+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-14T03:17:04.060860+00:00"
+      "published": "2026-12-14T09:49:27.989877+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-14T03:17:04.060841+00:00"
+      "published": "2026-12-14T09:49:27.989863+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-14T03:17:04.060808+00:00"
+      "published": "2026-12-14T09:49:27.989833+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-14T03:17:02.598392+00:00"
+      "published": "2026-12-14T09:49:26.641380+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,47 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-14T03:17:01.500687+00:00"
+      "published": "2026-12-14T09:49:25.529249+00:00"
+    },
+    {
+      "id": "058d92affde974b6",
+      "title": "Sponsored: Have you considered a microgrid strategy to address power constraints?",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/have-you-considered-a-microgrid-strategy-to-address-power-constraints/",
+      "summary": "Power is becoming a pace-setting factor for AI adoption. Microgrids could help data centers unlock capacity and accelerate time-to-power",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-14T09:00:00+00:00"
+    },
+    {
+      "id": "965d5c1b246ac549",
+      "title": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
+      "link": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
+      "summary": "This article originally appeared on  Inside Climate News  , a\u00a0nonprofit, non-partisan news organization that covers climate, energy, and the environment. Sign up for its  newsletters  .  On a Tuesday morning in early December, students at South Philadelphia\u2019s Furness High School assembled in the century-old school\u2019s\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-14T08:30:00+00:00"
+    },
+    {
+      "id": "0f025fa642e3741a",
+      "title": "Floating solar is on the rise on Ohio reservoirs",
+      "link": "https://www.canarymedia.com/articles/solar/floating-solar-ohio-reservoirs",
+      "summary": "It\u2019s not easy to build a new solar installation in Ohio, but one form of photovoltaics is faring better than the rest: floating solar.\u00a0 Ohio\u2019s floating solar capacity has grown fivefold this year. Meanwhile, the state continues to hobble utility-scale solar with onerous permitting requirements while fossil-fueled\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-14T08:30:00+00:00"
+    },
+    {
+      "id": "88b46d9fe7f121e0",
+      "title": "Sponsored: Huawei Cloud LATAM Spark 2026 unveils agentic cloud product portfolio to accelerate production-scale AI across Latin America",
+      "link": "https://www.datacenterdynamics.com/en/product-news/huawei-cloud-latam-spark-2026-unveils-agentic-cloud-product-portfolio-to-accelerate-production-scale-ai-across-latin-america/",
+      "summary": "Huawei Cloud will continue to deepen its presence in Latin America, advance agentic cloud innovation, and strengthen collaboration with ecosystem partners across industries",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-14T08:00:00+00:00"
     },
     {
       "id": "d47c32bd6c09ebee",
@@ -6221,16 +6261,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-23T10:00:00+00:00"
-    },
-    {
-      "id": "f68f38c5b4fe85dc",
-      "title": "Want 24/7 clean power for data centers? Try giant heat batteries.",
-      "link": "https://www.canarymedia.com/articles/batteries/24-7-clean-power-giant-heat-batteries",
-      "summary": "Data center developers are scrambling to find enough electricity to power their energy-intensive facilities. Some are building their own fossil gas power plants. But that comes with tradeoffs \u2014 sky-high equipment costs, yearslong waits for backlogged turbines, and growing public backlash against their polluting\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-23T08:30:00+00:00"
     }
   ]
 }
