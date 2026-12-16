@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:34:49.629419+00:00",
+  "generated_at": "2026-12-16T09:41:57.769384+00:00",
   "count": 631,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T05:34:46.456092+00:00"
+      "published": "2026-12-16T09:41:55.097367+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T05:34:46.456078+00:00"
+      "published": "2026-12-16T09:41:55.097346+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T05:34:46.456061+00:00"
+      "published": "2026-12-16T09:41:55.097335+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T05:34:46.456035+00:00"
+      "published": "2026-12-16T09:41:55.097307+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-16T05:34:44.867871+00:00"
+      "published": "2026-12-16T09:41:53.347141+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,37 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-16T05:34:44.186204+00:00"
+      "published": "2026-12-16T09:41:52.449864+00:00"
+    },
+    {
+      "id": "a0e70c468fdca257",
+      "title": "Can small modular reactors overcome setbacks and revive nuclear power?",
+      "link": "https://www.canarymedia.com/articles/nuclear/small-modular-reactors-nuclear-ge-vernova-hitachi-darlington-ontario",
+      "summary": "America\u2019s nuclear power industry has a problem: Its output has barely budged in decades. Small modular reactors could boost uptake of the carbon-free energy source, which proponents say is\u00a0 crucial for deep decarbonization .\u00a0They argue that SMRs are\u00a0 cheaper, faster, and safer to build and operate than larger,\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T08:30:00+00:00"
+    },
+    {
+      "id": "c20d4a3389f90d37",
+      "title": "What Iceland\u2019s embrace of geothermal energy can teach the US",
+      "link": "https://www.canarymedia.com/articles/geothermal/iceland-geothermal-energy-lessons",
+      "summary": "Proof of the heat trapped in the Icelandic earth is everywhere you go in the Nordic country.\u00a0 Wisps of steam rise constantly from fissures in the volcanic rock around the capital city of Reykjav\u00edk. Tourists and locals alike soak in pools naturally warmed by underground heat. Basically all buildings are kept cozy with\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T08:30:00+00:00"
+    },
+    {
+      "id": "90c797e1107c7e79",
+      "title": "Sponsored: The next phase is two-phase",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-next-phase-is-two-phase/",
+      "summary": "Data centers are feeling the heat. Experts from Legrand and Accelsius explore the cooling technology that could be central to managing the next generation of high-density facilities",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-16T08:00:00+00:00"
     },
     {
       "id": "68a7206b5b19841a",
@@ -6281,36 +6311,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-25T11:46:00+00:00"
-    },
-    {
-      "id": "1e6b91665d372774",
-      "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-      "summary": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastru",
-      "source": "EIA Today in Energy",
-      "category": "ISO/RTO",
-      "region": "National",
-      "published": "2026-11-25T09:00:00+00:00"
-    },
-    {
-      "id": "0a825eabf399119e",
-      "title": "These Maine heat-pump owners will get discounted power this winter",
-      "link": "https://www.canarymedia.com/articles/heat-pumps/maine-heat-pump-winter-discount",
-      "summary": "A discount electricity rate for heat pump owners in Maine seemed dead earlier this year. Now, it's been revived as regulators look for ways to encourage households to ditch increasingly pricey heating oil and make winter warming more affordable for those already using the electric systems. The Maine Public Utilities\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T08:30:00+00:00"
-    },
-    {
-      "id": "f0160e2f8fa75bfb",
-      "title": "Uber drivers are flocking to EVs amid high gas prices",
-      "link": "https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs",
-      "summary": "U.S. electric vehicle sales\u00a0 fell off a cliff last year after Republicans deleted the federal EV tax credit. But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers. The ride-hailing company tracks EV adoption on its platform to measure\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T08:30:00+00:00"
     }
   ]
 }
