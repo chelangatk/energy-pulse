@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:54:48.156286+00:00",
-  "count": 627,
+  "generated_at": "2026-12-16T05:34:49.629419+00:00",
+  "count": 631,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-15T15:54:44.783129+00:00"
+      "published": "2026-12-16T05:34:46.456092+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-15T15:54:44.783116+00:00"
+      "published": "2026-12-16T05:34:46.456078+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-15T15:54:44.783099+00:00"
+      "published": "2026-12-16T05:34:46.456061+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-15T15:54:44.783069+00:00"
+      "published": "2026-12-16T05:34:46.456035+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-15T15:54:42.758156+00:00"
+      "published": "2026-12-16T05:34:44.867871+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,237 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-15T15:54:41.193884+00:00"
+      "published": "2026-12-16T05:34:44.186204+00:00"
+    },
+    {
+      "id": "68a7206b5b19841a",
+      "title": "NextEra-Dominion Merger Raises Consolidation Concerns in New England",
+      "link": "https://www.rtoinsider.com/153400-nextera-dominion-merger-raises-consolidation-concerns-new-england/",
+      "summary": "While the merger has been met with strong pushback in New England, the states in the region lack regulatory authority over the transaction, and the U.S. Department of Justice dropped its investigation in November.\nThe post NextEra-Dominion Merger Raises Consolidation Concerns in New England appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T01:59:06+00:00"
+    },
+    {
+      "id": "a9f3c8f458a4e726",
+      "title": "ROWE Board Approves $7.6M Budget, 2 Resolutions at 1st In-person Meeting",
+      "link": "https://www.rtoinsider.com/153418-rowe-board-approves-2027-budget/",
+      "summary": "The board of the Regional Organization for Western Energy approved a 2027 budget of more than $7.6 million, nearly half of which covers staff compensation for the new entity.\nThe post ROWE Board Approves $7.6M Budget, 2 Resolutions at 1st In-person Meeting appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T01:37:36+00:00"
+    },
+    {
+      "id": "85741d8ede3854f0",
+      "title": "Georgia Power Deploying Utility Microgrid with $5.5M Grant from Federal Funds",
+      "link": "https://www.powermag.com/georgia-power-deploying-utility-microgrid-with-5-5m-grant-from-federal-funds/",
+      "summary": "Georgia Power finally has funding to build a utility microgrid it first planned four years ago to bolster local grid resilience. The Georgia Environmental Finance Authority (GEFA) awarded a $5.53 million grant to Georgia Power to develop the microgrid project in Jasper County. The grant is money first allocated to the authority through the Infrastructure [\u2026]\nThe post Georgia Power Deploying Utilit",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T01:28:18+00:00"
+    },
+    {
+      "id": "8abfcc9e33776a3f",
+      "title": "Kavulla Meets Arizona Delegation as NW Senators Weigh In on Market Choice",
+      "link": "https://www.rtoinsider.com/153413-kavulla-meets-arizona-delegation-nw-senators-weigh-in-market-choice/",
+      "summary": "As Bonneville Power Administration CEO Travis Kavulla met with Arizona\u2019s congressional delegation to discuss the agency\u2019s day-ahead market choice, Northwest lawmakers separately urged the administrator not to base the decision on \u201coutside political considerations.\u201d\nThe post Kavulla Meets Arizona Delegation as NW Senators Weigh In on Market Choice appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T01:02:11+00:00"
+    },
+    {
+      "id": "64d37b99fe761b0d",
+      "title": "Key Parties Continue to Oppose Dominion Merger in Final Briefs at SCC",
+      "link": "https://www.rtoinsider.com/153412-key-parties-continue-toppose-dominion-merger-final-briefs-vascc/",
+      "summary": "Virginia regulators took a final round of briefs on the merits of NextEra's merger with Dominion, with an order from the SCC expected just after the new year.\nThe post Key Parties Continue to Oppose Dominion Merger in Final Briefs at SCC appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T00:42:01+00:00"
+    },
+    {
+      "id": "fa26fafd37978752",
+      "title": "Georgia PSC Approves Real-time Pricing Settlement with Georgia Power",
+      "link": "https://www.rtoinsider.com/153262-georgia-psc-decision-in-real-time-pricing-case/",
+      "summary": "Georgia Power agreed to significant changes in its real-time pricing program under a deal propelled by worries that residential ratepayers could otherwise be saddled with fuel costs tied to serving the data center industry.\nThe post Georgia PSC Approves Real-time Pricing Settlement with Georgia Power appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T00:31:01+00:00"
+    },
+    {
+      "id": "4475d46c4fd09ece",
+      "title": "Evaluating Gas Market Dynamics and Their Impacts on Power Prices",
+      "link": "https://www.rtoinsider.com/153346-evaluating-gas-market-dynamics-impacts-on-power-prices/",
+      "summary": "U.S. competitive electricity markets are directly affected by what happens in gas markets, because gas prices so often set locational marginal prices. So if we want to better understand how future power prices may evolve, it helps to examine the key factors affecting supply and demand in the gas sector.\nThe post Evaluating Gas Market Dynamics and Their Impacts on Power Prices appeared first on RTO",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T00:23:13+00:00"
+    },
+    {
+      "id": "47f01b827bbd4312",
+      "title": "NYISO MMU: Regional Greenhouse Gas Initiative Upping Energy Costs",
+      "link": "https://www.rtoinsider.com/153164-nyiso-mmu-regional-rggi-upping-energy-costs/",
+      "summary": "Regional Greenhouse Gas Initiative carbon emissions allocation prices rose, and this had a downstream effect on energy prices even as natural gas prices fell, according to NYISO's Market Monitoring Unit.\nThe post NYISO MMU: Regional Greenhouse Gas Initiative Upping Energy Costs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T23:19:30+00:00"
+    },
+    {
+      "id": "5112d8bbe458a1c9",
+      "title": "Western Lawmakers to Advance Data Center Regs",
+      "link": "https://www.rtoinsider.com/153408-western-lawmakers-to-advance-data-center-regs/",
+      "summary": "Details are starting to emerge on planned data center legislation in states across the West, including potential construction moratoriums and bans on nondisclosure agreements.\nThe post Western Lawmakers to Advance Data Center Regs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T23:16:57+00:00"
+    },
+    {
+      "id": "dfbbba105a01c8d8",
+      "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
+      "link": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
+      "summary": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it\u2019s unclear whether the pattern will hold for much longer.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T19:19:27+00:00"
+    },
+    {
+      "id": "5a5712692e4b955b",
+      "title": "Brightspeed files for Chapter 11 bankruptcy, secures $2.5bn restructuring loan",
+      "link": "https://www.datacenterdynamics.com/en/news/brightspeed-files-for-chapter-11-bankruptcy-secures-25bn-loan/",
+      "summary": "The company says the funding will enable it to continue operating and fulfill fiber network builds",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T18:38:00+00:00"
+    },
+    {
+      "id": "3212ebadc9c791f0",
+      "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
+      "link": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/",
+      "summary": "Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes\u00a0Kit Carson Electric Cooperative CEO\u00a0Luis A. Reyes Jr. A technically accurate presentation can still fall short.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T17:32:10+00:00"
+    },
+    {
+      "id": "dacb8c6b97e5d193",
+      "title": "Standard Solar Acquires Virginia Community Solar Project from Apex",
+      "link": "https://www.powermag.com/standard-solar-acquires-virginia-community-solar-project-from-apex/",
+      "summary": "Maryland-headquartered Standard Solar, a developer, owner and operator of commercial and community solar assets, announced the acquisition of a 6.7-MW community solar project in Chesapeake, Virginia, from Apex Clean Energy. Standard Solar on Tuesday said the acquisition strengthens the company\u2019s presence in Virginia and advances its national growth strategy. The company is actively pursuing projec",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T17:31:03+00:00"
+    },
+    {
+      "id": "c3a8cf65f57d7e84",
+      "title": "Automotive tech company Rivian unveils inference card powered by its custom RAP1 chip",
+      "link": "https://www.datacenterdynamics.com/en/news/automotive-tech-company-rivian-unveils-inference-card-powered-by-its-custom-rap1-chip/",
+      "summary": "STAR inference card will serve as interface between vehicles and the company\u2019s in-house simulation infrastructure",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T17:00:48+00:00"
+    },
+    {
+      "id": "b02c2774518d51a2",
+      "title": "AWS Chile cloud region now generally available",
+      "link": "https://www.datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available/",
+      "summary": "One month after it was available to select customers",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T16:50:38+00:00"
+    },
+    {
+      "id": "61b0c465bb77f72c",
+      "title": "ARPA-E Commits Up to $30 Million to Convert Solid Carbon Into Electricity",
+      "link": "https://www.powermag.com/arpa-e-commits-up-to-30-million-to-convert-solid-carbon-into-electricity/",
+      "summary": "The U.S. Department of Energy\u2019s (DOE) Advanced Research Projects Agency\u2013Energy (ARPA-E) said it will earmark as much as $30 million in federal funding to develop compact fuel cell technologies that could convert solid carbon directly into electricity. The agency on December 15 said the \u201cSolid fuel Oxidation Leveraging Increased power and energy Density by Design [\u2026]\nThe post ARPA-E Commits Up to $",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T16:43:41+00:00"
+    },
+    {
+      "id": "b256d39ff5ed415d",
+      "title": "Visa to establish data center in France",
+      "link": "https://www.datacenterdynamics.com/en/news/visa-to-establish-data-center-in-france/",
+      "summary": "Will be home to the payment card services' European data center",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T16:42:39+00:00"
+    },
+    {
+      "id": "5c52ecb4851ba927",
+      "title": "Korea's KT looks to convert 3,500 telephone exchanges into AI Edge sites",
+      "link": "https://www.datacenterdynamics.com/en/news/koreas-kt-looks-to-convert-3500-telephone-exchanges-into-ai-edge-sites/",
+      "summary": "Company latest telco to repurpose legacy copper sites",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T16:35:39+00:00"
+    },
+    {
+      "id": "866ba72bdac64500",
+      "title": "Digital Realty closes out $1.4bn for North America strategy with $600m APG investment",
+      "link": "https://www.datacenterdynamics.com/en/news/digital-realty-closes-out-14bn-for-north-america-strategy-with-600m-apg-investment/",
+      "summary": "Strategy provides exposure to stabilized North America portfolio",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T16:27:46+00:00"
+    },
+    {
+      "id": "329181e8caf37da9",
+      "title": "Sponsored: Grid or on-site? The AI infrastructure decision",
+      "link": "https://www.datacenterdynamics.com/en/opinions/grid-or-on-site-the-ai-infrastructure-decision/",
+      "summary": "With grid interconnection timelines stretching past five years, the choice between waiting for utility capacity and generating your own has never carried higher stakes",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "id": "f33a807b0e3b0ffa",
+      "title": "DOE makes $47M available for HVAC, other building innovations",
+      "link": "https://www.utilitydive.com/news/doe-makes-47m-available-for-hvac-other-building-innovations/877346/",
+      "summary": "The\u00a0 U.S. Department of Energy will make awards up to $2 million each for the development of next-generation building controls, heating and cooling systems and construction material.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T15:50:23+00:00"
+    },
+    {
+      "id": "d77f98b6503ca9c5",
+      "title": "How the permitting law creates opportunity and risk for electric utilities",
+      "link": "https://www.utilitydive.com/news/how-the-permitting-law-creates-opportunity-and-risk-for-electric-utilities/877355/",
+      "summary": "Reforms could speed project construction, but utilities must ensure they are \u201cnot running so fast that they don't have clear traceability of the benefit and value of particular projects,\u201d one expert said. \u201cIt's a new way of operating.\u201d",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T15:16:50+00:00"
+    },
+    {
+      "id": "1e4483df55eb8bd5",
+      "title": "New York orders utilities to improve encryption, develop manual operation plans",
+      "link": "https://www.utilitydive.com/news/new-york-orders-utilities-to-improve-encryption-develop-manual-operation-p/877366/",
+      "summary": "Advances in cryptanalysis by artificial intelligence models \u201cpose new threats to cybersecurity systems,\u201d New York utility regulators warned. Utilities must adopt post-quantum cryptography for the most critical systems by March 15, 2027.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T15:13:57+00:00"
     },
     {
       "id": "286896699e45d95d",
@@ -71,6 +301,16 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-15T15:03:42+00:00"
+    },
+    {
+      "id": "2e16ef1d37cc1c6b",
+      "title": "IBM targets $30bn in annual quantum revenue within a decade, with $5bn in orders expected by 2030",
+      "link": "https://www.datacenterdynamics.com/en/news/ibm-targeting-30bn-in-annual-quantum-revenue-within-a-decade-with-5bn-in-orders-expected-by-2030/",
+      "summary": "Plus some other recent quantum computing news",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-15T15:03:00+00:00"
     },
     {
       "id": "516af80f1d6e27cb",
@@ -241,6 +481,26 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-15T12:00:11+00:00"
+    },
+    {
+      "id": "7da07a11863a6794",
+      "title": "State Briefs",
+      "link": "https://www.rtoinsider.com/27982-state-briefs/",
+      "summary": "News briefs from the states within the footprint of RTOs.\nThe post State Briefs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T09:00:00+00:00"
+    },
+    {
+      "id": "bf2d64a6386cebe6",
+      "title": "Company Briefs",
+      "link": "https://www.rtoinsider.com/27979-company-briefs/",
+      "summary": "News briefs on companies and firms doing business with RTOs.\nThe post Company Briefs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-15T09:00:00+00:00"
     },
     {
       "id": "cba53d8cb99b506f",
@@ -506,7 +766,7 @@
       "id": "62d0a1cd424eba64",
       "title": "Power groups call on DOE to avoid \u2018blanket restrictions\u2019 on foreign grid parts",
       "link": "https://www.utilitydive.com/news/power-groups-call-on-doe-to-avoid-blanket-restrictions-on-foreign-parts/877209/",
-      "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, say the federal government must include \u201csufficient transition periods\u201d in any new restrictions.",
+      "summary": "A diverse coalition, including renewable energy and oil and gas trade associations, says the federal government must include \u201csufficient transition periods\u201d in any new restrictions.",
       "source": "Utility Dive",
       "category": "Trade Press",
       "region": "National",
@@ -2263,30 +2523,10 @@
       "published": "2026-12-08T09:15:00+00:00"
     },
     {
-      "id": "7da07a11863a6794",
-      "title": "State Briefs",
-      "link": "https://www.rtoinsider.com/27982-state-briefs/",
-      "summary": "News briefs from the states within the footprint of RTOs.\nThe post State Briefs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T09:00:00+00:00"
-    },
-    {
       "id": "f4d1ed8d3c2b0df7",
       "title": "Federal Briefs",
       "link": "https://www.rtoinsider.com/27981-federal-briefs/",
       "summary": "News briefs on FERC and the federal agencies that impact RTOs.\nThe post Federal Briefs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T09:00:00+00:00"
-    },
-    {
-      "id": "bf2d64a6386cebe6",
-      "title": "Company Briefs",
-      "link": "https://www.rtoinsider.com/27979-company-briefs/",
-      "summary": "News briefs on companies and firms doing business with RTOs.\nThe post Company Briefs appeared first on RTO Insider.",
       "source": "RTO Insider",
       "category": "Trade Press",
       "region": "National",
@@ -6071,206 +6311,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-25T08:30:00+00:00"
-    },
-    {
-      "id": "01640941bb90d19a",
-      "title": "MRO Winter Report Finds System Strong Despite Vulnerabilities",
-      "link": "https://www.rtoinsider.com/152226-mro-winter-report-finds-system-strong-despite-vulnerabilities/",
-      "summary": "MRO's Winter Reliability Assessment predicted only local challenges in parts of the SPP subregion ahead of the upcoming winter season.\nThe post MRO Winter Report Finds System Strong Despite Vulnerabilities appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T03:06:29+00:00"
-    },
-    {
-      "id": "d8ad16365c70078d",
-      "title": "AESO Sees Little Room for Design Changes Ahead of January Sandbox Testing",
-      "link": "https://www.rtoinsider.com/151940-aeso-to-open-albertas-new-power-market-systems-for-testing-in-january/",
-      "summary": "AESO plans to open a sandbox in January 2027 for participants to test individual software tools for Alberta\u2019s Restructured Energy Market and sees little room for design changes ahead of that date.\nThe post AESO Sees Little Room for Design Changes Ahead of January Sandbox Testing appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T02:45:59+00:00"
-    },
-    {
-      "id": "bea52e1a6f34fc00",
-      "title": "PPC Urges BPA not to Join EDAM Based on \u2018Hopeful Assurances\u2019",
-      "link": "https://www.rtoinsider.com/152228-ppc-urges-bpa-not-to-join-edam-based-on-hopeful-assurances/",
-      "summary": "The Public Power Council urged BPA not to make any decisions on day-ahead markets \u201cbased on hopeful assurances of future changes,\u201d saying issues with CAISO\u2019s Extended Day-Ahead Market are unlikely to be resolved before the agency\u2019s self-imposed draft decision deadline in December.\nThe post PPC Urges BPA not to Join EDAM Based on \u2018Hopeful Assurances\u2019 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T02:10:44+00:00"
-    },
-    {
-      "id": "d6ab500d1ad2640d",
-      "title": "E3: Solar+Storage Reduced Thermal Reliance in CAISO, ERCOT",
-      "link": "https://www.rtoinsider.com/152126-e3-solarstorage-reduced-thermal-reliance-in-caiso-ercot/",
-      "summary": "From 2021 to 2026, CAISO summer peak load grew by 3.8 GW, while peak-hour gas and imports fell by 6 GW, a researcher found, attributing the trend to the increased contributions of solar and storage.\nThe post E3: Solar+Storage Reduced Thermal Reliance in CAISO, ERCOT appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T01:40:53+00:00"
-    },
-    {
-      "id": "ce405dc2e8eeb250",
-      "title": "2 Large Storage Projects Execute ISO-NE Interconnection Agreements",
-      "link": "https://www.rtoinsider.com/152223-large-battery-projects-sign-interconnection-agreements/",
-      "summary": "Two large battery projects in southeastern Massachusetts have executed interconnection agreements with ISO-NE.\nThe post 2 Large Storage Projects Execute ISO-NE Interconnection Agreements appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T01:36:15+00:00"
-    },
-    {
-      "id": "5ac3f1dfcb05ab4d",
-      "title": "Study Projects Impending Shortage of Key Grid-supporting Equipment",
-      "link": "https://www.rtoinsider.com/152233-study-projects-impending-shortage-of-key-grid-supporting-equipment/",
-      "summary": "A new study predicts shortages of critical grid-supporting equipment and the materials from which they are built will constrain expansion of the U.S. power system.\nThe post Study Projects Impending Shortage of Key Grid-supporting Equipment appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T01:25:04+00:00"
-    },
-    {
-      "id": "95e7a1bf122f3b2a",
-      "title": "PJM Transmission Owners, States Propose Cost Allocation Approaches to FERC",
-      "link": "https://www.rtoinsider.com/152242-pjm-transmission-owners-states-propose-cost-allocation-approaches-to-ferc/",
-      "summary": "PJM transmission owners have filed their proposal for allocating the costs of long-term regional transmission planning projects, with a proposal endorsed by the Organization of PJM States Inc. attached.\nThe post PJM Transmission Owners, States Propose Cost Allocation Approaches to FERC appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-25T01:21:38+00:00"
-    },
-    {
-      "id": "4ccc94c00347a3c9",
-      "title": "Google Proposes to Pay $10M for ATTs in AEP Ohio Project",
-      "link": "https://www.rtoinsider.com/152230-google-proposes-to-pay-100m-for-atts-in-aep-ohio-project/",
-      "summary": "Google and Ohio Power have filed a proposal with regulators that would have the tech giant pay for transmission upgrades allowing for 24 MW of data center capacity to go online early while benefiting other ratepayers.\nThe post Google Proposes to Pay $10M for ATTs in AEP Ohio Project appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T23:42:30+00:00"
-    },
-    {
-      "id": "f7c1880ed393c3b2",
-      "title": "Minn. PUC Orders Independent Audit into Xcel Billing, Customer Service",
-      "link": "https://www.rtoinsider.com/152162-minn-puc-orders-independent-audit-into-xcel-billing-and-customer-service/",
-      "summary": "The Minnesota Public Utilities Commission ordered an independent, third-party audit of Xcel Energy's billing and customer service practices following a pronounced rise in complaints.\nThe post Minn. PUC Orders Independent Audit into Xcel Billing, Customer Service appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T23:34:54+00:00"
-    },
-    {
-      "id": "4aed235081d548ad",
-      "title": "America\u2019s Grid Cannot Grow on One-size-fits-all Power Rules",
-      "link": "https://www.rtoinsider.com/151460-americas-grid-cannot-grow-on-one-size-fits-all-power-rules/",
-      "summary": "As regulators rewrite the rules for connecting major customers to the grid, they risk making the infrastructure needed for economic growth so expensive to finance that companies begin reconsidering where to invest.\nThe post America\u2019s Grid Cannot Grow on One-size-fits-all Power Rules appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T23:32:40+00:00"
-    },
-    {
-      "id": "613e69d8c857e355",
-      "title": "FirstEnergy utilities get approval for $2.5B gas plant in West Virginia",
-      "link": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
-      "summary": "Consumer advocates and environmental groups opposed the project, citing concerns over load growth projections and shifting of project risk to ratepayers.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T17:26:49+00:00"
-    },
-    {
-      "id": "eddfae54164979dc",
-      "title": "Landmark NRC Construction Permit Ushers in Next Phase for Dow\u2019s Xe-100 HTGR Nuclear Project",
-      "link": "https://www.powermag.com/landmark-nrc-construction-permit-ushers-in-next-phase-for-dows-xe-100-htgr-nuclear-project/",
-      "summary": "The Nuclear Regulatory Commission (NRC) on Nov. 9 issued its first construction permit for a high-temperature gas-cooled reactor (HTGR) in nearly six decades, authorizing construction of four X-energy Xe-100 reactors that could supply electricity and high-temperature process steam to Dow\u2019s chemical manufacturing operations on the Texas Gulf Coast. While the authorization follows nearly eight years",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T17:06:43+00:00"
-    },
-    {
-      "id": "d9238d9d99f90386",
-      "title": "Vantage drops plans for Trident data center after Colorado's Aurora City passes moratorium",
-      "link": "https://www.datacenterdynamics.com/en/news/vantage-drops-plans-for-trident-data-center-after-colorados-aurora-city-passes-moratorium/",
-      "summary": "Would have been the largest data center in Colorado",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-24T16:57:00+00:00"
-    },
-    {
-      "id": "c133e8c5854485f2",
-      "title": "ABB to acquire cooling fan company Ziehl-Abegg for $2.65bn",
-      "link": "https://www.datacenterdynamics.com/en/news/ziehl-abegg-is-a-growing-technology-leader-with-a-compelling-portfolio-and-a-significant-presence-in-some-of-the-worlds-most-dynamic-markets-at-the-heart-of-our-success-are-our-employees-whose-expertise-dedication-and-innovative-spirit-have-made-us/",
-      "summary": "Fan business serves data centers and other HVAC markets",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-24T16:20:34+00:00"
-    },
-    {
-      "id": "16cf4e0075945aa6",
-      "title": "TVA announces $1.7B data center deal under new large-load tariff",
-      "link": "https://www.utilitydive.com/news/tva-announces-17b-data-center-deal-under-new-large-load-tariff/875630/",
-      "summary": "Separately, the utility recently received the first small modular reactor construction permit from the NRC for\u00a0a BWRX-300 reactor at the Clinch River Site in Oak Ridge, Tennessee but it has \u201cnot yet decided whether to construct a reactor,\u201d it said.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T16:11:04+00:00"
-    },
-    {
-      "id": "47665c304e82c383",
-      "title": "TVA touts $1.7B data center deal under new large-load tariff",
-      "link": "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
-      "summary": "Separately, the utility recently received the first small modular reactor construction permit from the NRC for\u00a0a BWRX-300 reactor at the Clinch River Site in Oak Ridge, Tennessee, but it has \u201cnot yet decided\u201d whether to build it.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T16:11:04+00:00"
-    },
-    {
-      "id": "b579bc7012a5b58e",
-      "title": "FERC must take action to protect ratepayers from higher transmission costs in SPP",
-      "link": "https://www.utilitydive.com/news/spp-decision-to-prevent-transmission-competition-escalates-electric-prices/874143/",
-      "summary": "The Southwest Power Pool is misusing an exemption meant for urgent reliability needs to avoid competition in favor of incumbent utilities, writes\u00a0Paul Cicio, chairman of the Electricity Transmission Competition Coalition.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T16:03:19+00:00"
-    },
-    {
-      "id": "f4e4120d87c7c10d",
-      "title": "US gov\u2019t adds Singapore\u2019s Megaspeed and subsidiaries to export block list",
-      "link": "https://www.datacenterdynamics.com/en/news/us-govt-adds-singapores-megaspeed-and-subsidiaries-to-export-block-list/",
-      "summary": "Follows reinstatement of Nvidia CEO who admitted earlier this month to an affair with former Megaspeed exec",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-24T16:00:41+00:00"
-    },
-    {
-      "id": "8cd77f8ff1748827",
-      "title": "Sponsored: From rack to data hall: The practical path to 800VDC",
-      "link": "https://www.datacenterdynamics.com/en/opinions/from-rack-to-data-hall-the-practical-path-to-800vdc/",
-      "summary": "AI density pushes rack-level power delivery toward its physical limits. The 800VDC transition begins with a practical sidecar architecture, but its success depends on the complete power system around it",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-24T16:00:00+00:00"
-    },
-    {
-      "id": "2cb0e30d07cf8bf1",
-      "title": "Midterms provide clarity on data center development: Vistra CEO",
-      "link": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/",
-      "summary": "\u201cAs we've said for some time, load interconnect queues were overstated across the country and especially in ERCOT, driven by speculation from developers,\u201d Vistra CEO James Burke said.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-24T15:54:55+00:00"
     }
   ]
 }
