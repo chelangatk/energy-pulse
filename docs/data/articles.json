@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T02:01:14.665916+00:00",
-  "count": 648,
+  "generated_at": "2026-12-17T17:39:39.129485+00:00",
+  "count": 655,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T02:01:11.687970+00:00"
+      "published": "2026-12-17T17:39:35.269198+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T02:01:11.687956+00:00"
+      "published": "2026-12-17T17:39:35.269187+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T02:01:11.687938+00:00"
+      "published": "2026-12-17T17:39:35.269174+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T02:01:11.687906+00:00"
+      "published": "2026-12-17T17:39:35.269148+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-17T02:01:09.975999+00:00"
+      "published": "2026-12-17T17:39:33.571816+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,277 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-17T02:01:09.192607+00:00"
+      "published": "2026-12-17T17:39:32.859565+00:00"
+    },
+    {
+      "id": "7dd08a277cc83718",
+      "title": "Mistral AI secures \u20ac229m in state-backed debt funding",
+      "link": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+      "summary": "Will be used to expand AI compute capacity",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T17:20:39+00:00"
+    },
+    {
+      "id": "75853a6654af6199",
+      "title": "Arevon Closes $566 Million in Financing for 1,000-MWh Cormorant Energy Storage Project",
+      "link": "https://www.powermag.com/arevon-closes-566-million-in-financing-for-1000-mwh-cormorant-energy-storage-project/",
+      "summary": "Arizona-headquartered Arevon Energy said the company has completed financing for a major energy storage project currently under construction in California. Arevon on December 15 announced the closure of $566 million in funding for the 250-MW/1,000-MWh Cormorant Energy Storage installation in Daly City, just south of San Francisco. Arevon, an energy developer, owner, and operator, said [\u2026]\nThe post",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T17:01:02+00:00"
+    },
+    {
+      "id": "beede6946953fdd0",
+      "title": "Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom",
+      "link": "https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom/",
+      "summary": "The CEO said the report was \u201cnot true\u201d",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T17:00:38+00:00"
+    },
+    {
+      "id": "22d3eaeb65446906",
+      "title": "Boldyn Networks to build shared 5G mobile network across London Heathrow Airport",
+      "link": "https://www.datacenterdynamics.com/en/news/boldyn-networks-to-build-shared-5g-mobile-network-across-london-heathrow-airport/",
+      "summary": "This will see Boldyn build and operate a new shared 5G mobile network across Terminals 2, 3, 4 and 5 and the Heathrow Express",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T16:40:36+00:00"
+    },
+    {
+      "id": "5cadb633c91f984c",
+      "title": "DOE Offers Fervo $4.8B in Conditional Financing for 1 GW of Enhanced Geothermal Expansion",
+      "link": "https://www.powermag.com/doe-offers-fervo-4-8b-in-conditional-financing-for-1-gw-of-enhanced-geothermal-expansion/",
+      "summary": "Less than three months after Fervo Energy achieved its first commercial operation at Cape Station in southwestern Utah, the U.S. Department of Energy (DOE) has extended a conditional loan commitment of up to $4.8 billion, including capitalized interest, to support a gigawatt-scale expansion of the enhanced geothermal development. The DOE\u2019s Office of Energy Dominance Financing [\u2026]\nThe post DOE Offe",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T16:26:07+00:00"
+    },
+    {
+      "id": "02c4386809436aa5",
+      "title": "Eaton launches NeoCore medium-voltage solid state transformer system",
+      "link": "https://www.datacenterdynamics.com/en/news/eaton-launches-neocore-medium-voltage-solid-state-transformer-system/",
+      "summary": "Tailored for use in AI data centers",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T16:20:29+00:00"
+    },
+    {
+      "id": "4b2c3cb737e294be",
+      "title": "New Jersey Awards Five Energy Storage Projects, Tops 1-GW State Goal",
+      "link": "https://www.powermag.com/new-jersey-awards-five-energy-storage-projects-tops-1-gw-state-goal/",
+      "summary": "The New Jersey Board of Public Utilities (BPU) announced five energy storage projects as winners in Tranche 2 of the Garden State Energy Storage Program. The agency detailed the awards on December 16. The group said Tranche 2 provides energy storage incentive awards over a 15-year period. Tranche 2 was open to projects of at [\u2026]\nThe post New Jersey Awards Five Energy Storage Projects, Tops 1-GW St",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T16:02:54+00:00"
+    },
+    {
+      "id": "76b42f94efbf4298",
+      "title": "ABB to invest $200m to bolster European production capacity of critical power infrastructure, including new Infinitus DC portfolio",
+      "link": "https://www.datacenterdynamics.com/en/news/abb-to-invest-200m-to-bolster-european-production-capacity-of-critical-power-infrastructure-including-new-infinitus-dc-portfolio/",
+      "summary": "Will support the expansion of Italian production facility",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T16:01:27+00:00"
+    },
+    {
+      "id": "315475987d34249d",
+      "title": "This could be the most consequential part of BAAJA",
+      "link": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/",
+      "summary": "The permitting reform law\u2019s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "id": "92f80f5542261ef2",
+      "title": "QuantumCT purchases $15m gate-model quantum computer from D-Wave",
+      "link": "https://www.datacenterdynamics.com/en/news/quantumct-purchases-15m-gate-model-quantum-computer-from-d-wave/",
+      "summary": "Announcement follows D-Wave's acquisition of US defense and space engineering contractor, Davidson Technologies",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T15:57:38+00:00"
+    },
+    {
+      "id": "13cdf9606a02fa88",
+      "title": "From the parking lot to the server rack",
+      "link": "https://www.datacenterdynamics.com/en/whitepapers/from-the-parking-lot-to-the-server-rack/",
+      "summary": "A closer look at layered data center security",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T15:28:41+00:00"
+    },
+    {
+      "id": "c959e636db7e2f2a",
+      "title": "Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise",
+      "link": "https://www.powermag.com/grid-strategies-joins-enverus-adding-power-grid-and-regulatory-expertise/",
+      "summary": "Grid Strategies, a consultancy in transmission planning, interconnection, load growth, resource adequacy, market design, and Federal Energy Regulatory Commission (FERC) and state regulatory policy, has officially joined energy performance group Enverus. The companies will combine Grid Strategies\u2019 scope of regulatory intelligence and industry trends with Enverus\u2019 proprietary power transmission, gas",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T15:24:23+00:00"
+    },
+    {
+      "id": "12f658dd23b170a2",
+      "title": "Loudoun County rejects proposed substation for Stack\u2019s planned 144MW data center campus in Virginia",
+      "link": "https://www.datacenterdynamics.com/en/news/loudoun-county-rejects-proposed-substation-for-stacks-planned-144mw-data-center-campus-in-virginia/",
+      "summary": "Officials cited proximity to residential properties and its visual impact as reasons for rejection",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T14:46:45+00:00"
+    },
+    {
+      "id": "e4fa9c3c7a0ea81b",
+      "title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+      "link": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/",
+      "summary": "Expected to have a combined capacity of 5.2GW",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T14:43:48+00:00"
+    },
+    {
+      "id": "441ed9f16866ca9d",
+      "title": "Tract partners with X-energy to explore construction of two 960MW SMR projects to power data centers in western US",
+      "link": "https://www.datacenterdynamics.com/en/news/tract-partners-with-x-energy-to-explore-construction-of-two-960mw-smr-projects-to-power-data-centers-in-western-us/",
+      "summary": "Each plant would comprise 12 Xe-100 SMRs",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T14:21:02+00:00"
+    },
+    {
+      "id": "22cd8a20a91dd259",
+      "title": "AirTrunk signs 650MW renewable and storage deal with European Energy in Victoria, Australia",
+      "link": "https://www.datacenterdynamics.com/en/news/airtrunk-signs-650mw-renewable-and-storage-deal-with-european-energy-in-victoria-australia/",
+      "summary": "Expected to support its planned MELC data center campus just outside Melbourne",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T14:04:59+00:00"
+    },
+    {
+      "id": "91fe8c53949672a0",
+      "title": "Samsung to increase Texas investment to $133bn, add three more chip fabs to Taylor campus",
+      "link": "https://www.datacenterdynamics.com/en/news/samsung-to-increase-texas-investment-to-133bn-add-three-more-chip-fabs-to-taylor-campus/",
+      "summary": "New facilities will manufacture 2nm or better chips",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T14:00:42+00:00"
+    },
+    {
+      "id": "9d1febeca2880110",
+      "title": "TeraWulf completes 168MW data center building at New York campus",
+      "link": "https://www.datacenterdynamics.com/en/news/terawulf-completes-168mw-data-center-building-at-new-york-campus/",
+      "summary": "CB-4 completed in around 12 months, next building due live before the end of Q1 2027",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T13:58:46+00:00"
+    },
+    {
+      "id": "26de8a6560f7e817",
+      "title": "AT&T progresses Open RAN push, with 70% of network traffic running on \"open-capable\" platforms",
+      "link": "https://www.datacenterdynamics.com/en/news/att-progresses-open-ran-push-with-70-of-network-traffic-running-on-open-capable-platforms/",
+      "summary": "As the carrier hints at bringing in Nokia for radio use",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:56:43+00:00"
+    },
+    {
+      "id": "f7b5bd12e8cbfff3",
+      "title": "Microsoft data centers in New Jersey and France face lawsuits",
+      "link": "https://www.datacenterdynamics.com/en/news/microsoft-data-centers-in-new-jersey-and-france-face-lawsuits/",
+      "summary": "Complaints focus on noise and potential energy draw",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:40:36+00:00"
+    },
+    {
+      "id": "30b0d824c585991d",
+      "title": "Quantum firm Orca Computing raises \u00a332m in Series B round, appoints new CTO",
+      "link": "https://www.datacenterdynamics.com/en/news/quantum-firm-orca-computing-raises-32m-in-series-b-round-appoints-new-cto/",
+      "summary": "Brings total raised by the company to \u00a356.3m",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:37:09+00:00"
+    },
+    {
+      "id": "af063db35af9b325",
+      "title": "Plans filed for 45MW data center in Chicago, Illinois",
+      "link": "https://www.datacenterdynamics.com/en/news/plans-filed-for-45mw-data-center-in-chicago-illinois/",
+      "summary": "Site once earmarked for development by Equinix",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:30:47+00:00"
+    },
+    {
+      "id": "90c1025041944e88",
+      "title": "Samsung to support KDDI's AI-RAN adoption across Japan",
+      "link": "https://www.datacenterdynamics.com/en/news/samsung-to-support-kddis-ai-ran-adoption-across-japan/",
+      "summary": "Commercial deployment set to begin next year",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:26:00+00:00"
+    },
+    {
+      "id": "f5e63fd49f18a84d",
+      "title": "Grid management firm Camus Energy expands partnership with Pennsylvania utility PPL",
+      "link": "https://www.datacenterdynamics.com/en/news/grid-management-firm-camus-energy-expands-partnership-with-pennsylvania-utility-ppl/",
+      "summary": "Will see the company deploy its FlexConnect technology across the utility\u2019s footprint",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:20:30+00:00"
+    },
+    {
+      "id": "9ba5f33b16d25c9b",
+      "title": "AI clouds Roman AI and Featherless launch",
+      "link": "https://www.datacenterdynamics.com/en/news/ai-clouds-roman-ai-and-featherless-launch/",
+      "summary": "Two new players have joined the AI cloud market",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T12:08:56+00:00"
+    },
+    {
+      "id": "d016f8c098a77a04",
+      "title": "Global seaborne diesel exports recovered in October",
+      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "summary": "Global seaborne diesel flows increased in October and November following disruptions in the Middle East and Russia that kept diesel flows 11% lower from March to September of this year compared with the same period in 2025. Global diesel exports were at their lowest level this year in June because of reductions in the refinery output of diesel in the Middle East and Russia.",
+      "source": "EIA Today in Energy",
+      "category": "ISO/RTO",
+      "region": "National",
+      "published": "2026-12-17T09:00:00+00:00"
+    },
+    {
+      "id": "2511dcb89e0f8386",
+      "title": "Could wind and solar reinvigorate this rural Indiana county?",
+      "link": "https://www.canarymedia.com/articles/clean-energy/wind-solar-revitalize-rural-county",
+      "summary": "NEWTON COUNTY, Ind. \u2014 Mike Blanding could easily have left Newton County behind. His family\u2019s roots in this part of northwest Indiana trace back to the 1860s. He still farms the land, but has also built a lucrative career as a private equity investor and entrepreneur. He loves professional sports, live music, and\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T08:30:00+00:00"
     },
     {
       "id": "e7635794a8e3fba5",
@@ -6281,206 +6551,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-27T08:30:00+00:00"
-    },
-    {
-      "id": "18f33a0bfa0a1c22",
-      "title": "Nvidia backs startup developing chiller-free data center cooling system",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-backs-startup-developing-chiller-free-data-center-cooling-system/",
-      "summary": "Y Combinator venture Madrone secures $500k seed funding",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T17:07:51+00:00"
-    },
-    {
-      "id": "f9391c1e499eec7b",
-      "title": "500MW data center project planned outside San Diego, California",
-      "link": "https://www.datacenterdynamics.com/en/news/500mw-data-center-project-planned-outside-san-diego-california/",
-      "summary": "Spanish renewable firm Ignis behind project",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T17:03:28+00:00"
-    },
-    {
-      "id": "32a1c9b6dd862bdd",
-      "title": "Modern data center cooling",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/modern-data-center-cooling/",
-      "summary": "Everything you need to know about liquid cooling",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T16:20:41+00:00"
-    },
-    {
-      "id": "bd8888554c3537e9",
-      "title": "Sponsored: From pipeline to power: what will determine which data centre projects get built?",
-      "link": "https://www.datacenterdynamics.com/en/opinions/from-pipeline-to-power-what-will-determine-which-data-centre-projects-get-built/",
-      "summary": "The data centre pipeline is booming, but proposed capacity does not automatically translate into electricity demand. Understanding which projects are credible, and which can realistically secure power, is becoming essential",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T16:00:00+00:00"
-    },
-    {
-      "id": "cc330a5807a9c0bd",
-      "title": "KT Cloud signs 60MW lease at data center in Ansan, South Korea",
-      "link": "https://www.datacenterdynamics.com/en/news/kt-cloud-signs-60mw-lease-at-data-center-in-ansan-south-korea/",
-      "summary": "Data center being developed by Keppel Ltd",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T15:00:41+00:00"
-    },
-    {
-      "id": "e12a69fdc498114a",
-      "title": "RBC Signals secures $10m investment from national security-focused private investor",
-      "link": "https://www.datacenterdynamics.com/en/news/rbc-signals-secures-10m-investment-from-national-security-focused-private-investor/",
-      "summary": "Funds will be used to grow RBC\u2019s government services and bring new products to market",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T15:00:41+00:00"
-    },
-    {
-      "id": "ba3905958720d355",
-      "title": "University of Augsburg breaks ground on data center at Augsburg Innovation Park, Germany",
-      "link": "https://www.datacenterdynamics.com/en/news/university-of-augsburg-breaks-ground-on-new-data-center-at-augsburg-innovation-park-germany/",
-      "summary": "Scheduled for completion in 2029",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T14:50:00+00:00"
-    },
-    {
-      "id": "3d795d89ccb4d8e3",
-      "title": "Pennsylvania police arrest suspects over threats to Olyphant council after controversial data center vote",
-      "link": "https://www.datacenterdynamics.com/en/news/pennsylvania-police-arrest-suspects-over-threats-to-olyphant-council-after-controversial-data-center-vote/",
-      "summary": "Threats tied to a up to 1GW project in Lackawanna County",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T14:49:01+00:00"
-    },
-    {
-      "id": "a4ed2938e4fa6020",
-      "title": "Prologis sells industrial facility to Fluidstack for data center in Pennsylvania",
-      "link": "https://www.datacenterdynamics.com/en/news/prologis-sells-industrial-facility-to-fluidstack-for-data-center-in-pennsylvania/",
-      "summary": "Property sold for $162.9m",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T14:30:36+00:00"
-    },
-    {
-      "id": "7acda8a27990410e",
-      "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia in wake of new Dep\u2019t of Commerce export rule - report",
-      "link": "https://www.datacenterdynamics.com/en/news/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-in-wake-of-new-dept-of-commerce-export-rule-report/",
-      "summary": "Unclear how long the pause will last for",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T14:17:50+00:00"
-    },
-    {
-      "id": "adcb0d45ccb4ea27",
-      "title": "Etix launches 23MW data center in Bangkok, Thailand",
-      "link": "https://www.datacenterdynamics.com/en/news/etix-launches-23mw-data-center-in-bangkok-thailand/",
-      "summary": "Company's second facility in the Thai capital",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:51:43+00:00"
-    },
-    {
-      "id": "bd6c2d6e99c50e76",
-      "title": "Tecto announces TREC1, its first data center in Recife, Brazil",
-      "link": "https://www.datacenterdynamics.com/en/news/tecto-announces-trec1-its-first-data-center-in-recife-and-connects-pernambuco-to-its-operations-in-fortaleza/",
-      "summary": "The facility will have an initial capacity of 1MW, scalable up to 6MW",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:47:36+00:00"
-    },
-    {
-      "id": "6eed9cd3b814a6de",
-      "title": "India's state-owned natural gas company seeks investment partner for data center project",
-      "link": "https://www.datacenterdynamics.com/en/news/indias-state-owned-natural-gas-company-seeks-investment-partner-for-data-center-project/",
-      "summary": "Company aims to develop 5MW+ facility at compressor station in Faridabad, Haryana",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:45:09+00:00"
-    },
-    {
-      "id": "c43679a2d949d3df",
-      "title": "IQM to deliver Radiance R3 quantum computer to QAI data center in South Korea",
-      "link": "https://www.datacenterdynamics.com/en/news/iqm-to-deliver-radiance-r3-quantum-computer-to-qai-data-center-in-south-korea/",
-      "summary": "System to be delivered by end of 2027",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:41:51+00:00"
-    },
-    {
-      "id": "811c91f472f5d4ed",
-      "title": "Compass could pause $380m ABS transaction due to investor rout after outage - report",
-      "link": "https://www.datacenterdynamics.com/en/news/compass-could-pause-380m-abs-transaction-due-to-investor-rout-after-outage-report/",
-      "summary": "The developer could push the transaction to 2027",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:38:57+00:00"
-    },
-    {
-      "id": "4b29a3fca0a1d3bb",
-      "title": "8,208 GPUs deployed by Sharon AI for ESDS Software Solution in Australia",
-      "link": "https://www.datacenterdynamics.com/en/news/8208-gpus-deployed-by-sharon-ai-for-esds-software-solution-in-australia/",
-      "summary": "Contract was signed earlier this year",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:33:07+00:00"
-    },
-    {
-      "id": "f727dc8da991ee5d",
-      "title": "Vertiv expands 800VDC power portfolio for AI data center market",
-      "link": "https://www.datacenterdynamics.com/en/news/vertiv-expands-800vdc-power-portfolio-for-ai-data-center-market/",
-      "summary": "Adds systems for AI compute pods and data halls, alongside new solid-state transformer",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:28:40+00:00"
-    },
-    {
-      "id": "5ec60aaaa24eac40",
-      "title": "Fortitude Capital plans 202MW AI data center campus in Sines, Portugal",
-      "link": "https://www.datacenterdynamics.com/en/news/fortitude-capital-plans-a-202-mw-ai-campus-in-sines/",
-      "summary": "Fortitude Capital expands investment activities to include digital infrastructure",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:25:00+00:00"
-    },
-    {
-      "id": "0695cbc3bbe2fb49",
-      "title": "Trump administration pressured Intel into accepting gov\u2019t stake in company, lawsuit documents allege",
-      "link": "https://www.datacenterdynamics.com/en/news/trump-administration-pressured-intel-into-accepting-govt-stake-in-company-lawsuit-documents-allege/",
-      "summary": "Commerce Dep\u2019t lawyer reportedly told chipmaker rejection of deal would have \u201cconsequences\u201d he \u201ccannot predict\u201d",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:17:06+00:00"
-    },
-    {
-      "id": "3d61d2640bf5d0a4",
-      "title": "NZ energy firm Meridian invests in Datagrid",
-      "link": "https://www.datacenterdynamics.com/en/news/nz-energy-firm-meridian-invests-in-datagrid/",
-      "summary": "Follows investment by Mercury over the summer",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-26T12:10:37+00:00"
     }
   ]
 }
