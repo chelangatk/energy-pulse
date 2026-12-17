@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:47:41.945974+00:00",
-  "count": 638,
+  "generated_at": "2026-12-17T02:01:14.665916+00:00",
+  "count": 648,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T20:47:39.745115+00:00"
+      "published": "2026-12-17T02:01:11.687970+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T20:47:39.745103+00:00"
+      "published": "2026-12-17T02:01:11.687956+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T20:47:39.745090+00:00"
+      "published": "2026-12-17T02:01:11.687938+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-16T20:47:39.745063+00:00"
+      "published": "2026-12-17T02:01:11.687906+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-16T20:47:38.124657+00:00"
+      "published": "2026-12-17T02:01:09.975999+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,13 +60,113 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-16T20:47:37.213949+00:00"
+      "published": "2026-12-17T02:01:09.192607+00:00"
+    },
+    {
+      "id": "e7635794a8e3fba5",
+      "title": "Ontario Rate Proposal Could Cost Some Existing Data Centers Their Peak Hour Savings",
+      "link": "https://www.rtoinsider.com/153425-ontario-rate-proposal-could-cost-existing-data-centers-peak-hour-savings/",
+      "summary": "Some Ontario data centers could lose a financial incentive to cut their electricity use during the province\u2019s highest-demand hours if the government proceeds with a proposed rate for the industry.\nThe post Ontario Rate Proposal Could Cost Some Existing Data Centers Their Peak Hour Savings appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T01:26:49+00:00"
+    },
+    {
+      "id": "4445555564bac875",
+      "title": "Report Counts 191 GW of Proposed BTM Data Center Power Plants",
+      "link": "https://www.rtoinsider.com/153515-behind-the-meter-data-center-power-proposals-soar/",
+      "summary": "The 130 proposed gas plants would have a combined nameplate capacity of 191 GW, the Environmental Integrity Project said.\nThe post Report Counts 191 GW of Proposed BTM Data Center Power Plants appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T01:06:11+00:00"
+    },
+    {
+      "id": "778f0fceef4b6cba",
+      "title": "NERC Committee Finishes Year with Multiple New Projects",
+      "link": "https://www.rtoinsider.com/153500-nerc-standards-committee-finishes-year-new-projects/",
+      "summary": "NERC's Standards Committee closed out the year by starting development on several standards development projects.\nThe post NERC Committee Finishes Year with Multiple New Projects appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T01:04:28+00:00"
+    },
+    {
+      "id": "ecf131c11c605065",
+      "title": "NYISO Offers Insight on Rising Wholesale Electricity Costs",
+      "link": "https://www.rtoinsider.com/153427-nyiso-offers-insight-rising-wholesale-electricity-costs/",
+      "summary": "An NYISO white paper argues that growing wholesale electricity prices are being caused by natural gas prices, slow generation development, demand growth and aging generation.\nThe post NYISO Offers Insight on Rising Wholesale Electricity Costs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T00:44:17+00:00"
+    },
+    {
+      "id": "2347cff0fe50cac8",
+      "title": "BAAJA\u2019s Grid Gains Depend on Automated Meter-data Rules",
+      "link": "https://www.rtoinsider.com/153338-baaja-grid-gains-depend-on-automated-meter-data-rules/",
+      "summary": "Congress and FERC have opened the door for distributed resources to strengthen resource adequacy, moderate capacity costs and relieve transmission constraints, writes UtilityAPI CEO Devin Hampton.\nThe post BAAJA\u2019s Grid Gains Depend on Automated Meter-data Rules appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T00:01:52+00:00"
+    },
+    {
+      "id": "275cf3cf1ff77c31",
+      "title": "New York State Reliability Council Raises Installed Reserve Margin",
+      "link": "https://www.rtoinsider.com/153326-new-york-state-reliability-council-raises-installed-reserve-margin/",
+      "summary": "The New York State Reliability Council has increased the state\u2019s 2027/28 Installed Reserve Margin to 30.5% compared with the prior capability year\u2019s 24.5%\nThe post New York State Reliability Council Raises Installed Reserve Margin appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T23:59:51+00:00"
+    },
+    {
+      "id": "4e1bb4555689f3d9",
+      "title": "NYISO Proposes Changes to Evaluating Solutions to Reliability Needs",
+      "link": "https://www.rtoinsider.com/153166-nyiso-proposes-revisions-reliability-solution-seeking-process/",
+      "summary": "NYISO has proposed changes to the Reliability Planning Process that would evaluate market-based solutions to reliability needs collectively and enable supply-side solutions to be considered.\nThe post NYISO Proposes Changes to Evaluating Solutions to Reliability Needs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T23:06:45+00:00"
+    },
+    {
+      "id": "15e541605118aa0e",
+      "title": "Elsewhere, Data Centers Guarantee Upgrade Costs; PJM Differs",
+      "link": "https://www.rtoinsider.com/152039-elsewhere-data-centers-guarantee-upgrade-costs-pjm-differs/",
+      "summary": "FERC asked the six regional grid operators to say who is left paying for new transmission built for a data center that never shows up or shows up smaller than promised. PJM differs from the other five, From the Record columnist Tommy Turner writes.\nThe post Elsewhere, Data Centers Guarantee Upgrade Costs; PJM Differs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T22:53:30+00:00"
+    },
+    {
+      "id": "1fd2d114c3544d86",
+      "title": "DOE Gives Fervo $4.3B Loan Guarantee for Enhanced Geothermal",
+      "link": "https://www.rtoinsider.com/153502-doe-gives-fervo-loan-guarantee-enhanced-geothermal/",
+      "summary": "The U.S. Department of Energy gave Fervo Energy a $4.3 billion loan guarantee that will help it more quickly expand capacity at its Cape Station site in western Utah, with plans for up to 1 GW of new baseload power.\nThe post DOE Gives Fervo $4.3B Loan Guarantee for Enhanced Geothermal appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T22:39:42+00:00"
+    },
+    {
+      "id": "4b49d8ac38236b11",
+      "title": "Data Center Load Reflects \u2018Considerable Uncertainties\u2019 for California",
+      "link": "https://www.rtoinsider.com/153328-data-center-forecast-reflects-considerable-uncertainty-california/",
+      "summary": "The California Energy Commission is confronting \u201cconsiderable uncertainties\u201d in preparing an electricity demand forecast due to the unpredictability of artificial intelligence data center development.\nThe post Data Center Load Reflects \u2018Considerable Uncertainties\u2019 for California appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-16T22:37:58+00:00"
     },
     {
       "id": "9e2c63dc08cd51b0",
       "title": "Radiant\u2019s Kaleidos Microreactor Achieves Criticality at INL\u2019s DOME, Advancing Toward Full-Power Demonstration",
       "link": "https://www.powermag.com/radiants-kaleidos-microreactor-achieves-criticality-at-inls-dome-advancing-toward-full-power-demonstration/",
-      "summary": "Radiant\u2019s Kaleidos Development Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotropic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory\u2019s (INL\u2019s) Demonstration of Microreactor Experiments (DOME) facility, becoming the sixth advanced reactor to establish a self-sustaining nuclear chain reaction under Department of Energy (DOE) auth",
+      "summary": "Radiant\u2019s Kaleidos Demonstration Unit (KDU), a helium-cooled, high-temperature gas reactor (HTGR) fueled by tristructural isotropic (TRISO) fuel, has achieved first criticality at Idaho National Laboratory\u2019s (INL\u2019s) Demonstration of Microreactor Experiments (DOME) facility\u2014becoming the sixth advanced reactor to establish a self-sustaining nuclear chain reaction under Department of Energy (DOE) aut",
       "source": "POWER Magazine",
       "category": "Trade Press",
       "region": "National",
