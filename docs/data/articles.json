@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T17:39:39.129485+00:00",
-  "count": 655,
+  "generated_at": "2026-12-18T01:12:33.614520+00:00",
+  "count": 669,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T17:39:35.269198+00:00"
+      "published": "2026-12-18T01:12:30.585687+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T17:39:35.269187+00:00"
+      "published": "2026-12-18T01:12:30.585676+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T17:39:35.269174+00:00"
+      "published": "2026-12-18T01:12:30.585661+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-17T17:39:35.269148+00:00"
+      "published": "2026-12-18T01:12:30.585629+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-17T17:39:33.571816+00:00"
+      "published": "2026-12-18T01:12:28.749650+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,137 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-17T17:39:32.859565+00:00"
+      "published": "2026-12-18T01:12:27.700779+00:00"
+    },
+    {
+      "id": "a532c55c8f257169",
+      "title": "N.J. Backs Storage, Clean Energy in Rate Reduction Initiative",
+      "link": "https://www.rtoinsider.com/153631-nj-backs-storage-clean-energy-rate-reduction-initiative/",
+      "summary": "New Jersey is pushing ahead with its plan to increase capacity and curb rate hikes through development of clean energy infrastructure, approving five new storage projects totaling 810 MW and pledging $35 million to clean energy initiatives.\nThe post N.J. Backs Storage, Clean Energy in Rate Reduction Initiative appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T01:09:06+00:00"
+    },
+    {
+      "id": "0ac1a052cfe8e043",
+      "title": "FERC Rejects States\u2019 Complaint on MISO\u2019s $22B Transmission Plan",
+      "link": "https://www.rtoinsider.com/153644-ferc-rejects-states-complaint-miso-22-billion-tx-plan/",
+      "summary": "FERC rejected a complaint from five state regulators against MISO\u2019s Tranche 2.1 portfolio of Multi-Value Projects in its 2024 Transmission Expansion Plan.\nThe post FERC Rejects States\u2019 Complaint on MISO\u2019s $22B Transmission Plan appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T00:45:04+00:00"
+    },
+    {
+      "id": "f24e81f7ad74cef6",
+      "title": "Colorado PUC Approves Another Extension for Comanche 2 Coal Plant",
+      "link": "https://www.rtoinsider.com/153636-colorado-puc-approves-another-extension-coal-fired-comanche-2/",
+      "summary": "The Colorado Public Utilities Commission approved Xcel Energy\u2019s request to extend the life of the Comanche 2 coal plant until the end of 2027, a year after postponing the plant\u2019s retirement to the end of 2026.\nThe post Colorado PUC Approves Another Extension for Comanche 2 Coal Plant appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T00:28:26+00:00"
+    },
+    {
+      "id": "c88ca6d01c1b0b89",
+      "title": "N.Y. PSC Declares 2 Bulk Transmission Needs",
+      "link": "https://www.rtoinsider.com/153642-ny-psc-declares-2-bulk-transmission-needs/",
+      "summary": "The New York Public Service Commission has declared two new PPTNs and authorized a billion-dollar local transmission project as it seeks to keep enough electricity moving from north to south.\nThe post N.Y. PSC Declares 2 Bulk Transmission Needs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T00:19:28+00:00"
+    },
+    {
+      "id": "ef45b93f233468ab",
+      "title": "FERC Lays out Initial Plans for BAAJA Implementation",
+      "link": "https://www.rtoinsider.com/153640-ferc-lays-out-plans-baaja-implementation/",
+      "summary": "FERC is on a hiring spree as it faces deadlines for implementing key sections of the recently passed BAAJA transmission and permitting bill.\nThe post FERC Lays out Initial Plans for BAAJA Implementation appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T23:28:57+00:00"
+    },
+    {
+      "id": "14e88d0ff4b185ba",
+      "title": "Chelan PUD Wins OK to Extend Rock Island Contracts Beyond Life of License",
+      "link": "https://www.rtoinsider.com/153648-chelan-pud-ok-extend-rock-island-contracts/",
+      "summary": "FERC approved a request by Chelan County Public Utility District in Washington to extend the duration of three contracts for the sale of power from the utility\u2019s Rock Island Dam beyond expiration of the current license for the dam.\nThe post Chelan PUD Wins OK to Extend Rock Island Contracts Beyond Life of License appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T23:22:07+00:00"
+    },
+    {
+      "id": "a290a75b518985c6",
+      "title": "BAAJA Curtails NEPA Litigation but Leaves Other Environmental Claims Open",
+      "link": "https://www.rtoinsider.com/153506-baaja-curtails-nepa-litigation-leaves-other-environmental-claims-open/",
+      "summary": "As we enter the new BAAJA normal, prospective plaintiffs seeking to challenge projects will have to grapple with tradeoffs, which will change but not eliminate permitting litigation, attorney Harry Larson writes.\nThe post BAAJA Curtails NEPA Litigation but Leaves Other Environmental Claims Open appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T23:20:21+00:00"
+    },
+    {
+      "id": "1c09d53056de9b9d",
+      "title": "Nation\u2019s first carbon-capture gas plant sparks backlash in Illinois",
+      "link": "https://www.canarymedia.com/articles/carbon-capture/nations-first-carbon-capture-plant-backlash",
+      "summary": "Construction started last week on the nation\u2019s first natural gas power plant that aims to capture and sequester its carbon dioxide emissions.\u00a0 It\u2019s in the central Illinois city of Decatur, on the site of a massive Archer Daniels Midland (ADM) ethanol and corn products plant where the agribusiness giant is already\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T22:00:00+00:00"
+    },
+    {
+      "id": "ea0624f53c6e49b8",
+      "title": "Poland\u2019s PGE, Ocean Winds Collaborating to Install Additional 1.3-GW Offshore Wind in Baltic Sea",
+      "link": "https://www.powermag.com/polands-pge-ocean-winds-collaborating-to-install-additional-1-3-gw-offshore-wind-in-baltic-sea/",
+      "summary": "Polish state-owned offshore developer PGE Baltica and Ocean Winds are going to jointly develop, construction and operate what could be one of the biggest wind energy sites ever in the Baltic Sea. Baltica 9+ is envisioned as a 1.3-GW offshore wind power complex and follows years forging other collaborations to build projects in the Baltic [\u2026]\nThe post Poland\u2019s PGE, Ocean Winds Collaborating to Inst",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T21:28:21+00:00"
+    },
+    {
+      "id": "165a9c675757b072",
+      "title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI",
+      "link": "https://www.powermag.com/valar-atomics-secures-doe-clearance-for-unrestricted-reactor-operations-demonstrates-nuclear-powered-ai/",
+      "summary": "Six months after its Ward 250 high-temperature gas-cooled reactor (HTGR) achieved criticality in Utah, Valar Atomics has secured Department of Energy (DOE) authorization to conduct unrestricted operations within the reactor\u2019s approved safety basis, following the completion of a power testing program that the company said validated key elements of its nuclear safety analysis. The advanced [\u2026]\nThe p",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T20:26:52+00:00"
+    },
+    {
+      "id": "0e2794f5bdd65443",
+      "title": "Rehlko\u2019s UK Energy Storage Push Closing in on 1 GWh as Europe Intensifies Battery Buildout",
+      "link": "https://www.powermag.com/rehlkos-uk-energy-storage-push-closing-in-on-1-gwh-as-europe-intensifies-battery-buildout/",
+      "summary": "Grid-scale battery storage is moving at hyperspace speed in Europe and United Kingdom as they race to embrace new paths to energy resiliency amidst regional and global geopolitical turmoil. For example, power generation provider Rehlko this week revealed that its Clarke Energy business is approaching 1 GW of installed battery energy storage system (BESS) capacity [\u2026]\nThe post Rehlko\u2019s UK Energy St",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T18:44:29+00:00"
+    },
+    {
+      "id": "a926c9d9e369803c",
+      "title": "States file FERC complaint over PJM governance, citing permitting reform law",
+      "link": "https://www.utilitydive.com/news/states-file-ferc-complaint-over-pjm-governance-citing-permitting-reform-law/886137/",
+      "summary": "Mary Yang, an energy lawyer who previously worked as external counsel for PJM, told Utility Dive that regulators would likely be receptive to the states\u2019 arguments, but the filing could also be part of a negotiation strategy.",
+      "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "id": "88a116d4cfb4edc9",
+      "title": "US Pentagon seeks $50bn additional budget for compute - report",
+      "link": "https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report/",
+      "summary": "Will go towards deploying and utilizing AI",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-17T17:40:30+00:00"
     },
     {
       "id": "7dd08a277cc83718",
@@ -148,6 +278,16 @@
       "link": "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/",
       "summary": "The permitting reform law\u2019s consolidated grid planning requirements could speed interconnection times, writes Gaurav Sen at Aurora Energy Research.",
       "source": "Utility Dive",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-17T16:00:00+00:00"
+    },
+    {
+      "id": "59c4140a996564ca",
+      "title": "The long, slow boil of California\u2019s rooftop solar market",
+      "link": "https://www.canarymedia.com/articles/solar/long-slow-boil-california-solar",
+      "summary": "This is\u00a0  California Wire  , a weekly newsletter from Jeff St. John on the state\u2019s clean energy transition.\u00a0  Subscribe to get it weekly via Substack.  Welcome back to California Wire! I\u2019m sure you\u2019re familiar with the metaphor of the boiling frog: Put a frog in a pot of boiling water, and it will immediately jump\u2026",
+      "source": "Canary Media",
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-17T16:00:00+00:00"
