@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T17:24:28.012700+00:00",
-  "count": 678,
+  "generated_at": "2026-12-19T01:00:05.938362+00:00",
+  "count": 681,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-18T17:24:25.527312+00:00"
+      "published": "2026-12-19T01:00:03.067011+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-18T17:24:25.527302+00:00"
+      "published": "2026-12-19T01:00:03.067003+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-18T17:24:25.527289+00:00"
+      "published": "2026-12-19T01:00:03.066994+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-18T17:24:25.527264+00:00"
+      "published": "2026-12-19T01:00:03.066967+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-18T17:24:23.890950+00:00"
+      "published": "2026-12-19T01:00:00.297177+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,37 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-18T17:24:23.059701+00:00"
+      "published": "2026-12-19T00:59:57.147117+00:00"
+    },
+    {
+      "id": "109b739a3c1be61a",
+      "title": "Permitting Reform Could Unlock a New Wave of Energy Infrastructure Investment",
+      "link": "https://www.powermag.com/permitting-reform-could-unlock-a-new-wave-of-energy-infrastructure-investment/",
+      "summary": "The Bipartisan American Affordability and Jobs Act will ease interconnection bottlenecks and provide energy investors with greater certainty around capital deployment. Building energy infrastructure in America just became more predictable. The Bipartisan American Affordability and Jobs Act, also known as BAAJA or simply \u201cthe permitting bill,\u201d addresses some of the biggest barriers to getting more ",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T23:57:07+00:00"
+    },
+    {
+      "id": "e40130fb411de646",
+      "title": "Data Center Giant Equinix Exploring Ammonia-to-Power Through Amogy Support in Singapore",
+      "link": "https://www.powermag.com/data-center-giant-equinix-exploring-ammonia-to-power-through-amogy-support-in-singapore/",
+      "summary": "Digital compute mathematically is all about the ones and zeroes. Some data center power developers want to match that with NH3 . That\u2019s the chemical symbol for ammonia, and ammonia-to-power technology firm Amogy is starting a pilot project to deploy its solution in Singapore. Digital infrastructure developer Equinix is supporting the work to learn how [\u2026]\nThe post Data Center Giant Equinix Explori",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T21:38:12+00:00"
+    },
+    {
+      "id": "fe7a58df03dbedb5",
+      "title": "Four Nokia execs to depart amid disagreements with CEO - report",
+      "link": "https://www.datacenterdynamics.com/en/news/four-nokia-execs-to-depart-amid-disagreements-with-ceo-report/",
+      "summary": "Employees have been informed of the departures",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-18T18:00:46+00:00"
     },
     {
       "id": "8adec1696c50882c",
@@ -81,6 +111,16 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-18T17:00:53+00:00"
+    },
+    {
+      "id": "0988795703cbd3d2",
+      "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
+      "link": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
+      "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to President Donald Trump's desk also includes an important piece of relief for farmers and rural small-business owners: The Rural Energy for\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-18T17:00:00+00:00"
     },
     {
       "id": "5dac1485b2b1731c",
@@ -6771,16 +6811,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "id": "6e45880eb85c5cbc",
-      "title": "Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry",
-      "link": "https://www.powermag.com/babcock-wilcox-brillit-named-2026-best-places-to-work-in-the-power-industry/",
-      "summary": "There is a stark difference between the histories of the two companies named 2026 Best Places to Work in the Power Industry. Babcock & Wilcox (B&W) was founded in 1867 by two friends who designed the\nThe post Babcock & Wilcox, BrilliT Named 2026 Best Places to Work in the Power Industry appeared first on POWER Magazine.",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-27T17:50:07+00:00"
     }
   ]
 }
