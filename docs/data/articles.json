@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T01:00:05.938362+00:00",
-  "count": 681,
+  "generated_at": "2026-12-19T16:32:20.978274+00:00",
+  "count": 675,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T01:00:03.067011+00:00"
+      "published": "2026-12-19T16:32:19.088915+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T01:00:03.067003+00:00"
+      "published": "2026-12-19T16:32:19.088901+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T01:00:03.066994+00:00"
+      "published": "2026-12-19T16:32:19.088883+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T01:00:03.066967+00:00"
+      "published": "2026-12-19T16:32:19.088839+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-19T01:00:00.297177+00:00"
+      "published": "2026-12-19T16:32:17.579174+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,17 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-19T00:59:57.147117+00:00"
+      "published": "2026-12-19T16:32:16.887266+00:00"
+    },
+    {
+      "id": "cc0ead56fb180147",
+      "title": "Sponsored: Rethinking the inner workings of the data center",
+      "link": "https://www.datacenterdynamics.com/en/marketwatch/rethinking-the-inner-workings-of-the-data-center/",
+      "summary": "Mission-critical piping systems are necessary for data centers to evolve to support AI, HPC, and liquid cooling demands",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-19T09:00:00+00:00"
     },
     {
       "id": "109b739a3c1be61a",
@@ -6741,76 +6751,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-28T18:00:42+00:00"
-    },
-    {
-      "id": "ef860257cb68ee58",
-      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
-      "link": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter/",
-      "summary": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-28T16:00:00+00:00"
-    },
-    {
-      "id": "91d4a772ce7a3977",
-      "title": "The Blind Operator Trap: Solving Power Generation\u2019s OT Decision Void",
-      "link": "https://www.powermag.com/the-blind-operator-trap-solving-power-generations-ot-decision-void/",
-      "summary": "A chief information security officer (CISO) may have visibility into authentication events, network traffic, endpoint behavior, alerts and control failures, yet still lack the evidence needed to understand what is happening inside the physical process. Plant operators and engineers monitor alarms, equipment states, interlocks, maintenance activity and production constraints, but they may interpret",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-28T14:59:14+00:00"
-    },
-    {
-      "id": "120f75a2db503ba4",
-      "title": "Power Plant Valves and Operators: Critical Components That Have to Work When Needed",
-      "link": "https://www.powermag.com/power-plant-valves-and-operators-critical-components-that-have-to-work-when-needed/",
-      "summary": "Valves and the actuators that move them are routine, well-maintained plant equipment. What is changing is how much they can report about their own condition, and how closely owners weigh their energy use and\nThe post Power Plant Valves and Operators: Critical Components That Have to Work When Needed appeared first on POWER Magazine.",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-28T13:29:07+00:00"
-    },
-    {
-      "id": "7ff52bc46b60f4b9",
-      "title": "Federal state of Vienna, Austria, publishes new data center strategy",
-      "link": "https://www.datacenterdynamics.com/en/news/sebastian-gemkow/",
-      "summary": "The new plan is designed to boost the sustainability and efficiency of projects in the capital city",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-28T12:00:47+00:00"
-    },
-    {
-      "id": "8ce1ce819d435eae",
-      "title": "The hidden reliability layer in data centers: why physical connections matter more than ever",
-      "link": "https://www.datacenterdynamics.com/en/opinions/the-hidden-reliability-layer-in-data-centers-why-physical-connections-matter-more-than-ever/",
-      "summary": "The infrastructure layer nobody measures until it fails",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-28T11:00:27+00:00"
-    },
-    {
-      "id": "136bef87b0b78601",
-      "title": "Spain's NxN acquires hosting and services firm Occentus Networks",
-      "link": "https://www.datacenterdynamics.com/en/news/spains-nxn-acquires-hosting-and-services-firm-occentus-networks/",
-      "summary": "Acquisition brings in ten professionals, including founders Luc\u00eda Mundina and Daniel Rodr\u00edguez",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-28T08:00:29+00:00"
-    },
-    {
-      "id": "2af31ab49433a582",
-      "title": "Sponsored: When batteries fail, can data centers contain the fire?",
-      "link": "https://www.datacenterdynamics.com/en/marketwatch/when-batteries-fail-can-data-centers-contain-the-fire/",
-      "summary": "What a full-scale UPS battery fire test reveals about propagation, heat exposure, and re-ignition",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-28T08:00:00+00:00"
     }
   ]
 }
