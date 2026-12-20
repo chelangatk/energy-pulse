@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T16:32:20.978274+00:00",
-  "count": 675,
+  "generated_at": "2026-12-20T00:26:54.108623+00:00",
+  "count": 676,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T16:32:19.088915+00:00"
+      "published": "2026-12-20T00:26:51.513749+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T16:32:19.088901+00:00"
+      "published": "2026-12-20T00:26:51.513740+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T16:32:19.088883+00:00"
+      "published": "2026-12-20T00:26:51.513729+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-19T16:32:19.088839+00:00"
+      "published": "2026-12-20T00:26:51.513705+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-19T16:32:17.579174+00:00"
+      "published": "2026-12-20T00:26:49.989807+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,27 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-19T16:32:16.887266+00:00"
+      "published": "2026-12-20T00:26:48.897434+00:00"
+    },
+    {
+      "id": "ed367bca2d81540f",
+      "title": "DOE\u2019s MARVEL Microreactor Achieves Criticality at INL After Six Years of Development",
+      "link": "https://www.powermag.com/does-marvel-microreactor-achieves-criticality-at-inl-after-six-years-of-development/",
+      "summary": "The federal research reactor, whose development has already yielded insights for other advanced nuclear projects, will provide a dedicated experimental platform for microreactor applications, from industrial process heat and data center integration to autonomous operations. The U.S. Department of Energy\u2019s (DOE\u2019s) long-anticipated Microreactor Applications Research Validation and Evaluation (MARVEL",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-19T19:35:13+00:00"
+    },
+    {
+      "id": "de07752d5662eb87",
+      "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+      "link": "https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/",
+      "summary": "Tech giant Amazon has plans to invest in a nuclear power project that would site as many as a dozen small modular reactors (SMRs) at Vistra Energy\u2019s existing Beaver Valley plant in Pennsylvania. Documents filed with state regulators say the installation would feature X-Energy Xe-100 SMRs, which are high-temperature, helium-cooled gas reactors. The SMRs could [\u2026]\nThe post X-Energy SMRs Touted for A",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-19T17:43:55+00:00"
     },
     {
       "id": "cc0ead56fb180147",
@@ -6741,16 +6761,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-11-29T06:00:42+00:00"
-    },
-    {
-      "id": "934b2a011bd7a8c1",
-      "title": "Construction begins on AI data center for Leipzig University, Germany",
-      "link": "https://www.datacenterdynamics.com/en/news/construction-begins-on-ai-data-center-for-leipzig-university-germany/",
-      "summary": "Facility being constructed at Alte Messe",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-28T18:00:42+00:00"
     }
   ]
 }
