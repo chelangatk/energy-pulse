@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T00:26:54.108623+00:00",
-  "count": 676,
+  "generated_at": "2026-12-20T16:51:13.129343+00:00",
+  "count": 672,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T00:26:51.513749+00:00"
+      "published": "2026-12-20T16:51:11.173585+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T00:26:51.513740+00:00"
+      "published": "2026-12-20T16:51:11.173571+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T00:26:51.513729+00:00"
+      "published": "2026-12-20T16:51:11.173554+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T00:26:51.513705+00:00"
+      "published": "2026-12-20T16:51:11.173527+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-20T00:26:49.989807+00:00"
+      "published": "2026-12-20T16:51:09.737338+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,17 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-20T00:26:48.897434+00:00"
+      "published": "2026-12-20T16:51:09.129158+00:00"
+    },
+    {
+      "id": "660c04827fafec5a",
+      "title": "Back to the future: Are we designing data centers for tomorrow or yesterday?",
+      "link": "https://www.datacenterdynamics.com/en/opinions/back-to-the-future-are-we-designing-data-centers-for-tomorrow-or-yesterday/",
+      "summary": "A constant surprise",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-20T12:00:49+00:00"
     },
     {
       "id": "ed367bca2d81540f",
@@ -6711,56 +6721,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-29T17:37:26+00:00"
-    },
-    {
-      "id": "e36ff5376cf991bb",
-      "title": "ROWE Extends Deadline for Issuing Shortlist of HQ Locations",
-      "link": "https://www.rtoinsider.com/152323-rowe-extends-deadline-issuing-shortlist-hq-locations/",
-      "summary": "The Regional Organization for Western Energy has extended the deadline for issuing its shortlist for where to place its headquarters to ensure the organization\u2019s yet-to-be hired executives have a chance to provide their input.\nThe post ROWE Extends Deadline for Issuing Shortlist of HQ Locations appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T16:45:08+00:00"
-    },
-    {
-      "id": "6c895c4d8098bffb",
-      "title": "Tax Equity and the New Nuclear Build-Out",
-      "link": "https://www.powermag.com/tax-equity-and-the-new-nuclear-build-out/",
-      "summary": "The next generation of U.S. nuclear plants will not be financed the way the last one was. Small modular reactors (SMRs) are being developed by growth-stage companies and utilities facing unprecedented load.\nThe post Tax Equity and the New Nuclear Build-Out appeared first on POWER Magazine.",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T15:12:04+00:00"
-    },
-    {
-      "id": "ba9a370ba27dc2d4",
-      "title": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?",
-      "link": "https://www.powermag.com/data-centers-should-pay-for-grid-upgrades-but-who-owns-the-benefit/",
-      "summary": "The principle that data centers should pay for the grid upgrades their projects cause is increasingly settled. But cost causation answers only who writes the first check. I\nThe post Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit? appeared first on POWER Magazine.",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T15:09:37+00:00"
-    },
-    {
-      "id": "6299019e8f797f8d",
-      "title": "Telco Play launches standalone 5G network in Poland",
-      "link": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
-      "summary": "The network is now operational in the Polish cities of Warsaw, Bia\u0142ystok, and \u0141\u00f3d\u017a",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-29T12:00:43+00:00"
-    },
-    {
-      "id": "86207023b07d82b6",
-      "title": "AI data center developer Lian plans $500m IPO in London, UK",
-      "link": "https://www.datacenterdynamics.com/en/news/ai-data-center-developer-lian-plans-500m-ipo-in-london-uk/",
-      "summary": "Luxembourg firm working with BNP Paribas SA, Berenberg, Investec Plc and Societe Generale SA to arrange the offering",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-29T06:00:42+00:00"
     }
   ]
 }
