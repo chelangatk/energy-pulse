@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:51:13.129343+00:00",
-  "count": 672,
+  "generated_at": "2026-12-21T00:53:44.796287+00:00",
+  "count": 671,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T16:51:11.173585+00:00"
+      "published": "2026-12-21T00:53:42.580190+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T16:51:11.173571+00:00"
+      "published": "2026-12-21T00:53:42.580178+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T16:51:11.173554+00:00"
+      "published": "2026-12-21T00:53:42.580162+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-20T16:51:11.173527+00:00"
+      "published": "2026-12-21T00:53:42.580129+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-20T16:51:09.737338+00:00"
+      "published": "2026-12-21T00:53:40.865982+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,77 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-20T16:51:09.129158+00:00"
+      "published": "2026-12-21T00:53:39.984613+00:00"
+    },
+    {
+      "id": "7aa949beebdecbd0",
+      "title": "BPA Merges Tx Planning Efforts, Draws Pushback over Rushed Timeline",
+      "link": "https://www.rtoinsider.com/153561-bpa-merges-tx-planning-efforts-draws-pushback/",
+      "summary": "The Bonneville Power Administration said it would fold the workstream for awarding conditional firm service into its Transmission Open Season effort in a bid to speed up the process of launching certain concepts under its \u201cfuture state.\u201d\nThe post BPA Merges Tx Planning Efforts, Draws Pushback over Rushed Timeline appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T20:50:02+00:00"
+    },
+    {
+      "id": "ed4e41b71bf47e32",
+      "title": "FERC Accepts SPP\u2019s Solution for West BAA Issues",
+      "link": "https://www.rtoinsider.com/153751-ferc-accepts-spp-solution-west-baa-issues/",
+      "summary": "FERC has conditionally accepted SPP's tariff revisions to deploy an interim supply adequacy structure for its western balancing authority area to resolve conditions that led to three energy emergency alerts this summer.\nThe post FERC Accepts SPP\u2019s Solution for West BAA Issues appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T19:37:26+00:00"
+    },
+    {
+      "id": "f814e99077f5386b",
+      "title": "Eversource Proposes $3.9B Replacement of Fluid-filled Cables in Mass.",
+      "link": "https://www.rtoinsider.com/153638-eversource-proposes-replacement-fluid-filled-cables/",
+      "summary": "Eversource Energy has proposed a $3.87 billion suite of projects to replace 71 miles of underground, fluid-filled transmission infrastructure in the Boston area by the end of 2035.\nThe post Eversource Proposes $3.9B Replacement of Fluid-filled Cables in Mass. appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T19:35:25+00:00"
+    },
+    {
+      "id": "bc511524034c8453",
+      "title": "LCOE, LCOC and Getting the Clean Energy Cost Conversation Right",
+      "link": "https://www.rtoinsider.com/153739-lcoe-lcoc-getting-the-clean-energy-cost-conversation-right/",
+      "summary": "For three years, the American Clean Power Association has tracked and modeled resource costs internally, updated regularly with anonymized data and feedback from its membership. ACP is sharing those results publicly for the first time.\nThe post LCOE, LCOC and Getting the Clean Energy Cost Conversation Right appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T19:26:47+00:00"
+    },
+    {
+      "id": "612880f7f9d05f45",
+      "title": "FERC Rejects Rehearing Requests on Complaints Against MISO PRA Fix",
+      "link": "https://www.rtoinsider.com/153743-ferc-rejects-rehearing-requests-complaints-miso-pra-fix/",
+      "summary": "FERC rejected rehearing requests from generators who had their PRA earnings changed after MISO discovered a third-party coding error that inflated prices.\nThe post FERC Rejects Rehearing Requests on Complaints Against MISO PRA Fix appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T18:36:08+00:00"
+    },
+    {
+      "id": "34076109fb82bb47",
+      "title": "Vegas: New Texas Government \u2018Supportive\u2019 of ERCOT",
+      "link": "https://www.rtoinsider.com/153745-vegas-new-texas-government-supportive-of-ercot/",
+      "summary": "ERCOT CEO Pablo Vegas says the incoming Texas governor's transition team has met with the grid operator's staff and he is optimistic about the working relationship with the new administration.\nThe post Vegas: New Texas Government \u2018Supportive\u2019 of ERCOT appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T18:29:22+00:00"
+    },
+    {
+      "id": "1ba670605bafcae7",
+      "title": "IESO Eyes Greater Role for DERs in Grid Emergencies",
+      "link": "https://www.rtoinsider.com/153650-ieso-eyes-greater-role-ders-grid-emergencies/",
+      "summary": "IESO is exploring whether Ontario electricity distributors could temporarily relax operating limits to increase output from distributed energy resources during grid emergencies to avoid shedding load.\nThe post IESO Eyes Greater Role for DERs in Grid Emergencies appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-20T18:15:58+00:00"
     },
     {
       "id": "660c04827fafec5a",
@@ -6641,86 +6711,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-11-30T08:30:00+00:00"
-    },
-    {
-      "id": "1e0f5652bc41d5fc",
-      "title": "PJM MRC/MC Briefs: Nov. 18, 2026",
-      "link": "https://www.rtoinsider.com/152364-pjm-mrc-mc-briefs-111826/",
-      "summary": "The PJM Markets and Reliability Committee endorsed a proposal to allow storage to operate as a transmission asset.\nThe post PJM MRC/MC Briefs: Nov. 18, 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T21:15:47+00:00"
-    },
-    {
-      "id": "e97f2b2af10ed627",
-      "title": "PJM Unveils 2027 Annual Work Plan for Members Committee",
-      "link": "https://www.rtoinsider.com/152362-pjm-unveils-2027-annual-work-plan-for-members-committee/",
-      "summary": "PJM's Members Committee was presented with a draft of its Annual Plan for 2027, outlining the major initiatives the committee expects to address over the year.\nThe post PJM Unveils 2027 Annual Work Plan for Members Committee appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T20:04:55+00:00"
-    },
-    {
-      "id": "22b31aecf3cfa3b8",
-      "title": "PJM Stakeholders, Board Debate Resource Adequacy Priorities",
-      "link": "https://www.rtoinsider.com/152365-pjm-stakeholders-board-debate-resource-adequacy-priorities/",
-      "summary": "The PJM Board of Managers and Members Committee batted around ideas on how PJM should address the resource adequacy challenges posed by data center load growth and slow resource development.\nThe post PJM Stakeholders, Board Debate Resource Adequacy Priorities appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T18:12:48+00:00"
-    },
-    {
-      "id": "355bc371bccb883a",
-      "title": "CloudPe launches cloud region in Noida, India",
-      "link": "https://www.datacenterdynamics.com/en/news/cloudpe-launches-cloud-region-in-noida-india/",
-      "summary": "Hosted in Yotta's data center",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-11-29T18:00:33+00:00"
-    },
-    {
-      "id": "76740970100c57c1",
-      "title": "Transmission Inaction is a Choice, and Incumbents are Cashing In",
-      "link": "https://www.rtoinsider.com/152248-transmission-inaction-is-a-choice-and-incumbents-are-cashing-in/",
-      "summary": "The vacuum left by regional inaction on transmission lines is being filled with incumbent utility-based local transmission projects that face no competition at all.\nThe post Transmission Inaction is a Choice, and Incumbents are Cashing In appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T17:43:21+00:00"
-    },
-    {
-      "id": "596042db8ffa71a0",
-      "title": "Stakeholders Resist MISO Plan for Fewer In-person Meetings",
-      "link": "https://www.rtoinsider.com/152251-stakeholders-resist-miso-plan-fewer-in-person-meetings/",
-      "summary": "MISO wants to halve its in-person stakeholder meetings beginning in 2027, reasoning that attendance has dropped off in recent years.\nThe post Stakeholders Resist MISO Plan for Fewer In-person Meetings appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T17:40:59+00:00"
-    },
-    {
-      "id": "e9e69d97df496611",
-      "title": "Ariz. Utility IRPs Raise Questions About Coal Plants, Market Choice",
-      "link": "https://www.rtoinsider.com/152328-arizona-utility-irp-raise-questions-coal-plants-market-choices/",
-      "summary": "Arizona utilities\u2019 plans to meet surging load growth with diverse resource packages are sparking questions about natural gas reliance, coal plant extensions and day-ahead market choices.\nThe post Ariz. Utility IRPs Raise Questions About Coal Plants, Market Choice appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T17:39:33+00:00"
-    },
-    {
-      "id": "56ad0d5aa0fbf652",
-      "title": "Black Hills Energy Colorado Utility Signs Up for SPP\u2019s Western Expansion",
-      "link": "https://www.rtoinsider.com/152331-black-hills-colorado-utility-signs-up-spp-western-expansion/",
-      "summary": "Black Hills Energy has signed an agreement with SPP for its Colorado electric utility to join the grid operator\u2019s Western RTO Expansion.\nThe post Black Hills Energy Colorado Utility Signs Up for SPP\u2019s Western Expansion appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-29T17:37:26+00:00"
     }
   ]
 }
