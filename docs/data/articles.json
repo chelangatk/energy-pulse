@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T20:49:18.519111+00:00",
-  "count": 669,
+  "generated_at": "2026-12-22T02:59:39.872936+00:00",
+  "count": 677,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-21T20:49:16.332923+00:00"
+      "published": "2026-12-22T02:59:37.354281+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-21T20:49:16.332909+00:00"
+      "published": "2026-12-22T02:59:37.354269+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-21T20:49:16.332892+00:00"
+      "published": "2026-12-22T02:59:37.354253+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-21T20:49:16.332860+00:00"
+      "published": "2026-12-22T02:59:37.354222+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-21T20:49:14.945051+00:00"
+      "published": "2026-12-22T02:59:35.869260+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,137 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-21T20:49:14.357980+00:00"
+      "published": "2026-12-22T02:59:34.932228+00:00"
+    },
+    {
+      "id": "738e7372b34a26ed",
+      "title": "Aggregators Push Back on IESO\u2019s Proposed Demand Response Penalties",
+      "link": "https://www.rtoinsider.com/153652-aggregators-push-back-ieso-proposed-demand-response-penalties/",
+      "summary": "IESO is proposing stiffer penalties for demand-response providers that underperform during grid emergencies, and aggregators warn the higher penalties could discourage industrial customers from participating in Ontario\u2019s Capacity Auction.\nThe post Aggregators Push Back on IESO\u2019s Proposed Demand Response Penalties appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T02:23:50+00:00"
+    },
+    {
+      "id": "269967f83c3cc0d6",
+      "title": "DOE Issues New 202(c) Order for Sherco Plant Despite Court Loss",
+      "link": "https://www.rtoinsider.com/153828-doe-issues-new-202c-order-sherco-plant/",
+      "summary": "DOE issued a new 202(c) order for a coal plant in Minnesota, which Attorney General Keith Ellison and environmentalists are promising to challenge in court.\nThe post DOE Issues New 202(c) Order for Sherco Plant Despite Court Loss appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T01:43:20+00:00"
+    },
+    {
+      "id": "1b4bec365e2e4f85",
+      "title": "Pennsylvania PUC Pushes Ahead with Interconnection Reg Update",
+      "link": "https://www.rtoinsider.com/153822-pennsylvania-puc-pushes-ahead-interconnection-reg-update/",
+      "summary": "The Pennsylvania Public Utility Commission is advancing a potentially wide-ranging update to its interconnection regulations, spurred both by the growth in large load projects and the need to improve handling of distributed energy resources.\nThe post Pennsylvania PUC Pushes Ahead with Interconnection Reg Update appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T01:26:56+00:00"
+    },
+    {
+      "id": "e97093e9ea800922",
+      "title": "FERC Accepts Tx Deals Between ATC and WEPCo to Pay for Data Center",
+      "link": "https://www.rtoinsider.com/153830-ferc-accepts-tx-deals-pay-for-data-center-between-atc-wepco/",
+      "summary": "FERC approved transmission deals between American Transmission Company and Wisconsin Electric Power Company intended to ensure other customers do not incur costs needed to serve a Microsoft data center.\nThe post FERC Accepts Tx Deals Between ATC and WEPCo to Pay for Data Center appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T01:14:10+00:00"
+    },
+    {
+      "id": "f0d3cb619b782d22",
+      "title": "PJM Delays Vote on Large Load Registry Manual Language",
+      "link": "https://www.rtoinsider.com/153832-pjm-pushes-back-endorsement-large-load-registry-manual-language/",
+      "summary": "PJM delayed seeking endorsement of the manual language to implement a large load registry by one month, instead presenting a second read with the intention of bringing the language for a vote Jan. 20.\nThe post PJM Delays Vote on Large Load Registry Manual Language appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T00:34:12+00:00"
+    },
+    {
+      "id": "459c97c887339a85",
+      "title": "Oregon Leaders Differ on Need for Statewide Data Center Ban",
+      "link": "https://www.rtoinsider.com/153824-oregon-leaders-differ-need-statewide-data-center-ban/",
+      "summary": "A state bill that would ban new or expanded data center projects in Oregon for three years could lead to a regulatory showdown between the Legislature and the governor.\nThe post Oregon Leaders Differ on Need for Statewide Data Center Ban appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T00:03:44+00:00"
+    },
+    {
+      "id": "1085df4103e99551",
+      "title": "ISO-NE Defends BYONC Requirement for New Large Loads",
+      "link": "https://www.rtoinsider.com/153820-iso-ne-defends-byonc-requirement-new-large-loads/",
+      "summary": "In a lengthy FERC filing, ISO-NE defended its proposed tariff revisions for large load interconnections, arguing they would protect against cost shifting without infringing upon states\u2019 authority over retail rates.\nThe post ISO-NE Defends BYONC Requirement for New Large Loads appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T23:59:04+00:00"
+    },
+    {
+      "id": "477f0720a71bcaf6",
+      "title": "X-energy, Vistra Seek to Co-locate SMRs with Existing Nuclear Plant",
+      "link": "https://www.rtoinsider.com/153834-vistra-amazon-x-energy-nuclear-deal/",
+      "summary": "X-energy would build a dozen of its small modular reactors beside Vistra\u2019s Beaver Valley Nuclear Plant, and Amazon would be an offtaker.\nThe post X-energy, Vistra Seek to Co-locate SMRs with Existing Nuclear Plant appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T23:13:59+00:00"
+    },
+    {
+      "id": "308f8bcec8216f2b",
+      "title": "Grid Utilization is a Good Metric, but it Won\u2019t Stop Unnecessary Capital Spending",
+      "link": "https://www.rtoinsider.com/153797-grid-utilization-good-metric-but-wont-stop-unnecessary-capital-spending/",
+      "summary": "The real question is which upgrades a utility can avoid or defer with non-wires alternatives, writes Cyril Brunner of Texture.\nThe post Grid Utilization is a Good Metric, but it Won\u2019t Stop Unnecessary Capital Spending appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T23:08:27+00:00"
+    },
+    {
+      "id": "7848a18c16730269",
+      "title": "Trump DOE reinstates $189M award for clean cement startup",
+      "link": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+      "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone \u2014 about 1.5 years after the Department of Energy\u00a0 began gutting billions of dollars in federal awards for industrial decarbonization projects. On Monday,\u00a0 Brimstone said it had\u00a0 won back the award from the DOE, which\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "id": "2006124302c5ed3f",
+      "title": "The POWER Interview: newcleo CEO Discusses Design, Deployment of SMRs",
+      "link": "https://www.powermag.com/the-power-interview-newcleo-ceo-discusses-design-deployment-of-smrs/",
+      "summary": "Recent innovations in the nuclear power sector have increasingly focused on small modular reactors (SMRs). Like conventional nuclear plants, SMRs generate heat from nuclear fission to produce electricity, industrial steam, or district heat. There are many types of SMRs, including light-water reactors, which are scaled-down versions of traditional pressurized or boiling water reactors. These units ",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T22:15:47+00:00"
+    },
+    {
+      "id": "db8b256cf4bcd110",
+      "title": "WRAP Approves More Changes Ahead of 1st Binding Season",
+      "link": "https://www.rtoinsider.com/153826-wrap-approves-changes-ahead-of-1st-binding-season/",
+      "summary": "The Western Power Pool\u2019s Board of Directors approved a slate of changes to the Western Resource Adequacy Program in anticipation of the program\u2019s first binding season.\nThe post WRAP Approves More Changes Ahead of 1st Binding Season appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T21:45:10+00:00"
+    },
+    {
+      "id": "7e20aa8b856de50c",
+      "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+      "link": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
+      "summary": "For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired facility was set to shutter, the Trump administration has ordered it to stay online.\u00a0 On Friday, the Department of Energy issued an\u00a0\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T20:00:00+00:00"
     },
     {
       "id": "7b9fdd4c07a28348",
@@ -85,6 +215,16 @@
     {
       "id": "ebd9b3be8733ad2c",
       "title": "New Data Center Load Saving All Customers Rates? CenterPoint Energy Sees $5B Possible in South Texas",
+      "link": "https://www.powermag.com/new-data-center-load-saving-all-customers-rates-centerpoint-energy-sees-5b-possible-in-south-texas/",
+      "summary": "Maybe the crisis of electricity affordability and grid resiliency sparked by fears of runaway artificial intelligence and data center load growth proves itself as a financial boon for all customers. This is the sunny forecast according to the electric transmission and distribution utility serving the biggest city in Texas. CenterPoint Energy reported Monday that this [\u2026]\nThe post New Data Center L",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-21T17:53:07+00:00"
+    },
+    {
+      "id": "00f5c988e2297d31",
+      "title": "New Data Center Load Saving All Customers\u2019 Rates? CenterPoint Energy Sees $5B Possible in South Texas",
       "link": "https://www.powermag.com/new-data-center-load-saving-all-customers-rates-centerpoint-energy-sees-5b-possible-in-south-texas/",
       "summary": "Maybe the crisis of electricity affordability and grid resiliency sparked by fears of runaway artificial intelligence and data center load growth proves itself as a financial boon for all customers. This is the sunny forecast according to the electric transmission and distribution utility serving the biggest city in Texas. CenterPoint Energy reported Monday that this [\u2026]\nThe post New Data Center L",
       "source": "POWER Magazine",
@@ -441,6 +581,16 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-19T17:43:55+00:00"
+    },
+    {
+      "id": "8ddb8083dec4c17f",
+      "title": "What Gulf banks should test before calling their cloud sovereign",
+      "link": "https://www.datacenterdynamics.com/en/opinions/what-gulf-banks-should-test-before-calling-their-cloud-sovereign/",
+      "summary": "What happens when your data needs to move?",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-19T11:00:00+00:00"
     },
     {
       "id": "cc0ead56fb180147",
@@ -6621,76 +6771,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-01T05:11:52+00:00"
-    },
-    {
-      "id": "9504f8a9e543ae9b",
-      "title": "BAAJA Bill up for Vote on House Floor",
-      "link": "https://www.rtoinsider.com/152437-baaja-bill-up-for-a-vote-on-house-floor/",
-      "summary": "The House Rules Committee advanced the Bipartisan American Affordability and Jobs Act, meaning all the package needs is a floor vote and the president's signature to become law.\nThe post BAAJA Bill up for Vote on House Floor appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T02:23:45+00:00"
-    },
-    {
-      "id": "333b09bbdadff221",
-      "title": "N.J. Sees Solar Potential in Rooftop, Agriculture Projects",
-      "link": "https://www.rtoinsider.com/152123-nj-sees-solar-potential-rooftop-agriculture-projects/",
-      "summary": "New Jersey\u2019s 5.8 GW of installed solar capacity is just a small portion of the state\u2019s potential capacity, and the sector will need to overcome considerable challenges to maximize its solar generation.\nThe post N.J. Sees Solar Potential in Rooftop, Agriculture Projects appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T01:06:34+00:00"
-    },
-    {
-      "id": "8f523326283a070a",
-      "title": "Consumer Advocates Ask FERC to Delay PJM Capacity Auction",
-      "link": "https://www.rtoinsider.com/152431-consumer-advocates-ask-ferc-delay-pjm-capacity-auction/",
-      "summary": "Five state consumer advocacy agencies have asked FERC to delay PJM\u2019s 2029/30 Base Residual Auction, scheduled to begin Dec. 9, arguing that the auction relies on a flawed load forecast and improperly includes gigawatts of data center load.\nThe post Consumer Advocates Ask FERC to Delay PJM Capacity Auction appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T00:54:43+00:00"
-    },
-    {
-      "id": "dbebc237a3a40390",
-      "title": "OEB Staff: Toronto Third Line Transmitter Would Bear Above-cap Overruns",
-      "link": "https://www.rtoinsider.com/152313-oeb-transmitter-would-bear-above-cap-overruns-ttl/",
-      "summary": "If IESO adopts its proposed Target Cost model for the Toronto Third Line project, the company that wins the contract would have to absorb construction overruns above the cost-sharing cap, Ontario Energy Board staff said.\nThe post OEB Staff: Toronto Third Line Transmitter Would Bear Above-cap Overruns appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T00:39:31+00:00"
-    },
-    {
-      "id": "6717bf8786f0ac79",
-      "title": "WEM Governing Body Conditionally Approves Prescott to Rejoin",
-      "link": "https://www.rtoinsider.com/152427-wem-governing-body-approves-prescott/",
-      "summary": "The Western Energy Markets Governing Body conditionally approved having former member John Prescott join the body once again.\nThe post WEM Governing Body Conditionally Approves Prescott to Rejoin appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T00:09:28+00:00"
-    },
-    {
-      "id": "8d5806f33eb7df08",
-      "title": "One Number Says Data Centers Raise Power Costs, While Another Says They Cut Bills; Both can be True",
-      "link": "https://www.rtoinsider.com/150855-one-number-says-data-centers-raise-power-costs-another-says-they-cut-bills-both-can-be-true/",
-      "summary": "PJM's market monitor says data centers raised wholesale power costs 9.8% in 2026. A study paid for by a data center developer says Dominion households saved about $2 a month. They answer different questions, and only one of them can be fixed by a state.\nThe post One Number Says Data Centers Raise Power Costs, While Another Says They Cut Bills; Both can be True appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-30T23:11:56+00:00"
-    },
-    {
-      "id": "471dac30bafffe51",
-      "title": "Oil Leak Detection in Wind Turbines",
-      "link": "https://www.powermag.com/oil-leak-detection-in-wind-turbines/",
-      "summary": "Wind energy operators face a unique maintenance challenge. Unlike many industrial assets, wind turbines are often located in remote or difficult-to-access areas, where routine inspections require significant time and expense. While major mechanical failures receive most of the attention, seemingly minor issues such as small oil leaks can gradually develop into costly problems if left [\u2026]\nThe post ",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-11-30T21:25:30+00:00"
     }
   ]
 }
