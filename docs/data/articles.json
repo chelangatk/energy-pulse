@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T18:46:16.586625+00:00",
-  "count": 670,
+  "generated_at": "2026-12-23T01:56:44.406994+00:00",
+  "count": 662,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-22T18:46:14.122049+00:00"
+      "published": "2026-12-23T01:56:42.402261+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-22T18:46:14.122039+00:00"
+      "published": "2026-12-23T01:56:42.402244+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-22T18:46:14.122027+00:00"
+      "published": "2026-12-23T01:56:42.402213+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-22T18:46:14.121999+00:00"
+      "published": "2026-12-23T01:56:42.402180+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-22T18:46:12.413276+00:00"
+      "published": "2026-12-23T01:56:40.766744+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,57 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-22T18:46:11.493262+00:00"
+      "published": "2026-12-23T01:56:40.134438+00:00"
+    },
+    {
+      "id": "e304ccf8d763d1fd",
+      "title": "Colorado Lawmakers Prepping Strict Data Center Regs",
+      "link": "https://www.rtoinsider.com/153940-colorado-lawmakers-prepping-strict-data-center-regs/",
+      "summary": "Colorado lawmakers are setting the stage for a massive crackdown on data center development in the state.\nThe post Colorado Lawmakers Prepping Strict Data Center Regs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T00:59:25+00:00"
+    },
+    {
+      "id": "31bb4ce02ac07895",
+      "title": "Texas PUC Shifts Tx Costs to New Large Loads",
+      "link": "https://www.rtoinsider.com/153747-texas-puc-shifts-tx-costs-to-new-large-loads/",
+      "summary": "Texas regulators have agreed to require new large load customers to pay transmission charges on at least 85% of their new or incremental contracted peak demand for at least 15 years.\nThe post Texas PUC Shifts Tx Costs to New Large Loads appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T00:57:53+00:00"
+    },
+    {
+      "id": "3a6459f342379d96",
+      "title": "FERC Sets Hearings for Entergy\u2019s JTIQ Cost Allocation Dispute",
+      "link": "https://www.rtoinsider.com/153932-ferc-sets-hearings-entergy-jtiq-cost-allocation-dispute/",
+      "summary": "FERC set a dispute between over cost allocations to a power plant being developed by Entergy from MISO and SPP's initial JTIQ portfolio of transmission projects that are far away from the East Texas gas plant.\nThe post FERC Sets Hearings for Entergy\u2019s JTIQ Cost Allocation Dispute appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T00:25:08+00:00"
+    },
+    {
+      "id": "9a98cda605a111d4",
+      "title": "PJM Capacity Shortfall Doubles in 2029/30 BRA",
+      "link": "https://www.rtoinsider.com/153952-pjm-capacity-shortfall-doubles-in-2029-30-bra/",
+      "summary": "PJM\u2019s capacity market cleared with a 16,313-MW shortfall for the 2029/30 delivery year, approximately doubling the gap seen in the past two auctions.\nThe post PJM Capacity Shortfall Doubles in 2029/30 BRA appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T22:43:09+00:00"
+    },
+    {
+      "id": "232c974da481d69b",
+      "title": "The Risks of Waiting to Modernize Physical Security in the Power Sector",
+      "link": "https://www.powermag.com/the-risks-of-waiting-to-modernize-physical-security-in-the-power-sector/",
+      "summary": "An access control reader installed at a substation 15 years ago may still function without issue. Employees and contractors can enter the facility using their credentials, and the system appears to be doing its job. However, the technology behind that reader may rely on outdated authentication methods that leave credentials vulnerable to cloning or unauthorized [\u2026]\nThe post The Risks of Waiting to",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T19:13:12+00:00"
     },
     {
       "id": "b6b5a07995bbc336",
@@ -271,6 +321,36 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-22T09:01:00+00:00"
+    },
+    {
+      "id": "7da07a11863a6794",
+      "title": "State Briefs",
+      "link": "https://www.rtoinsider.com/27982-state-briefs/",
+      "summary": "News briefs from the states within the footprint of RTOs.\nThe post State Briefs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T09:00:00+00:00"
+    },
+    {
+      "id": "bf2d64a6386cebe6",
+      "title": "Company Briefs",
+      "link": "https://www.rtoinsider.com/27979-company-briefs/",
+      "summary": "News briefs on companies and firms doing business with RTOs.\nThe post Company Briefs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T09:00:00+00:00"
+    },
+    {
+      "id": "f4d1ed8d3c2b0df7",
+      "title": "Federal Briefs",
+      "link": "https://www.rtoinsider.com/27981-federal-briefs/",
+      "summary": "News briefs on FERC and the federal agencies that impact RTOs.\nThe post Federal Briefs appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-22T09:00:00+00:00"
     },
     {
       "id": "0fe50b977e65f9ca",
@@ -2493,26 +2573,6 @@
       "published": "2026-12-15T12:00:11+00:00"
     },
     {
-      "id": "7da07a11863a6794",
-      "title": "State Briefs",
-      "link": "https://www.rtoinsider.com/27982-state-briefs/",
-      "summary": "News briefs from the states within the footprint of RTOs.\nThe post State Briefs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
-      "id": "bf2d64a6386cebe6",
-      "title": "Company Briefs",
-      "link": "https://www.rtoinsider.com/27979-company-briefs/",
-      "summary": "News briefs on companies and firms doing business with RTOs.\nThe post Company Briefs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-15T09:00:00+00:00"
-    },
-    {
       "id": "cba53d8cb99b506f",
       "title": "Nation\u2019s only commercial uranium enricher bets big on nuclear comeback",
       "link": "https://www.canarymedia.com/articles/nuclear/only-us-uranium-enrichment-eyes-expansion",
@@ -4531,16 +4591,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-08T09:15:00+00:00"
-    },
-    {
-      "id": "f4d1ed8d3c2b0df7",
-      "title": "Federal Briefs",
-      "link": "https://www.rtoinsider.com/27981-federal-briefs/",
-      "summary": "News briefs on FERC and the federal agencies that impact RTOs.\nThe post Federal Briefs appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T09:00:00+00:00"
     },
     {
       "id": "577234e7a442b52a",
@@ -6571,136 +6621,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-02T01:57:10+00:00"
-    },
-    {
-      "id": "2a6d76d1c2114904",
-      "title": "BAAJA Easily Clears House; Trump Poised to Sign",
-      "link": "https://www.rtoinsider.com/152510-baaja-easily-clears-house-vote-president-poised-to-sign/",
-      "summary": "The U.S. House of Representatives passed the Bipartisan American Affordability and Jobs Act, clearing the way for the bill to be signed into law by President Donald Trump.\nThe post BAAJA Easily Clears House; Trump Poised to Sign appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T01:47:10+00:00"
-    },
-    {
-      "id": "654c853529f43d01",
-      "title": "SPP CARE Team Delivers Consensus on Cost Allocation",
-      "link": "https://www.rtoinsider.com/152028-spp-care-team-delivers-consensus-cost-allocation/",
-      "summary": "SPP\u2019s Cost Control and Allocation Review and Evaluation Team has delivered a final report that CEO Lanny Nickell said takes on some of the industry's hardest questions and addresses every item under its scope.\nThe post SPP CARE Team Delivers Consensus on Cost Allocation appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T01:38:05+00:00"
-    },
-    {
-      "id": "4f7407c177492f2c",
-      "title": "IESO\u2019s Proposed Ramp Rule Would Cover Existing Batteries",
-      "link": "https://www.rtoinsider.com/152316-ieso-battery-ramp-rule-raises-compliance-questions/",
-      "summary": "IESO has proposed a battery ramp rule amendment that would cover operating facilities even if the amendment takes effect before eligible sites can combine their separately dispatched resources, the grid operator said.\nThe post IESO\u2019s Proposed Ramp Rule Would Cover Existing Batteries appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T01:15:31+00:00"
-    },
-    {
-      "id": "933e45f514438aeb",
-      "title": "Texas RE Warns Against Complacency in Winter Months",
-      "link": "https://www.rtoinsider.com/152430-talk-with-texas-re-warns-against-complacency-winter/",
-      "summary": "Texas RE staff discussed the findings of NERC's Winter Reliability Assessment and their relevance for the state.\nThe post Texas RE Warns Against Complacency in Winter Months appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T00:50:10+00:00"
-    },
-    {
-      "id": "29a4325c31f2a738",
-      "title": "N.Y. Quantifies, Defends Cost of Implementing Landmark Climate Law",
-      "link": "https://www.rtoinsider.com/152439-ny-quantifies-defends-cost-implementing-climate-law/",
-      "summary": "In its latest report on New York\u2019s landmark climate law, the state Department of Public Service says the law is boosting the state\u2019s already high electricity costs but has a much smaller impact than property taxes.\nThe post N.Y. Quantifies, Defends Cost of Implementing Landmark Climate Law appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T23:51:55+00:00"
-    },
-    {
-      "id": "052c05b12989868e",
-      "title": "CISA Warns AI Agents Fueling New Cyberattacks",
-      "link": "https://www.rtoinsider.com/152491-cisa-warns-ai-agents-fueling-new-attacks/",
-      "summary": "Several of the agentic applications cited by CISA were originally proposed for security testing, but security agencies say they have been repurposed for malicious campaigns.\nThe post CISA Warns AI Agents Fueling New Cyberattacks appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T23:31:21+00:00"
-    },
-    {
-      "id": "3a3111eb5aa487f7",
-      "title": "Major energy permitting reform bill clears Congress",
-      "link": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
-      "summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of Congress following the historic midterm elections last month.\u00a0\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T23:20:00+00:00"
-    },
-    {
-      "id": "ca74dc314b92a2b3",
-      "title": "SpaceX Seeks Texas Air Permit for Fuel Cells to Power Planned Starbase Supercomputing Center",
-      "link": "https://www.powermag.com/spacex-seeks-texas-air-permit-for-fuel-cells-to-power-planned-starbase-supercomputing-center/",
-      "summary": "Rocket designer and satellite launch firm SpaceX is seeking Texas regulatory approval to possibly install more than 4 GW of Bloom Energy fuel-cell capacity to power its planned $24 billion Starbase artificial intelligence (AI)-enabled supercomputing data center facility along the Gulf of Mexico coastline. Bloomberg and numerous other news reports are citing air permit filings [\u2026]\nThe post SpaceX S",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T21:08:40+00:00"
-    },
-    {
-      "id": "75e9cc5d2d4b0fd8",
-      "title": "AWS launches seventh generation Nitro card",
-      "link": "https://www.datacenterdynamics.com/en/news/aws-launches-seventh-generation-nitro-card/",
-      "summary": "Along with new Graviton5 powered instances",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-01T19:54:48+00:00"
-    },
-    {
-      "id": "514414611e7d5bab",
-      "title": "Beyond the Alert: Why Asset Performance Management Alone Isn\u2019t Enough for Comprehensive O&M",
-      "link": "https://www.powermag.com/beyond-the-alert-why-asset-performance-management-alone-isnt-enough-for-comprehensive-om/",
-      "summary": "Clean energy, especially solar and storage, has become some of the most cost-competitive sources of new generation. And while that achievement brings opportunity, it also means added pressure. As the leveled cost of energy (LCOE) of solar and storage falls, the margins of projects get tighter, including operating margins. At the same time, the growing [\u2026]\nThe post Beyond the Alert: Why Asset Perfo",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T19:46:30+00:00"
-    },
-    {
-      "id": "c9485716896aa5f2",
-      "title": "AWS launches new inference chip and agentic reasoning model",
-      "link": "https://www.datacenterdynamics.com/en/news/aws-launches-new-inference-chip-and-agentic-reasoning-model/",
-      "summary": "Trainium3SR includes SRAM-based chip to work with Trainium3",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-01T19:32:57+00:00"
-    },
-    {
-      "id": "0122016d679089b5",
-      "title": "Renewable Properties Signs PPAs For PG&E Solar Projects in California",
-      "link": "https://www.powermag.com/renewable-properties-signs-ppas-for-pge-solar-projects-in-california/",
-      "summary": "A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific Gas and Electric Co. (PG&E), California\u2019s largest investor-owned utility. Renewable Properties, whi",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-01T19:21:45+00:00"
-    },
-    {
-      "id": "050be070990200a9",
-      "title": "AWS launches Nvidia Vera Rubin UltraServers and instances powered by Rubin GPUs",
-      "link": "https://www.datacenterdynamics.com/en/news/aws-launches-nvidia-vera-rubin-ultraservers-and-instances-powered-by-rubin-gpus/",
-      "summary": "Adds color to upcoming Trainium4",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-01T18:56:08+00:00"
     }
   ]
 }
