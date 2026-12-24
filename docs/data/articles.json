@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T18:40:25.091815+00:00",
-  "count": 645,
+  "generated_at": "2026-12-24T02:12:55.179330+00:00",
+  "count": 633,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-23T18:40:21.560409+00:00"
+      "published": "2026-12-24T02:12:53.550022+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-23T18:40:21.560396+00:00"
+      "published": "2026-12-24T02:12:53.550012+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-23T18:40:21.560378+00:00"
+      "published": "2026-12-24T02:12:53.550001+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-23T18:40:21.560340+00:00"
+      "published": "2026-12-24T02:12:53.549974+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-23T18:40:19.612380+00:00"
+      "published": "2026-12-24T02:12:52.878512+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,77 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-23T18:40:18.722431+00:00"
+      "published": "2026-12-24T02:12:52.081656+00:00"
+    },
+    {
+      "id": "b41f352b929ec28f",
+      "title": "BPA Expects Tough \u2018Tradeoffs\u2019 Around Day-ahead Market Seams",
+      "link": "https://www.rtoinsider.com/153995-bpa-expects-tough-tradeoffs-around-day-ahead-market-seams/",
+      "summary": "In a near-complete reversal of its previous position on the implications of market seams in the West, BPA outlined the challenges seams could pose for the agency as CAISO and SPP move forward on day-ahead markets, while questioning the progress they can make on the issue before Markets+ goes live in October 2027.\nThe post BPA Expects Tough \u2018Tradeoffs\u2019 Around Day-ahead Market Seams appeared first o",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-24T01:37:37+00:00"
+    },
+    {
+      "id": "f768894226975f25",
+      "title": "Colo. Regulators, Ariz. Board Members Pressed on Markets+ Choice",
+      "link": "https://www.rtoinsider.com/153989-colorado-regulators-pressured-utilities-markets-choice/",
+      "summary": "Bonneville Power Administration\u2019s potential pivot from SPP\u2019s Markets+ as its choice of day-ahead market continues to have ripple effects, as regulators in Colorado and utility board members in Arizona are urged to closely consider the ramifications\nThe post Colo. Regulators, Ariz. Board Members Pressed on Markets+ Choice appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-24T01:24:28+00:00"
+    },
+    {
+      "id": "32810225486c2f89",
+      "title": "AESO Limits Data Centers\u2019 Use of Existing Gas Plants to 6 Years",
+      "link": "https://www.rtoinsider.com/153964-aeso-limits-data-centers-use-existing-gas-plants-to-6-years/",
+      "summary": "AESO is imposing a six-year deadline on Alberta data centers that secure grid access through existing natural gas-fired power plants, according to documents it posted Dec. 21.\nThe post AESO Limits Data Centers\u2019 Use of Existing Gas Plants to 6 Years appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-24T00:45:37+00:00"
+    },
+    {
+      "id": "89766fd23293c455",
+      "title": "Maine PUC Approves PPAs for 600 MW from Northern Maine Wind Project",
+      "link": "https://www.rtoinsider.com/153987-maine-puc-approves-ppas-600mw-wind-project/",
+      "summary": "The Maine Public Utilities Commission has approved a pair of 20-year power purchase agreements for a large land-based wind project in Northern Maine.\nThe post Maine PUC Approves PPAs for 600 MW from Northern Maine Wind Project appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-24T00:20:03+00:00"
+    },
+    {
+      "id": "c95a28497c58c0f6",
+      "title": "Why 2027 Must be the Year of AI-Clean Energy Convergence",
+      "link": "https://www.rtoinsider.com/153991-why-2027-must-be-the-year-of-ai-clean-energy-convergence/",
+      "summary": "Artificial intelligence and clean energy are converging, writes columnist K Kaufmann. They have interdependent supply chains, are built on a small group of similar components \u2014 chips, sensors, batteries, power electronics and electric motors \u2014 and face obstacles and roadblocks that will be overcome only by working together.\nThe post Why 2027 Must be the Year of AI-Clean Energy Convergence appeared",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T23:49:45+00:00"
+    },
+    {
+      "id": "171806c750ec52c4",
+      "title": "MISO Asks FERC to Toss Invenergy Complaint Seeking HVDC Accreditation",
+      "link": "https://www.rtoinsider.com/153985-miso-ferc-invenergy-complaint-force-hvdc-accreditation-should-be-tossed/",
+      "summary": "MISO filed a motion with FERC to dismiss Invenergy\u2019s complaint arguing that the grid operator should accredit HVDC lines for their capacity value.\nThe post MISO Asks FERC to Toss Invenergy Complaint Seeking HVDC Accreditation appeared first on RTO Insider.",
+      "source": "RTO Insider",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T21:18:21+00:00"
+    },
+    {
+      "id": "7f3827dbd28d8856",
+      "title": "My year-end gratitude list for California\u2019s clean energy wins",
+      "link": "https://www.canarymedia.com/articles/clean-energy/california-clean-energy-wins",
+      "summary": "This is\u00a0  California Wire  , a weekly newsletter from Jeff St. John on the state\u2019s clean energy transition.\u00a0  Subscribe to get it weekly via Substack. \u00a0 Welcome to the last California Wire for 2026! I\u2019m sure you\u2019re looking forward to spending time with family and friends \u2014 and away from the manic-depressive news\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T18:00:00+00:00"
     },
     {
       "id": "a9717aaa20e65dd4",
@@ -6261,196 +6331,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-03T06:00:41+00:00"
-    },
-    {
-      "id": "2171af38847cb118",
-      "title": "CMP to Pay $800K After Repeated NERC Violations",
-      "link": "https://www.rtoinsider.com/152573-cmp-pay-800k-after-repeated-nerc-violations/",
-      "summary": "NPCC cited multiple previous violations of the same standard as a reason for aggravating CMP's penalty.\nThe post CMP to Pay $800K After Repeated NERC Violations appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-03T02:03:20+00:00"
-    },
-    {
-      "id": "b39c0424a46567fd",
-      "title": "Report Highlights Lessons from Missteps in Vogtle Expansion",
-      "link": "https://www.rtoinsider.com/152588-plant-vogtle-construction-delays-examined-report/",
-      "summary": "Another analysis has been added to the body of work examining the factors that bedeviled the first new commercial nuclear reactors completed in 30 years in the U.S.\nThe post Report Highlights Lessons from Missteps in Vogtle Expansion appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-03T02:01:53+00:00"
-    },
-    {
-      "id": "3286cbf13dada0ec",
-      "title": "IESO Raises 2050 Peak Demand Forecast in Preliminary Outlook",
-      "link": "https://www.rtoinsider.com/152319-ieso-raisses-2050-peak-demand-forecast-prelim-outlook/",
-      "summary": "IESO raised its forecast for Ontario\u2019s 2050 peak electricity demand by approximately 3,800 MW in the preliminary reference case for its 2027 Annual Planning Outlook.\nThe post IESO Raises 2050 Peak Demand Forecast in Preliminary Outlook appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-03T01:21:18+00:00"
-    },
-    {
-      "id": "e1378517b636b910",
-      "title": "BPA, WAPA Workers to Get BAAJA Pay Bump",
-      "link": "https://www.rtoinsider.com/152583-bpa-wapa-get-bump-from-baaja/",
-      "summary": "Bonneville Power Administration employees may soon be getting raises to more closely match the pay of their electric industry counterparts under a provision tucked into the Bipartisan American Affordability and Jobs Act.\nThe post BPA, WAPA Workers to Get BAAJA Pay Bump appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-03T01:13:30+00:00"
-    },
-    {
-      "id": "d9b3f5e9ed11a8cd",
-      "title": "New England Generators Debate Fuel Constraints at Energy Summit",
-      "link": "https://www.rtoinsider.com/152591-new-england-generators-debate-fuel-constraints-energy-summit/",
-      "summary": "While ISO-NE has expressed confidence about its ability to meet demand in the coming winter, generators painted a more dire picture of grid reliability at the annual New England Energy Summit.\nThe post New England Generators Debate Fuel Constraints at Energy Summit appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-03T00:53:56+00:00"
-    },
-    {
-      "id": "1ee09b79c4687d71",
-      "title": "PUCO Eyes Creation of State Curtailment Rules",
-      "link": "https://www.rtoinsider.com/152603-puco-eyes-creation-state-curtailment-rules/",
-      "summary": "Following FERC's partial rejection of PJM's IRAS proposal in October, PUCO agreed to explore whether Ohio needs its own data center curtailment policy.\nThe post PUCO Eyes Creation of State Curtailment Rules appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-03T00:30:34+00:00"
-    },
-    {
-      "id": "0ab915ac0832c0cb",
-      "title": "Groups, Regulators Urge FERC to Revive Dynamic Line Rating Rulemaking",
-      "link": "https://www.rtoinsider.com/152594-consumer-groups-ask-ferc-act-on-gets/",
-      "summary": "Consumer groups and some state regulators asked FERC to move forward on a proposal requiring jurisdictional utilities to use dynamic line ratings.\nThe post Groups, Regulators Urge FERC to Revive Dynamic Line Rating Rulemaking appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T23:35:14+00:00"
-    },
-    {
-      "id": "3401a739fbb2583c",
-      "title": "MISO Board Exploring Specifics of Hybrid IMM Design; Stakeholders Displeased",
-      "link": "https://www.rtoinsider.com/152589-miso-board-exploring-specifics-hybrid-imm-design-stakeholders-displeased/",
-      "summary": "MISO board members ordered a more serious look into the possibility of internal and external market monitors functioning in tandem, while several stakeholders said a hybrid model would be a blow to the IMM\u2019s independence.\nThe post MISO Board Exploring Specifics of Hybrid IMM Design; Stakeholders Displeased appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T23:33:28+00:00"
-    },
-    {
-      "id": "464ffd86485e00d7",
-      "title": "Stakeholders Rank Battery Maintenance as CAISO\u2019s Top Infrastructure Priority",
-      "link": "https://www.rtoinsider.com/152518-stakeholders-select-battery-maintenance-caiso-top-infrastructure-priority/",
-      "summary": "Stakeholders want CAISO to speed up battery storage maintenance processes to ensure the resource can meet the grid\u2019s reliability needs.\nThe post Stakeholders Rank Battery Maintenance as CAISO\u2019s Top Infrastructure Priority appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T22:22:27+00:00"
-    },
-    {
-      "id": "d77ca08af66dbc9c",
-      "title": "In rare reversal, Idaho county overturns ban on clean energy",
-      "link": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
-      "summary": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it. The Tuesday vote came after a\u00a0 fierce debate over the county\u2019s future that has\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T22:00:00+00:00"
-    },
-    {
-      "id": "f472ded73bbae606",
-      "title": "Pivotel sells Australian satellite teleport to EQT-backed SatPort",
-      "link": "https://www.datacenterdynamics.com/en/news/pivotel-sells-australian-satellite-teleport-to-eqt-backed-satport/",
-      "summary": "Ground station company continues acquisition moves",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-02T21:00:46+00:00"
-    },
-    {
-      "id": "3a65192872a752f6",
-      "title": "Transmission lines are the big winner of new permitting reform bill",
-      "link": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
-      "summary": "The\u00a0 massive energy permitting reform bill passed by Congress on Tuesday has\u00a0 driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a\u00a0 lack of high-voltage power lines is the chief barrier to unleashing solar, wind, and energy storage. And the\u00a0 Bipartisan\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T21:00:00+00:00"
-    },
-    {
-      "id": "54dc68b24a2133a1",
-      "title": "Congress Approves Bipartisan Energy Permitting Bill, Sends Measure to Trump",
-      "link": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
-      "summary": "Congress has approved a bipartisan overhaul of federal energy and infrastructure permitting that would establish new deadlines for federal project authorizations, restrict judicial challenges and the revocation of issued permits, expand federal authority over interstate electric transmission siting, and direct federal regulators to prevent incremental grid costs attributable to data centers from s",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T20:14:06+00:00"
-    },
-    {
-      "id": "4c1bdf75d6d710e5",
-      "title": "Historic Bipartisan Energy Permitting Overhaul Signed Into Law",
-      "link": "https://www.powermag.com/congress-approves-bipartisan-energy-permitting-bill-sends-measure-to-trump/",
-      "summary": "The much-watched bipartisan overhaul of federal energy and infrastructure permitting became law on Dec. 3, marking the culmination of years of congressional negotiations over federal environmental reviews, project permitting and litigation, and the expansion of the nation\u2019s electricity infrastructure. The law establishes new deadlines for federal project authorizations, restricts judicial challeng",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T20:14:06+00:00"
-    },
-    {
-      "id": "e38b93b6e1a23aac",
-      "title": "Ocean Atomics Attracts $75M in Capital and Links Up With US Navy to Advance Maritime Nuclear",
-      "link": "https://www.powermag.com/ocean-atomics-attracts-75m-in-capital-and-links-up-with-us-navy-to-advance-maritime-nuclear/",
-      "summary": "A nuclear energy startup that plans to develop a reactor for maritime vessels is emerging from its initial stealth phase by announcing $75 million in seed funding and a research collaboration with the U.S. Navy. Ocean Atomics will work with Naval Reactors and the Naval Facilities Engineering and Expeditionary Warfare Center to focus on floating [\u2026]\nThe post Ocean Atomics Attracts $75M in Capital a",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T19:55:51+00:00"
-    },
-    {
-      "id": "6be0de34f1bc5bc5",
-      "title": "NERC, PJM Advance Computational Load Reliability Requirements as Large-Load Transfers Raise Stability Concerns",
-      "link": "https://www.powermag.com/nerc-pjm-advance-computational-load-reliability-requirements-as-large-load-transfers-raise-stability-concerns/",
-      "summary": "The North American Electric Reliability Corporation (NERC) and PJM Interconnection in November submitted separate proposals to the Federal Energy Regulatory Commission (FERC) that would establish new reliability obligations for large computational loads, including requirements governing how data centers and other power electronics\u2013intensive facilities respond to electrical disturbances. The filing",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T19:25:29+00:00"
-    },
-    {
-      "id": "f40cac7c4b67be37",
-      "title": "Groups Form U.S. Renewable Energy Giant in $375-Million Deal",
-      "link": "https://www.powermag.com/groups-form-u-s-renewable-energy-giant-in-375-million-deal/",
-      "summary": "Two New York-headquartered energy companies are combining to form a group that will own and operate more than 6 GW of power generation projects across 33 states. MN8 Energy Holdings LLC, which calls itself a power platform that develops, owns, and operates \u201cmodern energy solutions for enterprise customers,\u201d on December 1 said it has completed [\u2026]\nThe post Groups Form U.S. Renewable Energy Giant in",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T19:23:31+00:00"
-    },
-    {
-      "id": "7dcf8dc2a01e5942",
-      "title": "BAAJA Provision Allows FERC to Order PJM Board Restructuring",
-      "link": "https://www.rtoinsider.com/152577-baaja-provision-allows-ferc-to-order-pjm-board-restructuring/",
-      "summary": "Perhaps the most important provision in the just-passed BAAJA is Section 2116, which gives FERC new sweeping authority over RTO governance.\nThe post BAAJA Provision Allows FERC to Order PJM Board Restructuring appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-02T19:21:03+00:00"
-    },
-    {
-      "id": "b01dd119decd7e4a",
-      "title": "Vodafone secures \u20ac433m loan for African expansion plans",
-      "link": "https://www.datacenterdynamics.com/en/news/vodafone-secures-433m-loan-for-african-expansion-plans/",
-      "summary": "EU and EIB-backed facility will support upgrades across five countries",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-02T19:00:36+00:00"
     }
   ]
 }
