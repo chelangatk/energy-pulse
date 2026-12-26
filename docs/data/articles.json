@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T18:20:43.949896+00:00",
-  "count": 568,
+  "generated_at": "2026-12-26T02:00:32.682325+00:00",
+  "count": 561,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-25T18:20:41.300812+00:00"
+      "published": "2026-12-26T02:00:29.571416+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-25T18:20:41.300803+00:00"
+      "published": "2026-12-26T02:00:29.571404+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-25T18:20:41.300792+00:00"
+      "published": "2026-12-26T02:00:29.571388+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-25T18:20:41.300771+00:00"
+      "published": "2026-12-26T02:00:29.571354+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-25T18:20:39.747769+00:00"
+      "published": "2026-12-26T02:00:27.320365+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-25T18:20:26.426571+00:00"
+      "published": "2026-12-26T02:00:26.133259+00:00"
     },
     {
       "id": "5930c557806ef16d",
@@ -5611,76 +5611,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-05T06:00:38+00:00"
-    },
-    {
-      "id": "58109eef478e3990",
-      "title": "Drax in discussions with hyperscalers for planned data center at 2.6GW Selby biomass power station in North Yorkshire - report",
-      "link": "https://www.datacenterdynamics.com/en/news/drax-in-discussions-with-hyperscalers-for-planned-data-center-at-26gw-selby-biomass-power-station-in-north-yorkshire-report/",
-      "summary": "Data center expected to be operational in 2028",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-04T19:39:36+00:00"
-    },
-    {
-      "id": "5777d3edf65a4833",
-      "title": "ACS/BlackRock data center firm Coravel files to develop two more buildings at campus in Fort Worth, Texas",
-      "link": "https://www.datacenterdynamics.com/en/news/acsblackrock-data-center-firm-coravel-files-to-develop-two-more-buildings-at-campus-in-fort-worth-texas/",
-      "summary": "Company planning five-building campus, leased to unnamed hyperscaler",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-04T19:37:25+00:00"
-    },
-    {
-      "id": "aa585ca1950907f6",
-      "title": "Fluidstack files for two data center buildings in Cameron County, Texas",
-      "link": "https://www.datacenterdynamics.com/en/news/fluidstack-files-for-two-data-center-buildings-in-cameron-county-texas/",
-      "summary": "Project located in Harlingen",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-04T19:34:42+00:00"
-    },
-    {
-      "id": "569bc84569d40f23",
-      "title": "Brazil's BNDES approves R$19.3m loan for Zamix to expand its mobile and fiber networks in Rio de Janeiro",
-      "link": "https://www.datacenterdynamics.com/en/news/bndes-approves-r193-million-from-fust-for-zamix-to-expand-mobile-and-fiber-networks-in-rio-de-janeiro/",
-      "summary": "Funds will be used to finance rural towers, 52 4G and 5G cell towers, and fiber-optic networks in six municipalities in Rio de Janeiro state",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-04T19:33:48+00:00"
-    },
-    {
-      "id": "56465d8b2e7a4a02",
-      "title": "Microsoft and Adani Group partner on data center in Dholera, India",
-      "link": "https://www.datacenterdynamics.com/en/news/microsoft-and-adani-group-partner-on-data-center-in-dholera-india/",
-      "summary": "Details not yet shared",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-04T19:27:41+00:00"
-    },
-    {
-      "id": "913d7d385dbbb2bf",
-      "title": "Former CU Boulder professor Kyri Baker moves to Google DeepMind to work on grid operations and planning",
-      "link": "https://www.datacenterdynamics.com/en/news/former-cu-boulder-professor-kyri-baker-moves-to-google-deepmind-to-work-on-grid-operations-and-planning/",
-      "summary": "Joins the company full-time",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-04T19:12:07+00:00"
-    },
-    {
-      "id": "2fc4c926ed385a8d",
-      "title": "PJM Completes Shift to Modern Regulation Market with Bidirectional Signals",
-      "link": "https://www.rtoinsider.com/152722-pjm-completes-shift-to-modern-regulation-market-with-bidirectional-signals/",
-      "summary": "PJM has launched the second and final phase of its regulation market redesign, intended to offer flexibility and reliability in operating the grid.\nThe post PJM Completes Shift to Modern Regulation Market with Bidirectional Signals appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-04T18:29:55+00:00"
     }
   ]
 }
