@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T02:00:32.682325+00:00",
-  "count": 561,
+  "generated_at": "2026-12-26T17:20:18.725182+00:00",
+  "count": 556,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-26T02:00:29.571416+00:00"
+      "published": "2026-12-26T17:20:15.582820+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-26T02:00:29.571404+00:00"
+      "published": "2026-12-26T17:20:15.582809+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-26T02:00:29.571388+00:00"
+      "published": "2026-12-26T17:20:15.582796+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-26T02:00:29.571354+00:00"
+      "published": "2026-12-26T17:20:15.582770+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-26T02:00:27.320365+00:00"
+      "published": "2026-12-26T17:20:13.595979+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-26T02:00:26.133259+00:00"
+      "published": "2026-12-26T17:20:12.773400+00:00"
     },
     {
       "id": "5930c557806ef16d",
@@ -5561,56 +5561,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-06T11:00:36+00:00"
-    },
-    {
-      "id": "2a7fa89d1d111578",
-      "title": "Cellnex deploys Two TETRA Networks to strengthen emergency communications in Andalusia, Spain",
-      "link": "https://www.datacenterdynamics.com/en/news/cellnex-deploys-two-tetra-networks-to-strengthen-emergency-communications-in-andalusia-spain/",
-      "summary": "The contracts cover the modernization of the infrastructure of the M\u00e1laga Provincial Fire Department and the Mairena del Aljarafe Local Police Department in Seville",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-05T16:00:34+00:00"
-    },
-    {
-      "id": "3a6dd9f838950953",
-      "title": "Sponsored: Thermal triage: Not every watt needs intensive care",
-      "link": "https://www.datacenterdynamics.com/en/opinions/thermal-triage-not-every-watt-needs-intensive-care/",
-      "summary": "AI data centers produce varied heat grades. Using one facility water loop and setpoint wastes compressor energy and power, like admitting every ER patient to the ICU wastes critical care",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-05T16:00:00+00:00"
-    },
-    {
-      "id": "6807d8046177cd7c",
-      "title": "Nocera partners with GetWorks & Archi Home to deploy containerized data centers in Japan",
-      "link": "https://www.datacenterdynamics.com/en/news/nocera-partners-with-getworks-archi-home-to-deploy-containerized-data-centers-in-japan/",
-      "summary": "Companies targeting paper mill in Ehime, following similar GetWorks deal in Kushiro",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-05T15:00:49+00:00"
-    },
-    {
-      "id": "e18ee6268c5ba2ac",
-      "title": "Sponsored: The progression of power",
-      "link": "https://www.datacenterdynamics.com/en/marketwatch/the-progression-of-power/",
-      "summary": "How AI and high-density workloads are catalyzing an evolution in data center power distribution",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-05T08:00:00+00:00"
-    },
-    {
-      "id": "fd07bb4e3e0ad1b1",
-      "title": "AI workload platform Baseten secures $3bn in Series G funding round, following recent $1.5bn raise",
-      "link": "https://www.datacenterdynamics.com/en/news/ai-workload-platform-baseten-secures-3bn-in-series-g-funding-round-following-recent-15bn-raise/",
-      "summary": "Funding will be used to expand inference platform and compute footprint",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-05T06:00:38+00:00"
     }
   ]
 }
