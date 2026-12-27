@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T01:10:00.162335+00:00",
-  "count": 556,
+  "generated_at": "2026-12-27T17:47:43.983842+00:00",
+  "count": 554,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T01:09:56.912666+00:00"
+      "published": "2026-12-27T17:47:41.380551+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T01:09:56.912652+00:00"
+      "published": "2026-12-27T17:47:41.380536+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T01:09:56.912635+00:00"
+      "published": "2026-12-27T17:47:41.380519+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T01:09:56.912607+00:00"
+      "published": "2026-12-27T17:47:41.380491+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-27T01:09:54.907140+00:00"
+      "published": "2026-12-27T17:47:40.015219+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-27T01:09:54.090077+00:00"
+      "published": "2026-12-27T17:47:39.246925+00:00"
     },
     {
       "id": "5930c557806ef16d",
@@ -5541,26 +5541,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-06T18:52:08+00:00"
-    },
-    {
-      "id": "7653c367b3a0e97d",
-      "title": "BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx",
-      "link": "https://www.rtoinsider.com/152703-baaja-fixed-permitting-clock-not-rto-entry-barrier-to-hvdc-tx/",
-      "summary": "BAAJA did not fix the underlying regulatory problems that prevent long-distance, controllable transmission from getting built in the United States, say opinion writers Jeff D. Makholm and Laura T.W. Olive.\nThe post BAAJA Fixed the Permitting Clock, Not the RTO Entry Barrier to HVDC Tx appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-06T16:16:42+00:00"
-    },
-    {
-      "id": "f5543fc90ce779e8",
-      "title": "Why every CFO in the data center industry is suddenly worried about energy",
-      "link": "https://www.datacenterdynamics.com/en/opinions/why-every-cfo-in-the-data-center-industry-is-suddenly-worried-about-energy/",
-      "summary": "An immense energy challenge",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-06T11:00:36+00:00"
     }
   ]
 }
