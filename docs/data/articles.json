@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:47:43.983842+00:00",
+  "generated_at": "2026-12-28T01:56:03.040821+00:00",
   "count": 554,
   "articles": [
     {
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T17:47:41.380551+00:00"
+      "published": "2026-12-28T01:55:57.209953+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T17:47:41.380536+00:00"
+      "published": "2026-12-28T01:55:57.209940+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T17:47:41.380519+00:00"
+      "published": "2026-12-28T01:55:57.209925+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-27T17:47:41.380491+00:00"
+      "published": "2026-12-28T01:55:57.209893+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-27T17:47:40.015219+00:00"
+      "published": "2026-12-28T01:55:55.195895+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,17 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-27T17:47:39.246925+00:00"
+      "published": "2026-12-28T01:55:53.796709+00:00"
+    },
+    {
+      "id": "42612992a29dba6b",
+      "title": "Navigating Speed-to-Power in 2027: Cross Currents Challenge Grids, Utilities and Large Load Customers",
+      "link": "https://www.powermag.com/navigating-speed-to-power-in-2027-cross-currents-challenge-grids-utilities-and-large-load-customers/",
+      "summary": "If keeping up with the speed-to-power dynamic left us all a little breathless here in 2026, take a deep one and get ready: 2027 might prove even faster. A sort of multi-sector economic and power generation collision course is underway. Historically rising electricity demand from artificial intelligence, cloud computing and industrial electrification are running smack [\u2026]\nThe post Navigating Speed-",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-27T22:32:08+00:00"
     },
     {
       "id": "5930c557806ef16d",
@@ -475,6 +485,16 @@
     {
       "id": "3fb687638060aec2",
       "title": "What to read, watch, and play this holiday if you\u2019re into clean energy",
+      "link": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
+      "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break \u2014 and a bit more free time than usual. If you\u2019re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonization-related to sink your teeth into. Well, look no further: Our editors and\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-23T08:30:00+00:00"
+    },
+    {
+      "id": "5a79dd622348dbf6",
+      "title": "What to read, watch, and play this holiday season if you\u2019re into clean energy",
       "link": "https://www.canarymedia.com/articles/culture/clean-energy-books-movies-games-recommendations",
       "summary": "2026 is finally coming to a close. For lots of us, that means a holiday break \u2014 and a bit more free time than usual. If you\u2019re anything like the Canary Media team (aka a clean energy nerd), you might be in search of something decarbonization-related to sink your teeth into. Well, look no further: Our editors and\u2026",
       "source": "Canary Media",
@@ -5521,26 +5541,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-07T08:30:00+00:00"
-    },
-    {
-      "id": "d186f6b44f4fc5f7",
-      "title": "MISO Long-range Tx Plans Now Total Almost $40B; 6 Projects Delayed",
-      "link": "https://www.rtoinsider.com/152808-miso-long-range-tx-plans-now-40b-6-projects-delayed/",
-      "summary": "MISO\u2019s two long-range transmission portfolios for the Midwest region now are expected to total nearly $40 billion, while the RTO reports that six projects from the first package are delayed by between a year to nearly three years.\nThe post MISO Long-range Tx Plans Now Total Almost $40B; 6 Projects Delayed appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-06T19:20:24+00:00"
-    },
-    {
-      "id": "1d862c6236efbc3d",
-      "title": "MISO Hopeful About Smaller, 125-GW Queue",
-      "link": "https://www.rtoinsider.com/152811-miso-hopeful-about-smaller-125-gw-queue/",
-      "summary": "MISO members commended the RTO for knocking down the size of its generator interconnection queue to a more manageable 125 GW from a 300-GW high.\nThe post MISO Hopeful About Smaller, 125-GW Queue appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-06T18:52:08+00:00"
     }
   ]
 }
