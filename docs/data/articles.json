@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T21:59:07.332970+00:00",
-  "count": 532,
+  "generated_at": "2026-12-29T04:07:03.491250+00:00",
+  "count": 523,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-28T21:59:05.408671+00:00"
+      "published": "2026-12-29T04:07:00.705050+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-28T21:59:05.408664+00:00"
+      "published": "2026-12-29T04:07:00.705038+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-28T21:59:05.408655+00:00"
+      "published": "2026-12-29T04:07:00.705025+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-28T21:59:05.408627+00:00"
+      "published": "2026-12-29T04:07:00.704995+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-28T21:59:04.018123+00:00"
+      "published": "2026-12-29T04:06:59.025440+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-28T21:59:03.249656+00:00"
+      "published": "2026-12-29T04:06:58.143927+00:00"
     },
     {
       "id": "d22c9b10a19cf706",
@@ -5231,96 +5231,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-08T05:01:06+00:00"
-    },
-    {
-      "id": "68a15e8b7ffc7fcf",
-      "title": "ISO-NE Large Load Proposal Receives Mixed Feedback Before FERC",
-      "link": "https://www.rtoinsider.com/152873-iso-ne-large-load-proposal-receives-mixed-feedback-ferc/",
-      "summary": "ISO-NE's proposed large load changes received mixed feedback in comments submitted to FERC, including strong pushback from generators and data center developers.\nThe post ISO-NE Large Load Proposal Receives Mixed Feedback Before FERC appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T01:23:44+00:00"
-    },
-    {
-      "id": "ad17ce029f2e1c6b",
-      "title": "NERC Addresses Data Centers\u2019 ROP Questions",
-      "link": "https://www.rtoinsider.com/152858-nerc-large-load-comment-responses/",
-      "summary": "NERC pushed back on concerns about the scope of proposed changes to its Rules of Procedure raised by data center operators.\nThe post NERC Addresses Data Centers\u2019 ROP Questions appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T01:21:40+00:00"
-    },
-    {
-      "id": "aaee33bece1d734f",
-      "title": "D.C. Circuit Rejects DOE Appeal of Campbell Plant Decision",
-      "link": "https://www.rtoinsider.com/152863-dc-circuit-rejects-doe-appeal-of-campbell-plant-decision/",
-      "summary": "The D.C. Circuit Court of Appeals rejected the U.S. Department of Energy\u2019s request for an en banc rehearing of its order keeping the J.H. Campbell coal plant in Michigan from retiring.\nThe post D.C. Circuit Rejects DOE Appeal of Campbell Plant Decision appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T01:05:55+00:00"
-    },
-    {
-      "id": "b3f8c292198aee7b",
-      "title": "MISO Markets Get Complicated over Fall 2026",
-      "link": "https://www.rtoinsider.com/152871-miso-markets-get-complicated-over-fall-2026/",
-      "summary": "MISO managed its highest-ever September demand peak in fall 2026 while contending with an increasingly complex operating environment that sent prices spiking and overtaxed pricing systems on multiple occasions.\nThe post MISO Markets Get Complicated over Fall 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T00:06:30+00:00"
-    },
-    {
-      "id": "c841eb35fe6ae500",
-      "title": "BPA Raises Rates by $212M in Response to Spill Order",
-      "link": "https://www.rtoinsider.com/152878-bpa-raises-rates-response-to-spill-order/",
-      "summary": "The Bonneville Power Administration will raise wholesale electricity rates by $212 million to cover the financial impact of a court ruling requiring eight Federal Columbia River Power System dams to increase spill to protect salmon runs.\nThe post BPA Raises Rates by $212M in Response to Spill Order appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-07T23:48:19+00:00"
-    },
-    {
-      "id": "e973a312799dbaeb",
-      "title": "BAAJA may Not Reach Existing Data Centers",
-      "link": "https://www.rtoinsider.com/152853-baaja-may-not-reach-existing-data-centers/",
-      "summary": "The new permitting law may not reach data centers already on the grid unless FERC or a state carries the charge past the utility, writes Tommy N. Turner.\nThe post BAAJA may Not Reach Existing Data Centers appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-07T23:36:17+00:00"
-    },
-    {
-      "id": "641dd7919d84a5e9",
-      "title": "ERCOT Ready to Energize Batch Zero Loads",
-      "link": "https://www.rtoinsider.com/152802-ercot-ready-energize-batch-zero-loads/",
-      "summary": "ERCOT has told Texas regulators that it wants to quickly energize nine data centers that will consume nearly 5 GW of peak demand from large loads that have been caught up in the Batch Zero verification audit.\nThe post ERCOT Ready to Energize Batch Zero Loads appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-07T23:15:14+00:00"
-    },
-    {
-      "id": "b65e84ca5a56e021",
-      "title": "Stakeholders Ask NYISO to Delay Vote on DCR Process Changes",
-      "link": "https://www.rtoinsider.com/152689-stakeholders-ask-nyiso-delay-dcr-reform-tariff-vote/",
-      "summary": "NYISO stakeholders across sector lines want more time to review the ISO's proposed changes to the demand curve reset process.\nThe post Stakeholders Ask NYISO to Delay Vote on DCR Process Changes appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-07T22:46:12+00:00"
-    },
-    {
-      "id": "5ca3e30443491ca5",
-      "title": "FERC Approves Incentive Package for PG&E Tx Projects",
-      "link": "https://www.rtoinsider.com/152864-ferc-approves-package-incentives-pge-tx-projects/",
-      "summary": "FERC granted incentives for a series of Pacific Gas and Electric transmission projects, even while the California Public Utilities Commission contended that one of the key incentives does \u201cnot fairly balance investor and ratepayer interests.\u201d\nThe post FERC Approves Incentive Package for PG&E Tx Projects appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-07T22:41:17+00:00"
     }
   ]
 }
