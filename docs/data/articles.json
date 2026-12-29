@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:07:03.491250+00:00",
-  "count": 523,
+  "generated_at": "2026-12-29T19:38:12.849376+00:00",
+  "count": 498,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T04:07:00.705050+00:00"
+      "published": "2026-12-29T19:38:10.376160+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T04:07:00.705038+00:00"
+      "published": "2026-12-29T19:38:10.376150+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T04:07:00.705025+00:00"
+      "published": "2026-12-29T19:38:10.376137+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T04:07:00.704995+00:00"
+      "published": "2026-12-29T19:38:10.376112+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-29T04:06:59.025440+00:00"
+      "published": "2026-12-29T19:38:08.757447+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,67 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-29T04:06:58.143927+00:00"
+      "published": "2026-12-29T19:38:07.792460+00:00"
+    },
+    {
+      "id": "7d288b2e87cb90c4",
+      "title": "Global Battery Leader CATL Wants to Speed Sodium-Ion Adoption in Europe",
+      "link": "https://www.powermag.com/global-battery-leader-catl-wants-to-speed-sodium-ion-adoption-in-europe/",
+      "summary": "Like most of the world, battery storage capacity in Europe is dominated by lithium-ion chemistries, which are energy dense but more vulnerable to thermal runaway fires and lack in cold-weather capabilities. The world\u2019s biggest EV battery and utility-scale energy storage company is looking to break that hold through sodium-ion alternatives. CATL announced on its official [\u2026]\nThe post Global Battery",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-29T17:48:00+00:00"
+    },
+    {
+      "id": "99a988567a64dff3",
+      "title": "Power for Christmas: U.S. Electric Cooperatives Electrify a Guatemalan Mountain Village",
+      "link": "https://www.powermag.com/guatemala-rural-electrification-operation-razorback/",
+      "summary": "In a heartwarming display of Christmas cheer, an international volunteer effort comprising Arkansas electric cooperative lineworkers, a distribution transformer manufacturer, and local residents has extended electricity service to a remote farming community in Guatemala\u2019s mountainous highlands. At an elevation of roughly 5,000 feet in the mountains of Guatemala, volunteer lineworkers from Arkansas",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-29T15:23:22+00:00"
+    },
+    {
+      "id": "09c88620e65f2c9a",
+      "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+      "summary": "U.S. natural gas pipeline exports to Mexico averaged a record 7.6 billion cubic feet per day (Bcf/d) in the third quarter of 2026, marking the fourth consecutive year that summer exports set a record. Rising natural gas consumption in Mexico, particularly in the electric power sector, and declining domestic production have increased Mexico's reliance on U.S. natural gas.",
+      "source": "EIA Today in Energy",
+      "category": "ISO/RTO",
+      "region": "National",
+      "published": "2026-12-29T09:00:00+00:00"
+    },
+    {
+      "id": "518c27fabfbe5a7c",
+      "title": "You can\u2019t blockade the sun",
+      "link": "https://www.canarymedia.com/articles/clean-energy/iran-war-energy-transition-solar-oil-electric-vehicles",
+      "summary": "2026 may go down as the year the world got serious about ditching fossil fuels.\u00a0 Not because an unprecedented El Ni\u00f1o is making the threat of climate change impossible to ignore. Not because the leaders at the latest COP meeting agreed to phase out fossil fuels. (In fact, this year\u2019s talks in Turkey ended in\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-29T08:30:00+00:00"
+    },
+    {
+      "id": "9c450b8361c2f35d",
+      "title": "10 stories Canary Media kicked ass on this year",
+      "link": "https://www.canarymedia.com/articles/clean-energy/top-10-best-stories-2026",
+      "summary": "Each year, Canary Media publishes hundreds of free, never-paywalled articles on the energy transition. Though we are proud of each and every one, there are a handful we\u2019re especially fond of. These are the pieces we invested lots of time and energy into, or that broke important stories open. They are pieces that\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-29T08:30:00+00:00"
+    },
+    {
+      "id": "a24fe98aaeee21a2",
+      "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+      "link": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+      "summary": "Seeks to support the development of dedicated power solutions for Cybastion's planned data center projects",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-29T08:01:00+00:00"
     },
     {
       "id": "d22c9b10a19cf706",
@@ -4921,316 +4981,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-08T22:15:02+00:00"
-    },
-    {
-      "id": "b7e7721a245005d7",
-      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
-      "link": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/",
-      "summary": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase\u2019s CEO sees a durable VPP opportunity.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T17:57:28+00:00"
-    },
-    {
-      "id": "0b85bd05e93caddc",
-      "title": "Report: U.S. Tops 300 GW of Solar Power Capacity; Industry Adds 10.4 GW in Q3",
-      "link": "https://www.powermag.com/report-u-s-tops-300-gw-of-solar-power-capacity-industry-adds-10-4-gw-in-q3/",
-      "summary": "A solar energy industry group has published a new report that says the U.S. now has more than 300 GW of cumulative direct current solar power capacity. The U.S. Solar Market Insight report, released December 8 by the Solar Energy Industries Association (SEIA) and Wood Mackenzie, said solar power continues to be the nation\u2019s fastest-growing [\u2026]\nThe post Report: U.S. Tops 300 GW of Solar Power Capac",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T17:50:14+00:00"
-    },
-    {
-      "id": "9451c29324c54693",
-      "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
-      "link": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
-      "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T17:34:46+00:00"
-    },
-    {
-      "id": "aff7ca10436ff73c",
-      "title": "Resource Adequacy, Consumer Impacts Should Drive BPA to Choose Markets+",
-      "link": "https://www.rtoinsider.com/152860-resource-adequacy-consumer-impacts-should-drive-bpa-choose-markets/",
-      "summary": "The extensive revisitation of the Bonneville Power Administration\u2019s decision regarding participation in Western markets has revolved around governance, seams between markets and operational efficiencies. All are important. But amid this deliberation, an issue that is more significant to consumers has emerged.\nThe post Resource Adequacy, Consumer Impacts Should Drive BPA to Choose Markets+ appeared",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T17:00:02+00:00"
-    },
-    {
-      "id": "5183e470106f3026",
-      "title": "Digital Realty acquires 65-acre site in Neuss, Germany, for up to 264MW data center",
-      "link": "https://www.datacenterdynamics.com/en/news/digital-realty-acquires-65-acre-site-in-neuss-germany-for-up-to-264mw-data-center/",
-      "summary": "Acquired from aluminum rolling and recycling company Speira",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T16:53:49+00:00"
-    },
-    {
-      "id": "a4e9a6bad8dc2fb7",
-      "title": "Electrify America confirms life beyond VW\u2019s 10-year funding commitment",
-      "link": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
-      "summary": "The EV fast-charging network, created as part of Volkswagen\u2019s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T16:42:00+00:00"
-    },
-    {
-      "id": "779ef4cc3ef64b3c",
-      "title": "Scala Data Centers to host Cerebras infrastructure in Brazil",
-      "link": "https://www.datacenterdynamics.com/en/news/scala-data-centers-to-host-cerebras-infrastructure-in-brazil/",
-      "summary": "Will be Cerebras' first deployment in the country",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T16:09:00+00:00"
-    },
-    {
-      "id": "bd2a4307440e246a",
-      "title": "Sponsored: Why your liquid cooling investment needs dedicated power protection",
-      "link": "https://www.datacenterdynamics.com/en/opinions/why-your-liquid-cooling-investment-needs-dedicated-power-protection/",
-      "summary": "Most enterprise operators don't ask about CDU backup power until it's too late. Discover why enterprise data centers need dedicated UPS protection for liquid cooling CDUs",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "id": "820076bd059dab61",
-      "title": "Enhanced geothermal: too risky to finance, too important not to",
-      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
-      "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes\u00a0Abigail Kaufman at CleanCapital.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T15:59:59+00:00"
-    },
-    {
-      "id": "f845c4227c8aa07c",
-      "title": "Enhanced geothermal is too risky to finance, but too important not to",
-      "link": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
-      "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes\u00a0Abigail Kaufman at CleanCapital.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T15:59:59+00:00"
-    },
-    {
-      "id": "f690f10e0e46c444",
-      "title": "State of Florida contracts Lonestar for orbital data storage pilot",
-      "link": "https://www.datacenterdynamics.com/en/news/florida-contracts-lonestar-for-taxpayer-funded-orbital-data-storage-pilot/",
-      "summary": "State funding goes to proving secure data layer in orbit, on path to American space cloud",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T15:32:00+00:00"
-    },
-    {
-      "id": "ea45945ca764382c",
-      "title": "Beacon Photonics emerges from stealth with $20m for scalable laser technology",
-      "link": "https://www.datacenterdynamics.com/en/news/beacon-photonics-emerges-from-stealth-with-20m-raise-for-scalable-laser-technology/",
-      "summary": "Virginia-based startup is led by former DARPA leaders",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T15:20:00+00:00"
-    },
-    {
-      "id": "0df5462e58bd08ef",
-      "title": "Vertiv opens UAE facility to manufacture PowerBar busbar systems for AI data center sector",
-      "link": "https://www.datacenterdynamics.com/en/news/vertiv-opens-uae-facility-to-manufacture-powerbar-busbar-systems-for-ai-data-center-sector/",
-      "summary": "Second manufacturing facility in the UAE",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T15:10:34+00:00"
-    },
-    {
-      "id": "88dbd1df29c6d772",
-      "title": "EE provides 5G+ coverage boost at London's Alexandra Palace",
-      "link": "https://www.datacenterdynamics.com/en/news/ee-provides-5g-coverage-boost-at-londons-alexandra-palace/",
-      "summary": "Timely upgrades ahead of the popular World Darts Championship",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T15:09:04+00:00"
-    },
-    {
-      "id": "6c2555954b3c1d76",
-      "title": "Clean Holding Company plots up to $12.5bn data center and gas power plant in Newton County, Texas",
-      "link": "https://www.datacenterdynamics.com/en/news/clean-holding-company-plots-up-to-125bn-data-center-and-gas-power-plant-in-newton-county-texas/",
-      "summary": "Could feature 3.3GW generation plant",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T15:00:46+00:00"
-    },
-    {
-      "id": "22b90ade0b3408c7",
-      "title": "Confident but wrong",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/confident-but-wrong/",
-      "summary": "Why agentic AI for digital infrastructure depends on authoritative knowledge and data",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T14:51:00+00:00"
-    },
-    {
-      "id": "c2f055d1008f40de",
-      "title": "EU antitrust investigation concludes Microsoft and Amazon are \"gatekeepers\"",
-      "link": "https://www.datacenterdynamics.com/en/news/eu-antitrust-investigation-concludes-microsoft-and-amazon-are-gatekeepers/",
-      "summary": "Reiterates preliminary findings from earlier this year",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T14:49:00+00:00"
-    },
-    {
-      "id": "33611bf79ae32d4a",
-      "title": "DC Circuit rejects DOE bid to overturn Campbell coal plant decision",
-      "link": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
-      "summary": "The appeals court\u2019s decision affects the Department of Energy practice of issuing \u201cemergency\u201d orders to keep power plants from retiring as scheduled.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T14:38:58+00:00"
-    },
-    {
-      "id": "9822eba544e8d5c1",
-      "title": "Norwegian cloud platform EpiLayer launches",
-      "link": "https://www.datacenterdynamics.com/en/news/norwegian-cloud-platform-epilayer-launches/",
-      "summary": "Compute and storage services now up and running",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "id": "cc39582633c8bf9e",
-      "title": "Sonatel Group snaps up 35% stake in Gambian telco Comium",
-      "link": "https://www.datacenterdynamics.com/en/news/sonatel-group-snaps-up-35-stake-in-gambian-telco-comium/",
-      "summary": "Will eventually take full control of company",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T12:37:00+00:00"
-    },
-    {
-      "id": "4b7c5bc21892ab97",
-      "title": "DayOne plans \u20ac5bn data center near former coal power station in Portugal",
-      "link": "https://www.datacenterdynamics.com/en/news/dayone-plans-5bn-data-center-at-former-coal-power-station-in-portugal/",
-      "summary": "Construction could start next year",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T12:02:00+00:00"
-    },
-    {
-      "id": "7458721901c9ec1c",
-      "title": "Emerald AI secures investment from NTT Docomo",
-      "link": "https://www.datacenterdynamics.com/en/news/emerald-ai-secures-investment-from-ntt-docomo/",
-      "summary": "Will lay the groundwork for further collaboration between Emerald AI and other NTT Group companies",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T11:57:03+00:00"
-    },
-    {
-      "id": "78d72e349c2c7a1d",
-      "title": "The Networking Supplement",
-      "link": "https://www.datacenterdynamics.com/en/magazines/the-networking-supplement-2026/",
-      "summary": "Networking for the AI era",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T09:15:00+00:00"
-    },
-    {
-      "id": "577234e7a442b52a",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-      "source": "EIA Today in Energy",
-      "category": "ISO/RTO",
-      "region": "National",
-      "published": "2026-12-08T09:00:00+00:00"
-    },
-    {
-      "id": "4ec0c6236ee3ad50",
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-      "source": "EIA Today in Energy",
-      "category": "ISO/RTO",
-      "region": "National",
-      "published": "2026-12-08T09:00:00+00:00"
-    },
-    {
-      "id": "f7c57591bc1d4fb1",
-      "title": "NVIDIA says 45\u00b0C. We hit 54\u00b0C.",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/nvidia-says-45c-we-hit-54c/",
-      "summary": "Why that 9-degree difference changes the game",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T08:54:58+00:00"
-    },
-    {
-      "id": "a72e1c0d1ac3e76e",
-      "title": "ERCOT asks Texas data centers to voluntarily disclose energy and water use ahead of 2027 legislative session",
-      "link": "https://www.datacenterdynamics.com/en/news/ercot-asks-texas-data-centers-to-voluntarily-disclose-energy-and-water-use-ahead-of-2027-legislative-session/",
-      "summary": "So far, only six have volunteered to do so",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T08:39:42+00:00"
-    },
-    {
-      "id": "7adcb625315c9ef6",
-      "title": "Can North Carolina Democrats make progress on affordable clean energy?",
-      "link": "https://www.canarymedia.com/articles/politics/north-carolina-democrats-clean-energy",
-      "summary": "After stunning wins in last month\u2019s elections, Democrats in North Carolina are poised to wield more power in the state legislature than they have in nearly two decades. That means they could have fresh opportunities to advance a clean energy agenda \u2014 so long as it aligns with the lower cost of living voters\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T08:30:00+00:00"
-    },
-    {
-      "id": "c2bec65a1b71f1ef",
-      "title": "Global solar growth slumped this year \u2014 but the boom isn\u2019t over",
-      "link": "https://www.canarymedia.com/articles/solar/global-solar-growth-slumped",
-      "summary": "For the last decade, the world has enjoyed an exponential boom in solar installations, with each year\u2019s figures beating the record set the year before.\u00a0 That trend is about to come to an end. In 2026, solar installations will drop by 15% from 2025, predicts BloombergNEF in its most recent market outlook. The research\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T08:30:00+00:00"
-    },
-    {
-      "id": "467d2571f3b46a5e",
-      "title": "Sponsored: Can AI make data center cooling autonomous \u2013 without compromising reliability?",
-      "link": "https://www.datacenterdynamics.com/en/marketwatch/can-ai-make-data-center-cooling-autonomous-without-compromising-reliability/",
-      "summary": "AI\u2019s growing compute demands triggered a fundamental rethink of infrastructure optimization. Now, machine learning, digital twins, and control safeguards are helping operators move from reaction to anticipation",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-08T08:00:00+00:00"
-    },
-    {
-      "id": "04821d1fc190dfdf",
-      "title": "U.S. Solar Capacity Surpasses 300 GWdc in Q3",
-      "link": "https://www.rtoinsider.com/152868-seia-reports-us-solar-capacity-surpassed-300-gw/",
-      "summary": "The 10.4 GWdc of solar panels brought online in the third quarter of 2026 accounted for nearly half of all new U.S. power generation and lifted the solar fleet\u2019s capacity above 300 GWdc.\nThe post U.S. Solar Capacity Surpasses 300 GWdc in Q3 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T05:01:06+00:00"
     }
   ]
 }
