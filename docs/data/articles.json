@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T19:38:12.849376+00:00",
-  "count": 498,
+  "generated_at": "2026-12-30T02:24:10.162467+00:00",
+  "count": 492,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T19:38:10.376160+00:00"
+      "published": "2026-12-30T02:24:08.038728+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T19:38:10.376150+00:00"
+      "published": "2026-12-30T02:24:08.038714+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T19:38:10.376137+00:00"
+      "published": "2026-12-30T02:24:08.038696+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-29T19:38:10.376112+00:00"
+      "published": "2026-12-30T02:24:08.038655+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-29T19:38:08.757447+00:00"
+      "published": "2026-12-30T02:24:06.521847+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,17 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-29T19:38:07.792460+00:00"
+      "published": "2026-12-30T02:24:05.745002+00:00"
+    },
+    {
+      "id": "2c845254ee0a85d5",
+      "title": "DOE\u2019s Proposed Bulk-Power System Security Rules May Raise Procurement Risks, Experts Say",
+      "link": "https://www.powermag.com/doe-proposed-bulk-power-system-security-rules-procurement-risks/",
+      "summary": "Legal and energy finance experts examine how the DOE\u2019s proposed bulk-power system security rules could affect equipment procurement, project financing, and supplier due diligence in an industry already contending with an expanding array of federal trade and supply-chain restrictions. The U.S. Department of Energy\u2019s (DOE\u2019s) proposed restrictions on foreign-produced bulk-power system equipment could",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-29T22:31:39+00:00"
     },
     {
       "id": "7d288b2e87cb90c4",
@@ -4911,76 +4921,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-09T08:30:00+00:00"
-    },
-    {
-      "id": "d8b06b2b5ec23ee9",
-      "title": "Ontario Market Monitor Questions 8-hour Minimum in LT2 Procurement",
-      "link": "https://www.rtoinsider.com/152962-ontario-market-monitor-questions-8-hour-min-lt2-procurement/",
-      "summary": "Ontario\u2019s Market Surveillance Panel said it found insufficient justification for IESO\u2019s 2024 decision to require eight hours of continuous output in the first capacity window of its Long-Term 2 procurement.\nThe post Ontario Market Monitor Questions 8-hour Minimum in LT2 Procurement appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T01:31:25+00:00"
-    },
-    {
-      "id": "3f1d2955ec549d6b",
-      "title": "NERC RSTC Members Approve Reorganizations",
-      "link": "https://www.rtoinsider.com/152960-nerc-rstc-members-approve-reorganizations/",
-      "summary": "The NERC Reliability and Security Technical Committee approved updates to its charter and subgroup organization at its final meeting of 2026.\nThe post NERC RSTC Members Approve Reorganizations appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T01:11:36+00:00"
-    },
-    {
-      "id": "504eb068e316bc6d",
-      "title": "U.S. Cities can Do More to Reduce Their Carbon Footprint",
-      "link": "https://www.rtoinsider.com/152973-us-cities-can-do-more-reduce-carbon-footprint/",
-      "summary": "A new ACEEE report ranks 75 U.S. cities\u2019 clean energy profiles, finding mixed results on policy enactment and implementation and identifying opportunities for further progress.\nThe post U.S. Cities can Do More to Reduce Their Carbon Footprint appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T00:15:37+00:00"
-    },
-    {
-      "id": "3e7678c8e11c5141",
-      "title": "BAAJA Transmission Drama Heads to FERC for Act 2",
-      "link": "https://www.rtoinsider.com/152976-baaja-transmission-drama-heads-to-ferc-act-2/",
-      "summary": "The Bipartisan American Affordability and Jobs Act is the most important electric utility regulatory reform in nearly a half-century, says power industry veteran Travis Kavulla, CEO of the Bonneville Power Administration.\nThe post BAAJA Transmission Drama Heads to FERC for Act 2 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T23:45:00+00:00"
-    },
-    {
-      "id": "7d077f2d52e9a0cc",
-      "title": "ISO-NE Amends Proposed Reduction to Energy Offer Floor",
-      "link": "https://www.rtoinsider.com/152971-iso-ne-amends-offer-floor-proposal/",
-      "summary": "ISO-NE is proposing to lower its energy offer floor from -$150/MWh to -$300/MWh, backing off an earlier proposal to reduce the floor to -$1,000/MWh in response to stakeholder feedback.\nThe post ISO-NE Amends Proposed Reduction to Energy Offer Floor appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T23:39:57+00:00"
-    },
-    {
-      "id": "0aa48798fadcd498",
-      "title": "Securing Uranium Supply to Support Future Nuclear Power",
-      "link": "https://www.powermag.com/securing-uranium-supply-to-support-future-nuclear-power/",
-      "summary": "The global nuclear industry is undergoing a new phase of growth. Elevated demand for substantial volumes of reliable, around-the-clock electricity is largely behind renewed interest in nuclear energy. This momentum is reflected in new reactor builds, life extensions for existing units, and the global commitment to triple nuclear capacity by 2050. These developments alone are [\u2026]\nThe post Securing ",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T22:43:50+00:00"
-    },
-    {
-      "id": "304657bdfb0d3f37",
-      "title": "GE Vernova Will Supply Aeroderivative Units for New Canadian Power Plant",
-      "link": "https://www.powermag.com/ge-vernova-will-supply-aeroderivative-units-for-new-canadian-power-plant/",
-      "summary": "GE Vernova said it has a contract with Newfoundland and Labrador Hydro (NLH) to supply three LM6000VELOX aeroderivative package units for a new gas-fired power plant. NLH, the electric public utility for the province of Newfoundland and Labrador, said the 150-MW facility will be built on the Avalon Peninsula in Newfoundland and Labrador, Canada. GE [\u2026]\nThe post GE Vernova Will Supply Aeroderivativ",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-08T22:15:02+00:00"
     }
   ]
 }
