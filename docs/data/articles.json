@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T02:24:10.162467+00:00",
-  "count": 492,
+  "generated_at": "2026-12-30T23:30:14.462076+00:00",
+  "count": 471,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T02:24:08.038728+00:00"
+      "published": "2026-12-30T23:30:11.995945+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T02:24:08.038714+00:00"
+      "published": "2026-12-30T23:30:11.995930+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T02:24:08.038696+00:00"
+      "published": "2026-12-30T23:30:11.995913+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T02:24:08.038655+00:00"
+      "published": "2026-12-30T23:30:11.995879+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-30T02:24:06.521847+00:00"
+      "published": "2026-12-30T23:30:10.595467+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,137 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-30T02:24:05.745002+00:00"
+      "published": "2026-12-30T23:30:09.768305+00:00"
+    },
+    {
+      "id": "e7f9ec8166a660ae",
+      "title": "NRG Energy\u2019s First \u201cBring Your Own Power\u201d Gas-Fired Plant to Supply AI Hyperscaler in Texas",
+      "link": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+      "summary": "Wholesale power generator NRG Energy will build and operate a 1.2-GW natural gas power plant mostly dedicated to directly providing electricity for an artificial intelligence and cloud data center hyperscaler in east-central Texas. Houston-based NRG Energy reported Wednesday that the unnamed \u201cleading\u201d AI computing firm has signed a long-term power purchase agreement (PPA) which assures [\u2026]\nThe pos",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T19:01:31+00:00"
+    },
+    {
+      "id": "3459ae502c60d4ac",
+      "title": "An Extraordinary Year in POWER: The Stories We\u2019re Most Proud of in 2026",
+      "link": "https://www.powermag.com/extraordinary-year-in-power-2026/",
+      "summary": "From the engineering intricacies of individual power plants to the transformation of the world\u2019s electricity systems, POWER\u2019s editors revisit some of the journalism that defined our coverage in an extraordinary year for the power industry. One of the great privileges of covering the power industry is the opportunity to learn from the people who have [\u2026]\nThe post An Extraordinary Year in POWER: The",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T18:28:42+00:00"
+    },
+    {
+      "id": "a64b584de90903fb",
+      "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
+      "link": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
+      "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of [\u2026]\nThe post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazin",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T16:45:50+00:00"
+    },
+    {
+      "id": "b7711a093b61e320",
+      "title": "The AI boom is creating a new opportunity in urban mining",
+      "link": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining/",
+      "summary": "A product's useful life is not necessarily the end of its value",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-30T15:30:45+00:00"
+    },
+    {
+      "id": "7f87c5ea469b74a6",
+      "title": "In 2027, Power Sector\u2019s Constraint Shifts from Demand to Delivery",
+      "link": "https://www.powermag.com/in-2027-power-sectors-constraint-shifts-from-demand-to-delivery/",
+      "summary": "Load growth is no longer in question. What remains uncertain is who will pay for it, who can build it, and whether the capacity will be there on the coldest morning of the year. For much of the past two years\nThe post In 2027, Power Sector\u2019s Constraint Shifts from Demand to Delivery appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T15:05:30+00:00"
+    },
+    {
+      "id": "63376c83f61424ab",
+      "title": "DERs Shaping Future of Critical Grid Infrastructure",
+      "link": "https://www.powermag.com/ders-shaping-future-of-critical-grid-infrastructure/",
+      "summary": "Distributed energy resources (DERs) are more than just a backup plan in today\u2019s energy landscape, as solar, energy storage, and more become essential for a reliable and resilient power grid. The\nThe post DERs Shaping Future of Critical Grid Infrastructure appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T14:12:38+00:00"
+    },
+    {
+      "id": "e7828ae73484de78",
+      "title": "AI Changing O&M for Operators of Generation Assets",
+      "link": "https://www.powermag.com/ai-changing-om-for-operators-of-generation-assets/",
+      "summary": "The use of artificial intelligence (AI) is supporting new ways for power generators to identify problems and take a proactive approach to operations and maintenance (O&M). Technology upgrades in the power\nThe post AI Changing O&M for Operators of Generation Assets appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T14:11:43+00:00"
+    },
+    {
+      "id": "381adc37deda34f3",
+      "title": "Washington\u2019s 2027 Power Agenda: Faster Permits, State Control, and Shorter Lawsuit Windows",
+      "link": "https://www.powermag.com/washingtons-2027-power-agenda-faster-permits-state-control-and-shorter-lawsuit-windows/",
+      "summary": "Federal officials made one argument to Western governors in Honolulu, Hawaii, the second week in December: The main obstacle to new energy infrastructure is the permit, not the money. Interior Secretary Doug\nThe post Washington\u2019s 2027 Power Agenda: Faster Permits, State Control, and Shorter Lawsuit Windows appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T13:33:26+00:00"
+    },
+    {
+      "id": "123c6c6ee1d4fcf0",
+      "title": "From coal and Bitcoins to sandwiches and AI",
+      "link": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+      "summary": "DCD visits TeraWulf\u2019s Lake Mariner campus in Buffalo, New York",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-30T12:00:44+00:00"
+    },
+    {
+      "id": "85a9e2700045dd0a",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "summary": "Pipelines that move crude oil produced in Saudi Arabia, the United Arab Emirates (UAE), and Iraq while avoiding the Strait of Hormuz have served as vital outlets for transporting crude oil out of the Middle East since March 2026. Several pipelines move crude oil to the ports of Yanbu, Saudi Arabia; Fujairah, United Arab Emirates; and Ceyhan, T\u00fcrkiye. Shipments from these ports more than doubled fr",
+      "source": "EIA Today in Energy",
+      "category": "ISO/RTO",
+      "region": "National",
+      "published": "2026-12-30T09:00:00+00:00"
+    },
+    {
+      "id": "b4138c9438f1ade0",
+      "title": "RIP: The clean energy companies that bit the dust in 2026",
+      "link": "https://www.canarymedia.com/articles/clean-energy/clean-energy-companies-bankrupt-out-of-business-2026",
+      "summary": "At the end of every year, I don my cloak, grab my scythe, and write a eulogy for the shuttered or bankrupt cleantech companies that were too early, too late, too little, or too wrong. Not all have vanished entirely. Some sold their projects, patents, or plants and still walk the earth.\u00a0\u00a0  Residential solar\u00a0  Freedom\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T09:00:00+00:00"
+    },
+    {
+      "id": "642b5d123c30a779",
+      "title": "Where the US stands on clean energy, in 10 charts",
+      "link": "https://www.canarymedia.com/articles/clean-energy/10-charts-us-energy-transition",
+      "summary": "Here at Canary Media, we think a chart is worth a thousand words. So we decided to spare you from reading 10,000 words on America\u2019s energy transition, and instead rounded up 10 of our best charts from this past year.\u00a0 Our data covers the highest highs, like the soaring growth of utility-scale renewables, and the\u2026",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-30T08:30:00+00:00"
+    },
+    {
+      "id": "8e3728017442c43c",
+      "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "link": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "summary": "Environmental groups voice concern over turbines' portable status",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-30T08:00:49+00:00"
     },
     {
       "id": "2c845254ee0a85d5",
@@ -4581,346 +4711,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-09T23:45:53+00:00"
-    },
-    {
-      "id": "4cd1b5f0a1308783",
-      "title": "The Midterms Killed the Old Data Center Deal",
-      "link": "https://www.rtoinsider.com/153024-the-midterms-killed-the-old-data-center-deal/",
-      "summary": "The U.S. midterm results plainly show that voters were not rejecting AI or data centers. Americans rejected a deal where ratepayers pay, communities absorb the impact and developers keep the value.\nThe post The Midterms Killed the Old Data Center Deal appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T23:09:56+00:00"
-    },
-    {
-      "id": "fbfbee9b686acf4b",
-      "title": "DCD Awards 2026 winners announced!",
-      "link": "https://www.datacenterdynamics.com/en/news/dcd-awards-2026-winners-announced/",
-      "summary": "Congrats to all the winners!",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T22:33:07+00:00"
-    },
-    {
-      "id": "a09843966d74cb98",
-      "title": "New York governor is finally about to make a call on balcony solar bill",
-      "link": "https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill",
-      "summary": "In May, the New York Legislature overwhelmingly\u00a0 passed a balcony solar bill to let people install small plug-in systems themselves to lower their energy costs.\u00a0 Gov. Kathy Hochul (D) still hasn\u2019t signed the measure \u2014\u00a0but that could soon change. On Tuesday, Hochul finally had the Legislature deliver the bill to her\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T19:30:00+00:00"
-    },
-    {
-      "id": "98596ab18850794b",
-      "title": "Guide to APAC data center expansion",
-      "link": "https://www.datacenterdynamics.com/en/whitepapers/guide-to-apac-data-center-expansion/",
-      "summary": "Strategic insights for scaling high-density capacity across established and emerging APAC markets",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T19:08:00+00:00"
-    },
-    {
-      "id": "2f2e41a99fdb47d3",
-      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities\u2019 Challenges Today",
-      "link": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
-      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T17:38:30+00:00"
-    },
-    {
-      "id": "ded571bc3afce4aa",
-      "title": "Data Center Coalition adds community conditions for membership",
-      "link": "https://www.datacenterdynamics.com/en/news/data-center-coalition-adds-community-conditions-for-membership/",
-      "summary": "Include commitments to disclose and address water usage",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T17:00:40+00:00"
-    },
-    {
-      "id": "8607d11a0eb44bc5",
-      "title": "Bulk Infrastructure selected as data center provider for Norwegian Tax Administration",
-      "link": "https://www.datacenterdynamics.com/en/news/bulk-infrastructure-selected-as-data-center-provider-for-norwegian-tax-administration/",
-      "summary": "Will use Bulk's OS-IX data center in Oslo",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:43:18+00:00"
-    },
-    {
-      "id": "4b447496dc0665e0",
-      "title": "Vodafone Ireland secures 10-year emergency call services contract",
-      "link": "https://www.datacenterdynamics.com/en/news/vodafone-ireland-secures-10-year-emergency-call-services-contract/",
-      "summary": "Set to win the contract from BT Ireland",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:41:51+00:00"
-    },
-    {
-      "id": "c6a507b4c8162df2",
-      "title": "South Dakota Group Files Application for 145-MW Gas-Fired Plant Near Minnesota Border",
-      "link": "https://www.powermag.com/south-dakota-group-files-application-for-145-mw-gas-fired-plant-near-minnesota-border/",
-      "summary": "A South Dakota-based community-owned public power provider has asked regulators to approve its plan for a 145-MW natural gas-fired power plant that would serve several municipal utilities in a rural part of that state. Missouri River Energy Services (MRES), a not-for-profit group, on December 7 said it had filed a Conditional Use Permit application with [\u2026]\nThe post South Dakota Group Files Applic",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T16:37:31+00:00"
-    },
-    {
-      "id": "db367b2ad88e1ab7",
-      "title": "Primary Digital Infrastructure sells Lambda-leased Missouri data center campus to new AI investment firm Numerios.AI",
-      "link": "https://www.datacenterdynamics.com/en/news/primary-digital-infrastructure-sells-lambda-leased-missouri-data-center-campus-to-new-ai-investment-firm-numeriosai/",
-      "summary": "Primary affiliate Primary Digital Development will retain an interest in the facility",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:34:18+00:00"
-    },
-    {
-      "id": "e47a1dc4916a0946",
-      "title": "Germany's GlasfaserPlus appoints former American Tower chief as new CEO",
-      "link": "https://www.datacenterdynamics.com/en/news/germanys-glasfaserplus-appoints-former-american-tower-chief-as-new-ceo/",
-      "summary": "von Paar to take charge from mid-February",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:30:18+00:00"
-    },
-    {
-      "id": "27fcb7ef664b8f5e",
-      "title": "AWS launches UK Semiconductor Accelerator, commits \u00a325m in cloud credits and specialized support",
-      "link": "https://www.datacenterdynamics.com/en/news/aws-launches-uk-semiconductor-accelerator-commits-25m-in-cloud-credits-and-specialized-support/",
-      "summary": "Applications open in Q1 2027",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:30:00+00:00"
-    },
-    {
-      "id": "909c6e87368b0e37",
-      "title": "ResetData secures AU$200m lease agreement with South Korea multinational",
-      "link": "https://www.datacenterdynamics.com/en/news/resetdata-secures-au200m-lease-agreement-with-south-korea-multinational/",
-      "summary": "Will include initial deployment of 2MW",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:25:28+00:00"
-    },
-    {
-      "id": "7f4024f98fdbd083",
-      "title": "Sponsored: NSA data destruction requirements for digital media and paper documents",
-      "link": "https://www.datacenterdynamics.com/en/opinions/nsa-data-destruction-requirements-for-digital-media-and-paper-documents/",
-      "summary": "For organizations entrusted with sensitive or classified information, secure destruction isn\u2019t just a disposal task. It\u2019s an essential part of a comprehensive security strategy",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T16:00:00+00:00"
-    },
-    {
-      "id": "6fae9f6e4072aa32",
-      "title": "Massachusetts municipal VPP adds another battery option",
-      "link": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
-      "summary": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T15:59:39+00:00"
-    },
-    {
-      "id": "a74590214972252b",
-      "title": "India\u2019s data center boom \u2013 the new driving force for innovation",
-      "link": "https://www.datacenterdynamics.com/en/opinions/indias-data-center-boom-the-new-driving-force-for-innovation/",
-      "summary": "And the sustainability changes that need to be made",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T15:30:37+00:00"
-    },
-    {
-      "id": "6e0fc286b75befa4",
-      "title": "From Theoretical to Physical: SMR Nuclear Startup Applied Atomics Setting HQ in New Orleans",
-      "link": "https://www.powermag.com/from-theoretical-to-physical-smr-nuclear-startup-applied-atomics-setting-hq-in-new-orleans/",
-      "summary": "A small modular reactor (SMR) startup founded by engineers who helped lead in the early days of SpaceX is now setting down roots in the Bywater neighborhood of New Orleans while it works to accelerate plans across the United States. Applied Atomics\u2019 leadership celebrated ribbon cutting at its new global headquarters and technical operations center. [\u2026]\nThe post From Theoretical to Physical: SMR Nu",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T14:57:32+00:00"
-    },
-    {
-      "id": "964b5fbe2b3a3c1c",
-      "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-      "link": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
-      "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T14:57:14+00:00"
-    },
-    {
-      "id": "31f24d47bccc6e00",
-      "title": "Google signs multi-year deal with MIT to build and operate an on-premise fault tolerant quantum computer",
-      "link": "https://www.datacenterdynamics.com/en/news/google-signs-multi-year-deal-with-mit-to-build-and-operate-an-on-premise-fault-tolerant-quantum-computer/",
-      "summary": "Financial terms of the deal were not disclosed",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T14:51:00+00:00"
-    },
-    {
-      "id": "cdf6a0a538a51747",
-      "title": "Reech Corporations Group plans 260MW data center in Dong Nai, Vietnam",
-      "link": "https://www.datacenterdynamics.com/en/news/reech-corporations-group-plans-260mw-data-center-in-dong-nai-vietnam/",
-      "summary": "Signs Heads of Terms agreement with KNIC",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T14:40:43+00:00"
-    },
-    {
-      "id": "34e641908908671b",
-      "title": "AWS seeks senior manager to lead EMEA power solutions team",
-      "link": "https://www.datacenterdynamics.com/en/news/aws-seeks-senior-manager-to-lead-emea-power-solutions-team/",
-      "summary": "Role based in London",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T14:33:48+00:00"
-    },
-    {
-      "id": "b7df2a1176612ae5",
-      "title": "Alatyr plans first data center in space by 2030",
-      "link": "https://www.datacenterdynamics.com/en/news/alatyr-plans-first-data-center-in-space-by-2030/",
-      "summary": "French startup aims for modular systems managed by robots",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T14:30:40+00:00"
-    },
-    {
-      "id": "7c8bd8254823dc31",
-      "title": "China Telecom launches Hong Kong data center",
-      "link": "https://www.datacenterdynamics.com/en/news/china-telecom-launches-hong-kong-data-center/",
-      "summary": "Has a total planned capacity of 100MW",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T14:23:28+00:00"
-    },
-    {
-      "id": "c2d874e751f7b5fb",
-      "title": "Google-Backed 400-MW Natural Gas Power Plant With Integrated CCS Reaches FID, Starts Full Construction",
-      "link": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/",
-      "summary": "Low Carbon Infrastructure (LCI) and its backer, global infrastructure investor I Squared Capital, have reached a final investment decision (FID) on Broadwing Energy, a 400-MW natural gas\u2013fired cogeneration project in Decatur, Illinois, that could become the first U.S. commercial-scale gas power plant to integrate carbon capture and permanent geologic storage. The multibillion-dollar project has se",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T14:18:54+00:00"
-    },
-    {
-      "id": "a6b7daac129efbfd",
-      "title": "Hitachi Energy signs MoU with EcoDataCenter on sustainable data center power infrastructure",
-      "link": "https://www.datacenterdynamics.com/en/news/hitachi-energy-signs-mou-with-ecodatacenter-on-sustainable-data-center-power-infrastructure/",
-      "summary": "Non-binding agreement intends to develop an integrated approach to power infrastructure",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T13:46:24+00:00"
-    },
-    {
-      "id": "75e2121243e40415",
-      "title": "Competition could save Texas ratepayers up to $22B on transmission",
-      "link": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650/",
-      "summary": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T13:26:24+00:00"
-    },
-    {
-      "id": "49ac4a6898044482",
-      "title": "TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI",
-      "link": "https://www.datacenterdynamics.com/en/news/terraflow-energy-partners-with-dell-nvidia-wwt-and-dg-matrix-to-pilot-flow-battery-power-and-modular-data-center-infrastructure-for-ai/",
-      "summary": "A test case for vanadium redox flow battery systems",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T12:31:30+00:00"
-    },
-    {
-      "id": "05f41ee3910a9478",
-      "title": "Datagrid signs deal with Transpower to build substation for planned 300MW data center campus in Southland, New Zealand",
-      "link": "https://www.datacenterdynamics.com/en/news/datagrid-signs-deal-with-transpower-to-build-substation-for-planned-300mw-data-center-campus-in-southland-new-zealand/",
-      "summary": "Construction at the site expected to commence in early 2027",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T12:17:03+00:00"
-    },
-    {
-      "id": "23cff6bbdf68eee6",
-      "title": "Plans progress for 1GW AI data center campus in Southern Italy",
-      "link": "https://www.datacenterdynamics.com/en/news/plans-progress-for-1gw-ai-data-center-campus-in-southern-italy/",
-      "summary": "Discussions are ongoing with several international hyperscalers and infrastructure investors",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T12:02:25+00:00"
-    },
-    {
-      "id": "9bf50ba92de10d9e",
-      "title": "Viettel launches two data centers in Vietnam, signs MoU for sovereign AI deployment",
-      "link": "https://www.datacenterdynamics.com/en/news/viettel-launches-two-data-centers-in-vietnam-signs-mou-for-sovereign-ai-deployment/",
-      "summary": "Sovereign AI infrastructure will be housed at one of the new data centers",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-09T11:40:00+00:00"
-    },
-    {
-      "id": "7e288dc19caa3c52",
-      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-      "link": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-      "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities. Distillate fuel demand, which includes diesel fuel demand, in Alaska is boosted by oil production and resource extraction, as well as marine transport, which plays a cr",
-      "source": "EIA Today in Energy",
-      "category": "ISO/RTO",
-      "region": "National",
-      "published": "2026-12-09T09:00:00+00:00"
-    },
-    {
-      "id": "0151731605a5ecf0",
-      "title": "California to speed up grid connections for EV-charging hubs and more",
-      "link": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
-      "summary": "To get off fossil fuels, California needs to bring a lot more electric equipment online, from big EV-charging hubs to residential heat pumps. A fresh decision from regulators will make it faster and cheaper to do that without overwhelming utility power grids.\u00a0 Last week, the California Public Utilities Commission\u00a0\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T08:30:00+00:00"
-    },
-    {
-      "id": "1feab3d859dfe37a",
-      "title": "Duke Energy set to build battery bigger than its entire storage fleet",
-      "link": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
-      "summary": "Grid batteries are transforming the U.S. power sector and growing\u00a0 faster than even their most enthusiastic boosters had hoped . But that growth hasn\u2019t been evenly distributed.\u00a0 The wholesale markets in\u00a0 California and Texas host the lion\u2019s share of U.S. batteries, and reap the benefits, while monopoly utilities\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T08:30:00+00:00"
-    },
-    {
-      "id": "27f1145873bfb640",
-      "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
-      "link": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
-      "summary": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun. Tall wind turbines turn hypnotically overhead, propelled by gusts strong enough to rip hats off heads and rattle the windows on trucks lumbering down\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T08:30:00+00:00"
     }
   ]
 }
