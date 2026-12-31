@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T23:30:14.462076+00:00",
-  "count": 471,
+  "generated_at": "2026-12-31T02:07:50.876199+00:00",
+  "count": 462,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T23:30:11.995945+00:00"
+      "published": "2026-12-31T02:07:47.905507+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T23:30:11.995930+00:00"
+      "published": "2026-12-31T02:07:47.905496+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T23:30:11.995913+00:00"
+      "published": "2026-12-31T02:07:47.905482+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-30T23:30:11.995879+00:00"
+      "published": "2026-12-31T02:07:47.905456+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-30T23:30:10.595467+00:00"
+      "published": "2026-12-31T02:07:46.279010+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-30T23:30:09.768305+00:00"
+      "published": "2026-12-31T02:07:45.227249+00:00"
     },
     {
       "id": "e7f9ec8166a660ae",
@@ -4621,96 +4621,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-10T08:00:00+00:00"
-    },
-    {
-      "id": "9bc5a52e66a08a5e",
-      "title": "Former Mass. EEA Secretary Tepper Reflects on 4-year Tenure",
-      "link": "https://www.rtoinsider.com/153029-former-mass-eea-secretary-tepper-reflects-on-four-year-tenure/",
-      "summary": "Tepper reflected on her time as EEA secretary, the substantial changes experienced during her tenure and the challenges facing the state regarding winter peaking and energy affordability.\nThe post Former Mass. EEA Secretary Tepper Reflects on 4-year Tenure appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T02:02:13+00:00"
-    },
-    {
-      "id": "f7089af195cecdff",
-      "title": "PJM TEAC Briefs: Dec. 1, 2026",
-      "link": "https://www.rtoinsider.com/153045-pjm-teac-briefs-120126/",
-      "summary": "American Electric Power presented to the PJM Transmission Expansion Advisory Committee a $608 million project to interconnect four large loads totaling 2,650 MW and replace corroding structures throughout northwestern Ohio.\nThe post PJM TEAC Briefs: Dec. 1, 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T01:47:31+00:00"
-    },
-    {
-      "id": "0588396595ef0d7d",
-      "title": "ROWE Board Probes EDAM Participants on Draft RA Program",
-      "link": "https://www.rtoinsider.com/153023-rowe-seek-clarity-on-administration-of-alternative-ra-program/",
-      "summary": "Regional Organization for Western Energy leaders sought more clarity on the boundaries between ROWE and CAISO responsibilities in administering a proposed resource adequacy program that would be aligned with the ISO\u2019s Extended Day-Ahead Market.\nThe post ROWE Board Probes EDAM Participants on Draft RA Program appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T01:17:45+00:00"
-    },
-    {
-      "id": "aa712a6e7147e172",
-      "title": "IESO Buys 67% More Winter Capacity at Less than Half the Price",
-      "link": "https://www.rtoinsider.com/152799-ieso-capacity-auction-clears-2310mw-summer-2027/",
-      "summary": "IESO secured 1,875.7 MW for winter 2027/2028 in its annual capacity auction, up 67% from the 2025 auction.\nThe post IESO Buys 67% More Winter Capacity at Less than Half the Price appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T01:10:33+00:00"
-    },
-    {
-      "id": "83bc29c1d7386004",
-      "title": "NextEra, Dominion Agree to Deal in South Carolina Merger Case",
-      "link": "https://www.rtoinsider.com/153035-nextera-dominion-agree-to-deal-south-carolina-merger-case/",
-      "summary": "NextEra Energy and Dominion Energy have struck a deal with many parties in their merger review pending before the South Carolina Public Service Commission.\nThe post NextEra, Dominion Agree to Deal in South Carolina Merger Case appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T00:50:28+00:00"
-    },
-    {
-      "id": "eafddea507d31dac",
-      "title": "ACP Reports U.S. Clean Power Capacity Surpasses 400 GW",
-      "link": "https://www.rtoinsider.com/153043-acp-reports-us-clean-energy-capacity-surpasses-400gw/",
-      "summary": "A further 212 GW of capacity was in some stage of planning at the end of September, ACP said, although policy and regulatory constraints may prevent some of it from being built.\nThe post ACP Reports U.S. Clean Power Capacity Surpasses 400 GW appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T00:31:50+00:00"
-    },
-    {
-      "id": "febb1d23b8cb7afe",
-      "title": "Whitehouse Advises Vigilance on BAAJA, Sees Opportunity for Bipartisan Climate Policy",
-      "link": "https://www.rtoinsider.com/153031-sen-whitehouse-discusses-baaja-future-plans-gridwise-alliance/",
-      "summary": "The Bipartisan American Affordability and Jobs Act becoming law is the end of an intense, yearslong legislative process, but implementation will still need constant oversight by Congress, Sen. Sheldon Whitehouse (D-R.I.) told the GridWise Alliance\u2019s gridCONNEXT conference.\nThe post Whitehouse Advises Vigilance on BAAJA, Sees Opportunity for Bipartisan Climate Policy appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T00:13:22+00:00"
-    },
-    {
-      "id": "f0ce903b4ff681a7",
-      "title": "SPP Markets+ Governance Issues Still Unresolved",
-      "link": "https://www.rtoinsider.com/152804-spp-mpec-rejects-independent-sector-agreement/",
-      "summary": "Members of the SPP Markets+ independent stakeholder sector are back at the drawing board after their attempted governance changes were once again rejected by the market\u2019s leadership.\nThe post SPP Markets+ Governance Issues Still Unresolved appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T00:10:32+00:00"
-    },
-    {
-      "id": "d56816e356cdc53e",
-      "title": "FERC OKs MISO Rules to Deter Gen Lead Time Extensions During High-risk Periods",
-      "link": "https://www.rtoinsider.com/153039-ferc-oks-miso-rules-deter-gen-lead-time-extensions/",
-      "summary": "FERC approved MISO\u2019s request roll out new accreditation rules intended to discourage its market participants from stretching out their units\u2019 lead time when the grid is teetering on an emergency.\nThe post FERC OKs MISO Rules to Deter Gen Lead Time Extensions During High-risk Periods appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-09T23:45:53+00:00"
     }
   ]
 }
