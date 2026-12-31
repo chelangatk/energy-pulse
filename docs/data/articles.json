@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T02:07:50.876199+00:00",
-  "count": 462,
+  "generated_at": "2026-12-31T19:31:17.072396+00:00",
+  "count": 435,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T02:07:47.905507+00:00"
+      "published": "2026-12-31T19:31:14.028513+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T02:07:47.905496+00:00"
+      "published": "2026-12-31T19:31:14.028502+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T02:07:47.905482+00:00"
+      "published": "2026-12-31T19:31:14.028490+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T02:07:47.905456+00:00"
+      "published": "2026-12-31T19:31:14.028463+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-31T02:07:46.279010+00:00"
+      "published": "2026-12-31T19:31:12.335794+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,47 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-31T02:07:45.227249+00:00"
+      "published": "2026-12-31T19:31:11.313662+00:00"
+    },
+    {
+      "id": "3b0c636d73002da2",
+      "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+      "link": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+      "summary": "Requires $8bn in additional capital spending",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-31T17:03:00+00:00"
+    },
+    {
+      "id": "2ba5edae7da0d298",
+      "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+      "link": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+      "summary": "Starlink for the Moon",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-31T16:46:33+00:00"
+    },
+    {
+      "id": "aba0ddbd54c71928",
+      "title": "Quiz: How closely did you follow clean energy news in 2026?",
+      "link": "https://www.canarymedia.com/articles/clean-energy/quiz-how-well-do-you-remember-2026s-top-clean-energy-news",
+      "summary": "From offshore wind buybacks to a once-in-a-generation permitting law, a lot happened in the U.S. on clean energy this year. Take this quiz to see just how much you can recall.      https://public.flourish.studio/visualisation/31305747/visualisation.json?ref=embed-script",
+      "source": "Canary Media",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-31T08:30:00+00:00"
+    },
+    {
+      "id": "a9cdf3fc2c3f716f",
+      "title": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "link": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/",
+      "summary": "$3.2m pre-seed ODC startup taps flight-proven manufacturer for tricky engineering challenges",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-31T08:00:48+00:00"
     },
     {
       "id": "e7f9ec8166a660ae",
@@ -86,7 +126,7 @@
       "id": "a64b584de90903fb",
       "title": "POWER Tracker: DOE Section 202(c) Emergency Power Orders",
       "link": "https://www.powermag.com/doe-section-202c-emergency-orders-tracker/",
-      "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 97 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Eleven were in effect as of Dec. 30, 2026. Two more are scheduled to take effect by Jan. 1, 2027. Most of [\u2026]\nThe post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazin",
+      "summary": "Since May 2025, the U.S. Department of Energy (DOE) has issued 98 emergency orders and renewals under Section 202(c) of the Federal Power Act (FPA), according to its 2025 and 2026 order lists. Thirteen were in effect as of Dec. 31, 2026. One more is scheduled to take effect on Jan. 1, 2027. Most of [\u2026]\nThe post POWER Tracker: DOE Section 202(c) Emergency Power Orders appeared first on POWER Magazi",
       "source": "POWER Magazine",
       "category": "Trade Press",
       "region": "National",
@@ -4311,316 +4351,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-10T21:03:29+00:00"
-    },
-    {
-      "id": "e9a0f3ec78de4949",
-      "title": "Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification",
-      "link": "https://www.powermag.com/magnetic-mirror-fusion-energy-group-achieves-milestone-touts-doe-certification/",
-      "summary": "A Wisconsin-based fusion energy company said its work has received U.S. Dept. of Energy (DOE) certification for the company\u2019s technology. Realta Fusion, a magnetic mirror fusion energy group, on December 9 said it achieved average ion energies above 2 kiloelectron volts (keV) in the Wisconsin HTS Axisymmetric Mirror (WHAM) fusion machine, which is operated in [\u2026]\nThe post Magnetic Mirror Fusion En",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T17:08:03+00:00"
-    },
-    {
-      "id": "9b87e47fde7aa68b",
-      "title": "\u2018The most detailed utility data ever made public\u2019 could change everything",
-      "link": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
-      "summary": "Virginia is the first state to require utilities to report detailed grid utilization data. Publishing such data could inform better decision-making by utilities, experts say, but it\u2019s also\u00a0a powerful tool of public scrutiny and potentially a threat to their profits.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "id": "663e36aa4c48f6f4",
-      "title": "Republicans go after California\u2019s clean ports rules",
-      "link": "https://www.canarymedia.com/articles/sea-transport/republicans-go-after-clean-port-rules",
-      "summary": "This is\u00a0  California Wire  , a weekly newsletter from Jeff St. John on the state\u2019s clean energy transition.\u00a0  Subscribe to get it weekly via Substack.  Welcome to California Wire! Let\u2019s get right into this week\u2019s topic: The Republicans in Congress and the Trump administration are going after California again, this\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "id": "692d9d6f1f7f95e9",
-      "title": "\u2018The most detailed utility data ever made public\u2019 could level playing field, experts say",
-      "link": "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/",
-      "summary": "Virginia is the first state to require detailed grid utilization data. Publishing such data could inform better decision-making by utilities \u2014 but by allowing greater public scrutiny, it\u2019s potentially a threat to their profits.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T17:00:00+00:00"
-    },
-    {
-      "id": "e622da3263f0e651",
-      "title": "NYPA proposes 3.8 GW of new renewables projects, mostly storage",
-      "link": "https://www.utilitydive.com/news/nypa-renewable-storage-strategic-plan/876979/",
-      "summary": "Renewables development is facing \u201csignificant obstacles and financial challenges as crucial tax credits expire, competition for qualified labor grows stronger, and supply chain issues persist,\u201d the power authority said.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T16:59:31+00:00"
-    },
-    {
-      "id": "ab59da1f2be51462",
-      "title": "EdgeConneX plans Finnish data center campus in Vaasa",
-      "link": "https://www.datacenterdynamics.com/en/news/edgeconnex-plans-finnish-data-center-campus-in-vaasa/",
-      "summary": "Ground broken, first phase due online in 2028",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:59:14+00:00"
-    },
-    {
-      "id": "9f6dff31d31452a1",
-      "title": "Scotland opens consultation on rules to limit large-scale data centers",
-      "link": "https://www.datacenterdynamics.com/en/news/scotland-opens-consultation-on-rules-to-limit-large-scale-data-centers/",
-      "summary": "Could cost economy billions, data center boss warns",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:54:14+00:00"
-    },
-    {
-      "id": "aa9f67bd5a1461a9",
-      "title": "UAE AI cloud Aleria switches to Vast Data AI OS",
-      "link": "https://www.datacenterdynamics.com/en/news/uae-ai-cloud-aleria-switches-to-vast-data-ai-os/",
-      "summary": "Company is switching over to the operating system",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:46:00+00:00"
-    },
-    {
-      "id": "56ef8a3e35e466ae",
-      "title": "Omterra Wins $450M Contract to Supply Gas Turbines to Brazil",
-      "link": "https://www.powermag.com/omterra-wins-450m-contract-to-supply-gas-turbines-to-brazil/",
-      "summary": "Brazilian energy infrastructure firm Arxen selected Omterra to supply four gas-fired turbines totaling close to 900 MW for electricity generation in the states of S\u00e3o Paulo and Par\u00e1. Omterra, formerly Siemens Energy, valued the Arxen contract at close to US$450 million. This expands the turbine manufacturer\u2019s scope in Brazil with a total of 10 gas [\u2026]\nThe post Omterra Wins $450M Contract to Supply",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T16:44:43+00:00"
-    },
-    {
-      "id": "5b4d69557b821055",
-      "title": "South African regulator approves MTN Group's $2.2bn IHS Towers deal",
-      "link": "https://www.datacenterdynamics.com/en/news/south-african-regulator-approves-mtn-groups-22bn-ihs-towers-deal/",
-      "summary": "The deal will see MTN Group acquire the 75 percent stake in IHS that it doesn't own",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:19:54+00:00"
-    },
-    {
-      "id": "612f1469e2f20bfd",
-      "title": "AirJoule installs waste heat-to-water system at Data4 data center near Paris",
-      "link": "https://www.datacenterdynamics.com/en/news/airjoule-installs-waste-heat-to-water-system-at-data4-data-center-near-paris/",
-      "summary": "First time the system has been deployed in a live commercial data center",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:14:00+00:00"
-    },
-    {
-      "id": "8297616c2b5b8b26",
-      "title": "Municipal authorities in Gie\u00dfen, Germany, announce plans for data center land sale",
-      "link": "https://www.datacenterdynamics.com/en/news/municipal-authorities-in-gie%C3%9Fen-germany-announce-plans-for-data-center-land-sale/",
-      "summary": "The city in the state of Hesse plans to sell multiple plots of land to facilitate a new data center development",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:10:16+00:00"
-    },
-    {
-      "id": "7585175bb920b6fb",
-      "title": "AMD reshuffles leadership, elevates ROCm lead Anush while McNamara gets data center nod",
-      "link": "https://www.datacenterdynamics.com/en/news/amd-reshuffles-leadership-elevates-rocm-lead-anush-while-mcnamara-gets-data-center-nod/",
-      "summary": "Rejig in place to push \u2018next phase of growth\u2019",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T16:05:51+00:00"
-    },
-    {
-      "id": "e116494807b5e65c",
-      "title": "The AP1000 Is ready. No one wants to go first after Vogtle.",
-      "link": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
-      "summary": "The AP1000 is ready. No one wants to go first after Vogtle because the financial risk is lopsided, writes\u00a0Joy Jiang, a nuclear energy innovation analyst at the Breakthrough Institute.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T15:47:45+00:00"
-    },
-    {
-      "id": "03359d487c7dcff9",
-      "title": "The AP1000 is ready. No one wants to go first after Vogtle.",
-      "link": "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/",
-      "summary": "The financial risk is lopsided: A regulated utility earns nothing extra for building a reactor on budget, but it can lose billions in disallowed costs if it runs over, writes\u00a0Joy Jiang, an analyst at the Breakthrough Institute.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T15:47:45+00:00"
-    },
-    {
-      "id": "23c6c29d9b9a8a77",
-      "title": "Nuclear developers vying to build in New York outline risk mitigation strategies",
-      "link": "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
-      "summary": "Proven reactor designs, private capital and an emphasis on the role of developer-integrators can help ensure timely delivery and shield ratepayers from cost overruns, they say.",
-      "source": "Utility Dive",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T14:42:49+00:00"
-    },
-    {
-      "id": "cbf7e2d043ead322",
-      "title": "Nscale to develop data center project at North Sea Energy Park in Norway",
-      "link": "https://www.datacenterdynamics.com/en/news/nscale-to-develop-data-center-project-at-north-sea-energy-park-in-norway/",
-      "summary": "Neocloud has signed on to get the rights to the planned data center project",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T13:51:28+00:00"
-    },
-    {
-      "id": "3911429eed779e98",
-      "title": "SCX.ai to deploy sovereign AI compute node in Melbourne, Australia",
-      "link": "https://www.datacenterdynamics.com/en/news/scxai-to-deploy-sovereign-ai-compute-node-in-melbourne-australia/",
-      "summary": "Is the company's second deployment",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T12:33:32+00:00"
-    },
-    {
-      "id": "10f531fde74a3f99",
-      "title": "IQM Quantum Computers raises $89.5m from institutional investors",
-      "link": "https://www.datacenterdynamics.com/en/news/iqm-quantum-computers-raises-895m-from-institutional-investors/",
-      "summary": "Funds raised through share placement on Nasdaq Helsinki",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T12:18:24+00:00"
-    },
-    {
-      "id": "c73b0a77d269cece",
-      "title": "Australian gov't pledges $9.5m to support Telstra upgrades across Tasmania",
-      "link": "https://www.datacenterdynamics.com/en/news/australian-govt-pledges-95m-to-support-telstra-upgrades-across-tasmania/",
-      "summary": "Will cover 14 projects in total",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T12:12:58+00:00"
-    },
-    {
-      "id": "869b991ae31a242e",
-      "title": "OpenAI: Average ChatGPT query consumes 2.9 watt-hours of electricity and 0.91 milliliters of water",
-      "link": "https://www.datacenterdynamics.com/en/news/openai-average-chatgpt-query-consumes-29-watt-hours-of-electricity-and-091-milliliters-of-water/",
-      "summary": "Numbers did not include training",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T11:41:08+00:00"
-    },
-    {
-      "id": "f299fcf0c3307f8e",
-      "title": "GoMining pays $7m for 17MW Texas data center",
-      "link": "https://www.datacenterdynamics.com/en/news/gomining-pays-7m-for-17mw-texas-data-center/",
-      "summary": "Company's first self-owned data center",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T11:32:38+00:00"
-    },
-    {
-      "id": "59410f41dd413f0d",
-      "title": "Giga Energy raises $465m to scale manufacturing of factory built AI data center portfolio",
-      "link": "https://www.datacenterdynamics.com/en/news/giga-energy-raises-465m-to-scale-manufacturing-of-factory-built-ai-data-center-portfolio/",
-      "summary": "Equity round led by CIV",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T11:26:47+00:00"
-    },
-    {
-      "id": "e10b3e00aca2176c",
-      "title": "Ofgem: UK data center queue totals 75.8GW, with only 1.7GW under construction",
-      "link": "https://www.datacenterdynamics.com/en/news/ofgem-uk-data-center-queue-totals-758gw-with-only-17gw-under-construction/",
-      "summary": "The largest concentration of transmission connection dates is in 2037",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T10:58:50+00:00"
-    },
-    {
-      "id": "ecf94dda1138d101",
-      "title": "Sponsored: Huawei chronicles 30 years of wireless innovation in a documentary for the first time",
-      "link": "https://www.datacenterdynamics.com/en/product-news/huawei-chronicles-30-years-of-wireless-innovation-in-a-documentary-for-the-first-time/",
-      "summary": "Huawei officially launches new documentary series, Signals of Change, set to broadcast worldwide",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T10:52:00+00:00"
-    },
-    {
-      "id": "1c8469ed07b4a1c0",
-      "title": "Nscale and Anyscale end acquisition talks, construction paused at Anthropic Monarch campus",
-      "link": "https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/",
-      "summary": "Neocloud's IPO also delayed",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T10:27:00+00:00"
-    },
-    {
-      "id": "9c914480ccafde87",
-      "title": "Ericsson, Orange Spain advance AI RAN over carrier's live 5G network",
-      "link": "https://www.datacenterdynamics.com/en/news/ericsson-orange-spain-advance-ai-ran-over-carriers-live-5g-network/",
-      "summary": "The technology analyzes radio conditions in real time and predicts the most appropriate transmission parameters",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T10:25:26+00:00"
-    },
-    {
-      "id": "e2202ff1911518d3",
-      "title": "Meta vows off NDAs for data center projects",
-      "link": "https://www.datacenterdynamics.com/en/news/meta-vows-off-ndas-for-data-center-projects/",
-      "summary": "Follows suit of fellow hyperscalers",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T10:07:40+00:00"
-    },
-    {
-      "id": "55df0a2c9eebbfac",
-      "title": "East Coast states are searching for the way forward on offshore wind",
-      "link": "https://www.canarymedia.com/articles/offshore-wind/east-coast-states-forward-offshore-wind",
-      "summary": "At the tail end of 2016, America\u2019s first commercial offshore wind farm started spinning near the Rhode Island coast. The five-turbine Block Island project was heralded as a symbol of a cleaner future for the East Coast power grid.\u00a0 That vision has become more complicated in the 10 years since Block Island\u2019s arrival.\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T08:30:00+00:00"
-    },
-    {
-      "id": "c7c1b0ea1adcc307",
-      "title": "Connectivity: The hidden ingredient in energy storage success",
-      "link": "https://www.canarymedia.com/articles/sponsored/connectivity-the-hidden-ingredient-in-energy-storage-success",
-      "summary": "Andy Bowman heard plenty of skepticism when he founded Jupiter Power as a stand-alone utility-scale grid storage developer in 2017. At the time, he said, the conventional wisdom was that storage made sense only when co-located with solar. That way, it could access a 30 percent federal tax credit.\u00a0 People wondered why\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T08:30:00+00:00"
-    },
-    {
-      "id": "49691cb60b1b983c",
-      "title": "Sponsored: Fiber can\u2019t be an afterthought for AI data centers",
-      "link": "https://www.datacenterdynamics.com/en/marketwatch/fiber-cant-be-an-afterthought-for-ai-data-centers/",
-      "summary": "AFL's Keith Sullivan explains why cabling has become one of the hardest parts of an AI build to get right",
-      "source": "Data Center Dynamics",
-      "category": "Data Centers & Load Growth",
-      "region": "National",
-      "published": "2026-12-10T08:00:00+00:00"
     }
   ]
 }
