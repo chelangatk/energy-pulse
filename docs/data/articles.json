@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:31:17.072396+00:00",
-  "count": 435,
+  "generated_at": "2027-01-01T02:24:43.586137+00:00",
+  "count": 425,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T19:31:14.028513+00:00"
+      "published": "2027-01-01T02:24:40.632070+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T19:31:14.028502+00:00"
+      "published": "2027-01-01T02:24:40.632058+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T19:31:14.028490+00:00"
+      "published": "2027-01-01T02:24:40.632045+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2026-12-31T19:31:14.028463+00:00"
+      "published": "2027-01-01T02:24:40.632019+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2026-12-31T19:31:12.335794+00:00"
+      "published": "2027-01-01T02:24:38.964721+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,27 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2026-12-31T19:31:11.313662+00:00"
+      "published": "2027-01-01T02:24:37.948815+00:00"
+    },
+    {
+      "id": "3b93a78be9886f33",
+      "title": "US to set 15% tariff on refined copper imports",
+      "link": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+      "summary": "New year, new costs",
+      "source": "Data Center Dynamics",
+      "category": "Data Centers & Load Growth",
+      "region": "National",
+      "published": "2026-12-31T22:30:31+00:00"
+    },
+    {
+      "id": "2abe6a8643aa1918",
+      "title": "The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027",
+      "link": "https://www.powermag.com/the-intensifying-pursuit-of-power-six-forces-shaping-the-electricity-era-in-2027/",
+      "summary": "If one geopolitical event defined global energy markets in 2026, it was the disruption of energy flows through the Strait of Hormuz. Coming just four years after Russia\u2019s full-scale invasion of Ukraine\nThe post The Intensifying Pursuit of Power: Six Forces Shaping the Electricity Era in 2027 appeared first on POWER Magazine.",
+      "source": "POWER Magazine",
+      "category": "Trade Press",
+      "region": "National",
+      "published": "2026-12-31T21:00:00+00:00"
     },
     {
       "id": "3b0c636d73002da2",
@@ -4231,126 +4251,6 @@
       "category": "Trade Press",
       "region": "National",
       "published": "2026-12-11T08:30:00+00:00"
-    },
-    {
-      "id": "04914ba7fc1c6192",
-      "title": "IESO Proposal Would Keep Toronto Third Line Cost Cap Fixed for Major Disruptions",
-      "link": "https://www.rtoinsider.com/153063-ieso-proposal-would-keep-toronto-third-line-cost-cap-fixed/",
-      "summary": "IESO said it would keep a proposed cap on cost sharing with ratepayers even if events outside the transmitter\u2019s control drive up costs.\nThe post IESO Proposal Would Keep Toronto Third Line Cost Cap Fixed for Major Disruptions appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T02:06:06+00:00"
-    },
-    {
-      "id": "d46bddfadb457308",
-      "title": "NERC Board Accepts ROP, Committee Changes",
-      "link": "https://www.rtoinsider.com/153144-nerc-board-accepts-rop-committee-changes/",
-      "summary": "NERC trustees approved a package of updates to the ERO's standards development process at their last meeting of 2026.\nThe post NERC Board Accepts ROP, Committee Changes appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T01:45:06+00:00"
-    },
-    {
-      "id": "d7ed2db465bf8789",
-      "title": "BPA Curbs IOUs\u2019 Wildfire, Tx Cost Claims When Seeking REP Benefits",
-      "link": "https://www.rtoinsider.com/153140-bpa-curbs-ious-wildfire-tx-cost-claims-when-seeking-rep-benefits/",
-      "summary": "The Bonneville Power Administration issued its final Record of Decision for determining benefits investor-owned utilities can receive under the Residential Exchange Program, handing a blow to IOUs by excluding most transmission costs from the calculation.\nThe post BPA Curbs IOUs\u2019 Wildfire, Tx Cost Claims When Seeking REP Benefits appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T01:21:44+00:00"
-    },
-    {
-      "id": "2a8894243c0868ce",
-      "title": "PJM MIC Briefs: Dec. 2, 2026",
-      "link": "https://www.rtoinsider.com/153046-pjm-mic-briefs-120226/",
-      "summary": "PJM is adding two reactive interfaces to monitor and control voltages into regions that experienced issues last summer, staff told the Market Implementation Committee.\nThe post PJM MIC Briefs: Dec. 2, 2026 appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T01:09:31+00:00"
-    },
-    {
-      "id": "9f02bbba444436c0",
-      "title": "NEMA and Others Urge Caution as DOE Implements Supply Chain EO",
-      "link": "https://www.rtoinsider.com/153157-nema-others-urge-caution-doe-implements-supply-chain-eo/",
-      "summary": "Energy and business trade groups are warning the U.D. Department of Energy that it needs to carefully implement a recent executive order on grid security so that it does throw up roadblocks to meeting booming demand for electricity.\nThe post NEMA and Others Urge Caution as DOE Implements Supply Chain EO appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T00:35:04+00:00"
-    },
-    {
-      "id": "439c122a1814cd9a",
-      "title": "Opponents Steadfast as Meta Proposes to Pay $330M for Entergy La. Gas Plant Acquisition",
-      "link": "https://www.rtoinsider.com/153153-meta-pay-330m-entergy-la-gas-plant-acquisition/",
-      "summary": "Meta and Entergy Louisiana have proposed a new plan for Meta to pay more than $330 million to offset the cost of the utility acquiring a Texas gas-fired plant, while both remain guarded over what degree the tech company\u2019s Louisiana data center campus is driving the plant purchase.\nThe post Opponents Steadfast as Meta Proposes to Pay $330M for Entergy La. Gas Plant Acquisition appeared first on RTO",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T00:02:07+00:00"
-    },
-    {
-      "id": "79337fa8333814d2",
-      "title": "Stakeholders Ask ISO-NE for More Flexibility in Cluster Study Process",
-      "link": "https://www.rtoinsider.com/153148-stakeholders-ask-iso-ne-more-flexibility-cluster-study-process/",
-      "summary": "Developers and clean energy trade groups are urging ISO-NE to add flexibility into its interconnection cluster study process to improve study outcomes.\nThe post Stakeholders Ask ISO-NE for More Flexibility in Cluster Study Process appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T23:58:40+00:00"
-    },
-    {
-      "id": "f205dcc680393a33",
-      "title": "PJM Begins Auction as Scheduled Despite Requests for Delay",
-      "link": "https://www.rtoinsider.com/153170-pjm-begins-auction-as-scheduled-despite-requests-for-delay/",
-      "summary": "PJM opened bidding in its Base Residual Auction for capacity for the 2029/30 delivery year as planned, despite pleas to the RTO and a complaint to FERC from state consumer advocates to delay it.\nThe post PJM Begins Auction as Scheduled Despite Requests for Delay appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T23:36:41+00:00"
-    },
-    {
-      "id": "3e04808044c8e4d3",
-      "title": "First-of-a-kind geothermal heating network to expand in Massachusetts",
-      "link": "https://www.canarymedia.com/articles/geothermal/framingham-massachusetts-geothermal-heating-cooling-network-expansion",
-      "summary": "Customers connected to Framingham, Massachusetts\u2019 first-of-its-kind geothermal network were plenty warm and very happy with their new heating source last winter. Now, utility company Eversource and its nonprofit partner HEET are moving ahead with plans to expand the system after receiving approval from state utility\u2026",
-      "source": "Canary Media",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T23:13:00+00:00"
-    },
-    {
-      "id": "11c57210de14b1db",
-      "title": "CAISO Board Approves 2027 Revenue Requirement, Budget",
-      "link": "https://www.rtoinsider.com/153010-caiso-board-approves-2027-revenue-requirement-budget/",
-      "summary": "CAISO\u2019s Board of Governors\u00a0approved a 2027 budget that includes a new grid management charge revenue requirement and project budget, along with revised grid management charge rates.\nThe post CAISO Board Approves 2027 Revenue Requirement, Budget appeared first on RTO Insider.",
-      "source": "RTO Insider",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T21:55:24+00:00"
-    },
-    {
-      "id": "818b7d62dfe57112",
-      "title": "Texas\u2019 First Advanced Nuclear Grant Round Draws $1.66B in Demand, Awards Up to $345M",
-      "link": "https://www.powermag.com/texas-first-advanced-nuclear-grant-round-draws-1-66b-in-demand-awards-up-to-345m/",
-      "summary": "Texas has announced grants of up to $345 million for 14 advanced nuclear projects in an inaugural funding round that drew $1.66 billion in requests\u2014nearly five times the $350 million appropriated by the Texas Legislature to advance the state\u2019s nuclear industry. The awards, announced on Dec. 9 by Gov. Greg Abbott, include up to $276 [\u2026]\nThe post Texas\u2019 First Advanced Nuclear Grant Round Draws $1.66",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T21:20:57+00:00"
-    },
-    {
-      "id": "10e6eaadbc190f3f",
-      "title": "Romania Moves to Replace NuScale in Doice\u0219ti SMR Project Over Unmet Investment Conditions",
-      "link": "https://www.powermag.com/romania-moves-to-replace-nuscale-in-doicesti-smr-project-over-unmet-investment-conditions/",
-      "summary": "Romania\u2019s state-controlled nuclear utility Nuclearelectrica will seek another U.S. small modular reactor (SMR) technology partner for its planned coal-to-nuclear conversion at Doice\u0219ti after negotiations with NuScale Power failed to yield binding commercial commitments required under the project\u2019s conditional final investment decision (FID). Nuclearelectrica (SNN), in a Dec. 9 announcement, said \u201c",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-10T21:03:29+00:00"
     }
   ]
 }
