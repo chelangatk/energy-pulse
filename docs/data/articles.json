@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T19:28:19.499930+00:00",
-  "count": 392,
+  "generated_at": "2027-01-02T02:24:24.274538+00:00",
+  "count": 390,
   "articles": [
     {
       "id": "623b1a9c6e498a89",
@@ -10,7 +10,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2027-01-01T19:28:17.056751+00:00"
+      "published": "2027-01-02T02:24:22.040708+00:00"
     },
     {
       "id": "92273bfbfe140fca",
@@ -20,7 +20,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2027-01-01T19:28:17.056742+00:00"
+      "published": "2027-01-02T02:24:22.040694+00:00"
     },
     {
       "id": "b28b7b610ec8f487",
@@ -30,7 +30,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2027-01-01T19:28:17.056731+00:00"
+      "published": "2027-01-02T02:24:22.040677+00:00"
     },
     {
       "id": "c938b6e4e2ffd8ca",
@@ -40,7 +40,7 @@
       "source": "ISO New England",
       "category": "ISO/RTO",
       "region": "Northeast",
-      "published": "2027-01-01T19:28:17.056708+00:00"
+      "published": "2027-01-02T02:24:22.040651+00:00"
     },
     {
       "id": "660f691e86a39ce7",
@@ -50,7 +50,7 @@
       "source": "SPP News",
       "category": "ISO/RTO",
       "region": "Midwest",
-      "published": "2027-01-01T19:28:15.400427+00:00"
+      "published": "2027-01-02T02:24:20.348992+00:00"
     },
     {
       "id": "bbedce0439e84787",
@@ -60,7 +60,7 @@
       "source": "ERCOT News",
       "category": "ISO/RTO",
       "region": "Texas / South Central",
-      "published": "2027-01-01T19:28:14.541925+00:00"
+      "published": "2027-01-02T02:24:19.546506+00:00"
     },
     {
       "id": "3b93a78be9886f33",
@@ -3901,26 +3901,6 @@
       "category": "Data Centers & Load Growth",
       "region": "National",
       "published": "2026-12-12T16:00:00+00:00"
-    },
-    {
-      "id": "aaedd293fd7c976c",
-      "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California\u2019s North Coast",
-      "link": "https://www.powermag.com/zglobal-selected-to-engineer-microgrids-built-for-firefighter-support-on-californias-north-coast/",
-      "summary": "Three microgrids which are being designed to support community energy security and firefighter resources in northern California are awaiting early days engineering evaluations before moving forward to construction. Climate technology firm and project leader Trane has selected ZGlobal to guide grid engineering services for the planned Firemain Linked Auxiliary Supply/Hydraulic Energy Storage (FLASH",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T20:48:17+00:00"
-    },
-    {
-      "id": "4745cbee9114a363",
-      "title": "Hallador Energy Will Build New Gas-Fired Plant Next to Existing Coal-Fired Station in Indiana",
-      "link": "https://www.powermag.com/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
-      "summary": "Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company\u2019s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek Gas Generation Plant [\u2026]\nThe post Hallador Energy Wi",
-      "source": "POWER Magazine",
-      "category": "Trade Press",
-      "region": "National",
-      "published": "2026-12-11T19:40:30+00:00"
     }
   ]
 }
